@@ -1,0 +1,1238 @@
+{
+ "ban": "2027-01-01",
+ "goc": {
+  "mat": {
+   "ten": "Bạn nói, nhìn ống kính",
+   "dat": "Dựng máy ngang mắt, cách bạn khoảng một sải tay."
+  },
+  "tay": {
+   "ten": "Tay bấm trên máy",
+   "dat": "Giơ máy quay cao hơn tay, chúi xuống. Hạ sáng màn hình máy mẫu cho khỏi loá."
+  },
+  "can": {
+   "ten": "Quay thật gần",
+   "dat": "Đưa máy quay lại gần, chạm màn hình để lấy nét, giữ yên."
+  },
+  "man": {
+   "ten": "Quay gần màn hình",
+   "dat": "Đưa máy quay lại gần màn hình, hạ độ sáng cho khỏi loá, giữ yên."
+  },
+  "vat": {
+   "ten": "Quay gần món đồ",
+   "dat": "Đưa máy quay lại gần, chạm vào món đồ để lấy nét, giữ yên."
+  },
+  "ban": {
+   "ten": "Nhìn thẳng từ trên xuống",
+   "dat": "Giữ máy quay song song mặt bàn. Dọn bàn trống trước."
+  },
+  "hai": {
+   "ten": "Hai máy cạnh nhau",
+   "dat": "Đặt hai máy ngang nhau, cùng độ sáng. Máy quay ở chính giữa."
+  },
+  "di": {
+   "ten": "Lia máy quanh chỗ làm",
+   "dat": "Cầm hai tay, đi chậm một hướng. Mỗi cảnh chỉ đi vài bước."
+  },
+  "doi": {
+   "ten": "Hai người nói chuyện",
+   "dat": "Dựng máy bên cạnh, thấy cả hai người từ hông trở lên."
+  },
+  "khach": {
+   "ten": "Nhìn từ mắt của khách",
+   "dat": "Cầm máy quay trước ngực như người đang đứng ở quầy."
+  },
+  "anh": {
+   "ten": "Ảnh hoặc video vừa chụp",
+   "dat": "Lấy đúng ảnh gốc trong máy, không chỉnh lại bằng app khác."
+  }
+ },
+ "kieu": [
+  {
+   "ma": "meo",
+   "ten": "Mẹo dùng máy"
+  },
+  {
+   "ma": "so_sanh",
+   "ten": "So sánh"
+  },
+  {
+   "ma": "top",
+   "ten": "Top 3"
+  },
+  {
+   "ma": "thu",
+   "ten": "Thử thật"
+  },
+  {
+   "ma": "mo_hop",
+   "ten": "Mở hộp"
+  },
+  {
+   "ma": "tu_van",
+   "ten": "Tư vấn"
+  },
+  {
+   "ma": "ngay",
+   "ten": "Một ngày"
+  },
+  {
+   "ma": "chuyen",
+   "ten": "Diễn vui"
+  },
+  {
+   "ma": "hoi",
+   "ten": "Phỏng vấn"
+  }
+ ],
+ "truoc_dang": [
+  "Nói đúng những gì máy làm được. Chưa chắc thì thử lại.",
+  "Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.",
+  "Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.",
+  "Không dùng hình của người khác, không chê hãng khác."
+ ],
+ "y": [
+  {
+   "ma": "tim-anh",
+   "kieu": "meo",
+   "ten": "Tìm lại tấm ảnh cũ",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "tay",
+     "giay": 4,
+     "lam": "Kéo thư viện ảnh thật nhanh, kéo mãi không tới.",
+     "noi": "Tìm một tấm ảnh năm ngoái mà kéo mỏi cả tay?",
+     "chu": "Tìm ảnh cũ?"
+    },
+    {
+     "goc": "tay",
+     "giay": 8,
+     "lam": "Mở ô tìm kiếm trong thư viện, gõ một từ, ví dụ \"biển\".",
+     "noi": "Mở ô tìm kiếm, gõ đúng thứ có trong ảnh.",
+     "chu": "Gõ \"biển\""
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Chỉ vào các ảnh vừa hiện ra.",
+     "noi": "Ảnh có biển hiện ra hết, khỏi kéo.",
+     "chu": ""
+    },
+    {
+     "goc": "man",
+     "giay": 5,
+     "lam": "Chạm mở đúng tấm ảnh cần tìm.",
+     "noi": "Lưu lại, lần sau cần thì làm theo nha.",
+     "chu": "Lưu lại nhé"
+    }
+   ],
+   "hoi": "Tấm ảnh cũ nhất trong máy bạn chụp gì?",
+   "nho": "Dùng ảnh mẫu, không mở thư viện ảnh riêng của bạn hay của khách."
+  },
+  {
+   "ma": "chep-chu",
+   "kieu": "meo",
+   "ten": "Lấy chữ từ tờ giấy, khỏi gõ lại",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "tay",
+     "giay": 4,
+     "lam": "Một tay cầm tờ giấy dài, một tay gõ từng chữ.",
+     "noi": "Có tờ giấy dài thế này mà ngồi gõ lại hả?",
+     "chu": "Đừng gõ lại"
+    },
+    {
+     "goc": "tay",
+     "giay": 8,
+     "lam": "Đưa máy lên tờ giấy, bật chức năng lấy chữ trong ảnh.",
+     "noi": "Đưa máy lên, chọn lấy chữ.",
+     "chu": "Bước 1"
+    },
+    {
+     "goc": "tay",
+     "giay": 7,
+     "lam": "Chọn đoạn chữ, chép, rồi dán vào ghi chú.",
+     "noi": "Chọn đoạn cần, chép, rồi dán.",
+     "chu": "Bước 2"
+    },
+    {
+     "goc": "man",
+     "giay": 4,
+     "lam": "Quay gần đoạn chữ đã dán.",
+     "noi": "Xong, nhớ đọc lại một lượt.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn hay phải gõ lại thứ gì nhất?",
+   "nho": "Dùng công thức nấu ăn hoặc bài thơ. Không dùng hoá đơn, giấy tờ."
+  },
+  {
+   "ma": "don-man-hinh",
+   "kieu": "meo",
+   "ten": "Dọn màn hình chính trong 30 giây",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "man",
+     "giay": 4,
+     "lam": "Quay gần một màn hình đầy biểu tượng lộn xộn.",
+     "noi": "Màn hình bạn có giống vầy không?",
+     "chu": "Trước"
+    },
+    {
+     "goc": "tay",
+     "giay": 7,
+     "lam": "Kéo các app cùng loại vào một thư mục.",
+     "noi": "Gom app cùng loại vào một chỗ.",
+     "chu": "1. Gom lại"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Gỡ một app không dùng khỏi màn hình.",
+     "noi": "App không dùng thì gỡ ra.",
+     "chu": "2. Gỡ bớt"
+    },
+    {
+     "goc": "hai",
+     "giay": 5,
+     "lam": "Đặt hai máy cạnh nhau: máy chưa dọn và máy đã dọn.",
+     "noi": "Nhìn nhẹ cả người.",
+     "chu": "Sau"
+    }
+   ],
+   "hoi": "Màn hình bạn đang có mấy trang app?",
+   "nho": "Dùng máy mẫu, tắt thông báo trước khi quay."
+  },
+  {
+   "ma": "mot-canh-ba-goc",
+   "kieu": "so_sanh",
+   "ten": "Một ly nước, ba cách cầm máy",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay ly nước đặt trên bàn, nhìn bình thường.",
+     "noi": "Ly nước này chụp sao cho đẹp?",
+     "chu": "Cùng một ly nước"
+    },
+    {
+     "goc": "anh",
+     "giay": 4,
+     "lam": "Cho hiện tấm chụp từ trên đầu xuống.",
+     "noi": "Chụp từ trên xuống.",
+     "chu": "Cách 1"
+    },
+    {
+     "goc": "anh",
+     "giay": 4,
+     "lam": "Cho hiện tấm chụp ngang tầm ly.",
+     "noi": "Hạ máy ngang ly.",
+     "chu": "Cách 2"
+    },
+    {
+     "goc": "anh",
+     "giay": 4,
+     "lam": "Cho hiện tấm chụp thấp, có cửa sổ phía sau.",
+     "noi": "Hạ thấp nữa, để ánh sáng ở phía sau.",
+     "chu": "Cách 3"
+    },
+    {
+     "goc": "hai",
+     "giay": 5,
+     "lam": "Để hai tấm bạn thích nhất cạnh nhau.",
+     "noi": "Cùng ly nước, khác mỗi chỗ cầm máy.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn chọn cách 1, 2 hay 3?",
+   "nho": "Chụp cả ba tấm cùng một máy, cùng một lúc trong ngày."
+  },
+  {
+   "ma": "may-cu-may-moi",
+   "kieu": "so_sanh",
+   "ten": "Máy cũ của mình và máy trên quầy",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Hai tay cầm hai máy, giơ ngang ngực.",
+     "noi": "Máy mình dùng mấy năm nay, đặt cạnh máy mới.",
+     "chu": "Cũ và mới"
+    },
+    {
+     "goc": "hai",
+     "giay": 7,
+     "lam": "Mở cùng một tấm ảnh trên hai máy.",
+     "noi": "Cùng một tấm ảnh, nhìn trên hai màn hình.",
+     "chu": "Màn hình"
+    },
+    {
+     "goc": "hai",
+     "giay": 7,
+     "lam": "Cùng mở một app trên hai máy.",
+     "noi": "Mở cùng một app, mình để hình tự nói.",
+     "chu": "Mở app"
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Hạ máy xuống, nói thật.",
+     "noi": "Máy cũ vẫn dùng tốt thì cứ dùng. Thấy bất tiện hằng ngày hãy đổi.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Máy bạn đang dùng được mấy năm rồi?",
+   "nho": "So máy OPPO với máy OPPO. Không chê hãng khác."
+  },
+  {
+   "ma": "hai-mau",
+   "kieu": "so_sanh",
+   "ten": "Hai màu, hai kiểu người",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "hai",
+     "giay": 4,
+     "lam": "Hai máy cùng loại, khác màu, đặt cạnh nhau.",
+     "noi": "Hai màu này, mỗi màu một tính cách.",
+     "chu": "Bạn là màu nào?"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Nghiêng chậm máy thứ nhất cho bắt sáng.",
+     "noi": "Màu này hợp người thích nhẹ nhàng, dễ phối đồ.",
+     "chu": "Nhẹ nhàng"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Nghiêng chậm máy thứ hai.",
+     "noi": "Còn màu này, lấy ra là có người hỏi.",
+     "chu": "Nổi bật"
+    },
+    {
+     "goc": "hai",
+     "giay": 4,
+     "lam": "Đẩy hai máy lại gần ống kính.",
+     "noi": "Chọn nhanh, không nghĩ.",
+     "chu": "Trái hay phải?"
+    }
+   ],
+   "hoi": "Bạn chọn bên trái hay bên phải?",
+   "nho": "Lau sạch dấu tay trước khi quay."
+  },
+  {
+   "ma": "hao-pin",
+   "kieu": "top",
+   "ten": "3 thói quen làm máy mau hết pin",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Cầm máy, làm mặt ngạc nhiên.",
+     "noi": "Chiều nào máy cũng hết pin? Coi chừng ba thói quen này.",
+     "chu": "3 thói quen"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Kéo độ sáng màn hình lên hết cỡ, rồi kéo xuống.",
+     "noi": "Một, để màn hình sáng hết cỡ cả ngày.",
+     "chu": "1"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở phần quyền vị trí, chỉ vào một app.",
+     "noi": "Hai, cho app nào cũng xem vị trí.",
+     "chu": "2"
+    },
+    {
+     "goc": "di",
+     "giay": 6,
+     "lam": "Quay chỗ nắng gắt ngoài cửa shop.",
+     "noi": "Ba, để máy nóng ngoài nắng.",
+     "chu": "3"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nhìn ống kính.",
+     "noi": "Sửa một thứ trước, mai coi có khác không.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn dính mấy thói quen?",
+   "nho": "Không hứa máy dùng được thêm bao nhiêu giờ."
+  },
+  {
+   "ma": "bon-kieu-khach",
+   "kieu": "top",
+   "ten": "3 kiểu khách mình gặp mỗi ngày",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Đứng ở quầy, cười.",
+     "noi": "Làm ở đây, ngày nào mình cũng gặp ba kiểu khách.",
+     "chu": "3 kiểu khách"
+    },
+    {
+     "goc": "khach",
+     "giay": 6,
+     "lam": "Bạn tự đóng khách: đi vòng quanh, tay chắp sau lưng.",
+     "noi": "Kiểu một: dạ em chỉ xem thôi.",
+     "chu": "Chỉ xem thôi"
+    },
+    {
+     "goc": "khach",
+     "giay": 6,
+     "lam": "Bạn đóng khách thứ hai: chụp thử liên tục.",
+     "noi": "Kiểu hai: chụp thử năm chục tấm.",
+     "chu": "Thợ chụp thử"
+    },
+    {
+     "goc": "khach",
+     "giay": 6,
+     "lam": "Bạn đóng khách thứ ba: hỏi dồn.",
+     "noi": "Kiểu ba: hỏi giùm đứa bạn.",
+     "chu": "Hỏi giùm bạn"
+    },
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Trở lại là bạn.",
+     "noi": "Kiểu nào mình cũng quý.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn là kiểu nào?",
+   "nho": "Đùa nhẹ, tự đóng vai. Không nhại khách thật."
+  },
+  {
+   "ma": "goc-gan-shop",
+   "kieu": "top",
+   "ten": "3 góc chụp đẹp gần shop mình",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 30,
+   "canh": [
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Đi bộ ra một chỗ quen gần shop.",
+     "noi": "Gần shop mình có ba góc chụp đẹp lắm.",
+     "chu": "3 góc gần shop"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay góc thứ nhất.",
+     "noi": "Góc này chụp buổi sáng.",
+     "chu": "1"
+    },
+    {
+     "goc": "anh",
+     "giay": 3,
+     "lam": "Hiện ảnh vừa chụp ở đó.",
+     "noi": "",
+     "chu": "Ảnh chụp ở đây"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay góc thứ hai.",
+     "noi": "Góc này hợp lúc chiều.",
+     "chu": "2"
+    },
+    {
+     "goc": "anh",
+     "giay": 3,
+     "lam": "Hiện ảnh vừa chụp ở đó.",
+     "noi": "",
+     "chu": "Ảnh chụp ở đây"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay góc thứ ba.",
+     "noi": "Còn góc này ít ai để ý.",
+     "chu": "3"
+    },
+    {
+     "goc": "anh",
+     "giay": 4,
+     "lam": "Hiện ảnh vừa chụp ở đó.",
+     "noi": "Ghé chụp thử rồi khoe mình nha.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Chỗ bạn ở có góc nào đẹp nữa?",
+   "nho": "Nói tên chỗ thật cho người ở đây dễ tìm. Tránh quay rõ mặt người lạ."
+  },
+  {
+   "ma": "trua-va-toi",
+   "kieu": "thu",
+   "ten": "Một món ăn, chụp trưa và chụp tối",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "vat",
+     "giay": 4,
+     "lam": "Quay gần món ăn đang nóng.",
+     "noi": "Cùng một món, chụp trưa với chụp tối khác nhau cỡ nào?",
+     "chu": "Trưa và tối"
+    },
+    {
+     "goc": "anh",
+     "giay": 5,
+     "lam": "Hiện ảnh chụp buổi trưa.",
+     "noi": "Đây là buổi trưa, sát cửa sổ.",
+     "chu": "12 giờ trưa"
+    },
+    {
+     "goc": "anh",
+     "giay": 5,
+     "lam": "Hiện ảnh chụp buổi tối.",
+     "noi": "Còn đây là buổi tối, chỉ có đèn quán.",
+     "chu": "7 giờ tối"
+    },
+    {
+     "goc": "vat",
+     "giay": 6,
+     "lam": "Quay gần chỗ khác nhau rõ nhất.",
+     "noi": "Nhìn chỗ này là thấy rõ nhất.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn thích tấm trưa hay tấm tối?",
+   "nho": "Cùng món, cùng góc, cùng máy. Tấm nào xấu cũng cứ để, người xem tin hơn."
+  },
+  {
+   "ma": "goi-giua-cho",
+   "kieu": "thu",
+   "ten": "Gọi điện giữa chỗ ồn có nghe rõ không?",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Đứng ở chỗ ồn, nói to.",
+     "noi": "Ồn vầy mà gọi điện, bên kia nghe được không?",
+     "chu": "Thử liền"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Lia một vòng cho thấy chỗ đó ồn thật.",
+     "noi": "",
+     "chu": "Ồn cỡ này"
+    },
+    {
+     "goc": "doi",
+     "giay": 8,
+     "lam": "Gọi cho đồng nghiệp đứng trong shop.",
+     "noi": "Alo, nghe em nói rõ không?",
+     "chu": "Đang gọi"
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Đồng nghiệp kể lại đúng những gì nghe được.",
+     "noi": "Nghe được câu đầu, câu sau hơi nhỏ.",
+     "chu": "Nghe sao nói vậy"
+    }
+   ],
+   "hoi": "Chỗ bạn làm có ồn không?",
+   "nho": "Nghe sao nói vậy. Lời ở cảnh cuối chỉ là ví dụ, hãy nói kết quả thật."
+  },
+  {
+   "ma": "mot-gio-phim",
+   "kieu": "thu",
+   "ten": "Xem phim một tiếng, hết bao nhiêu pin?",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 75,
+   "canh": [
+    {
+     "goc": "man",
+     "giay": 4,
+     "lam": "Quay gần số pin lúc bắt đầu.",
+     "noi": "Mình xem phim đúng một tiếng, coi hết bao nhiêu pin.",
+     "chu": "Bắt đầu"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Cho thấy độ sáng màn hình và âm lượng đang để.",
+     "noi": "Độ sáng với âm lượng mình để như vầy.",
+     "chu": "Cách thử"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay đồng hồ chạy, hoặc ghép vài cảnh chờ.",
+     "noi": "Một tiếng sau.",
+     "chu": "1 tiếng sau"
+    },
+    {
+     "goc": "man",
+     "giay": 6,
+     "lam": "Quay gần số pin lúc kết thúc.",
+     "noi": "Còn lại từng này. Máy bạn có thể khác, tuỳ cách dùng.",
+     "chu": "Kết quả"
+    }
+   ],
+   "hoi": "Bạn muốn mình thử gì tiếp?",
+   "nho": "Chỉ nói kết quả của máy vừa thử, không nói thay cho mọi máy."
+  },
+  {
+   "ma": "mo-hop-im-lang",
+   "kieu": "mo_hop",
+   "ten": "Mở hộp, không nói một lời",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "ban",
+     "giay": 3,
+     "lam": "Đặt hộp vào giữa bàn.",
+     "noi": "",
+     "chu": "Nghe thử nha"
+    },
+    {
+     "goc": "vat",
+     "giay": 4,
+     "lam": "Kéo nắp hộp thật chậm.",
+     "noi": "",
+     "chu": ""
+    },
+    {
+     "goc": "ban",
+     "giay": 4,
+     "lam": "Nhấc máy ra, đặt xuống nhẹ.",
+     "noi": "",
+     "chu": ""
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Bóc miếng dán từ từ.",
+     "noi": "",
+     "chu": ""
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Xoay mặt lưng cho bắt sáng.",
+     "noi": "",
+     "chu": ""
+    }
+   ],
+   "hoi": "Tiếng nào nghe đã nhất?",
+   "nho": "Chọn chỗ thật yên. Để máy quay gần tay thì tiếng mới rõ."
+  },
+  {
+   "ma": "trong-hop-co-gi",
+   "kieu": "mo_hop",
+   "ten": "Trong hộp có gì, xếp ra cho xem",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "ban",
+     "giay": 4,
+     "lam": "Hộp đóng, đặt giữa bàn.",
+     "noi": "Mua máy này về, trong hộp có gì?",
+     "chu": "Trong hộp có gì?"
+    },
+    {
+     "goc": "ban",
+     "giay": 10,
+     "lam": "Lấy từng món ra, xếp ngay ngắn, gọi tên từng món.",
+     "noi": "Máy nè. Rồi tới dây sạc nè…",
+     "chu": "Tên từng món"
+    },
+    {
+     "goc": "ban",
+     "giay": 5,
+     "lam": "Giữ yên khi mọi thứ đã xếp đủ.",
+     "noi": "Đủ hết ở đây, về nhà cứ kiểm lại như vầy.",
+     "chu": "Đủ rồi"
+    }
+   ],
+   "hoi": "Món nào bạn hay làm mất nhất?",
+   "nho": "Đọc đúng món có trong hộp bạn đang mở. Hộp khác có thể khác."
+  },
+  {
+   "ma": "len-do-cho-may",
+   "kieu": "mo_hop",
+   "ten": "Máy mới lên đồ",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "ban",
+     "giay": 4,
+     "lam": "Xếp máy, ốp, miếng dán lên bàn.",
+     "noi": "Máy mới về, lên đồ cho em nó thôi.",
+     "chu": "Lên đồ"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Lau màn hình, dán từ từ, đẩy hết bọt.",
+     "noi": "Lau kỹ một chút là không có bọt.",
+     "chu": "Dán màn hình"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Ướm hai kiểu ốp, rồi lắp một cái.",
+     "noi": "Ốp này hay ốp kia?",
+     "chu": "Chọn ốp"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Xoay máy đã xong cho xem.",
+     "noi": "Xong, ra đường được rồi.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn để máy trần hay dùng ốp?",
+   "nho": "Quay máy của bạn hoặc máy mẫu. Máy của khách thì phải xin phép."
+  },
+  {
+   "ma": "ban-hang-online",
+   "kieu": "tu_van",
+   "ten": "Bán hàng online thì cần gì ở điện thoại?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nhìn ống kính.",
+     "noi": "Bạn bán hàng online? Coi ba thứ này trước khi chọn máy.",
+     "chu": "Bán online"
+    },
+    {
+     "goc": "vat",
+     "giay": 6,
+     "lam": "Chụp gần một món đồ nhỏ.",
+     "noi": "Một, chụp gần có rõ chất vải, rõ chữ không.",
+     "chu": "1. Chụp gần"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở phần bộ nhớ, chỉ vào chỗ trống.",
+     "noi": "Hai, còn chỗ chứa ảnh với video không.",
+     "chu": "2. Chỗ chứa"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Cầm máy bằng một tay, nhắn thử một câu.",
+     "noi": "Ba, cầm cả ngày có mỏi tay không.",
+     "chu": "3. Cầm vừa tay"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Cười.",
+     "noi": "Ra shop cầm thử rồi hẵng quyết.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn đang bán món gì?",
+   "nho": "Nói cách chọn, chưa cần nói tên máy hay giá."
+  },
+  {
+   "ma": "di-hoc-xa",
+   "kieu": "tu_van",
+   "ten": "Con đi học xa, chọn điện thoại sao cho hợp?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nói như đang nói với ba mẹ.",
+     "noi": "Con sắp đi học xa, ba mẹ khoan hỏi máy nào xịn nhất.",
+     "chu": "Con đi học xa"
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Giơ một ngón tay.",
+     "noi": "Hỏi con dùng vào việc gì trước: học, chụp ảnh hay chơi game.",
+     "chu": "1. Dùng làm gì"
+    },
+    {
+     "goc": "tay",
+     "giay": 7,
+     "lam": "Cho thấy máy mẫu đang mở bài học.",
+     "noi": "Để con tự cầm thử, tự mở thử.",
+     "chu": "2. Cho con thử"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Nhìn ống kính.",
+     "noi": "Hai câu đó xong mới tính tới tiền.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Hồi đi học bạn dùng máy gì?",
+   "nho": "Không quay học sinh, trẻ em. Không nói giá."
+  },
+  {
+   "ma": "dung-voi-doi-may",
+   "kieu": "tu_van",
+   "ten": "Khoan đổi máy, thử ba việc này đã",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Đặt tay lên máy như ngăn lại.",
+     "noi": "Mình bán điện thoại mà mình khuyên: khoan đổi máy.",
+     "chu": "Khoan đổi máy"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Tắt máy rồi mở lại.",
+     "noi": "Một, tắt hẳn rồi mở lại.",
+     "chu": "1. Mở lại máy"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở phần bộ nhớ, xoá thử một app không dùng.",
+     "noi": "Hai, xoá bớt app không đụng tới.",
+     "chu": "2. Xoá bớt"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở phần cập nhật phần mềm.",
+     "noi": "Ba, coi có bản cập nhật nào chưa.",
+     "chu": "3. Cập nhật"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Cười.",
+     "noi": "Vẫn chậm thì ghé mình xem giúp.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Máy bạn đang bị chậm chỗ nào?",
+   "nho": "Nói thật lòng. Nhắc người xem lưu dữ liệu quan trọng trước khi xoá."
+  },
+  {
+   "ma": "truoc-gio-mo-cua",
+   "kieu": "ngay",
+   "ten": "Mười phút trước giờ mở cửa",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay cửa shop lúc chưa mở.",
+     "noi": "Mười phút nữa mở cửa.",
+     "chu": "Còn 10 phút"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Bật đèn, đèn sáng dần.",
+     "noi": "",
+     "chu": "Bật đèn"
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Lau từng máy trưng bày.",
+     "noi": "Máy nào cũng phải sạch dấu tay.",
+     "chu": "Lau máy"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Chỉnh lại kệ cho thẳng.",
+     "noi": "",
+     "chu": "Xếp kệ"
+    },
+    {
+     "goc": "khach",
+     "giay": 5,
+     "lam": "Cửa mở, bạn đứng chào.",
+     "noi": "Mời bạn vào.",
+     "chu": "Mở cửa"
+    }
+   ],
+   "hoi": "Sáng nay bạn bắt đầu làm lúc mấy giờ?",
+   "nho": "Không quay kho, phiếu, bảng giá nội bộ."
+  },
+  {
+   "ma": "nghi-trua",
+   "kieu": "ngay",
+   "ten": "Giờ nghỉ trưa của người bán điện thoại",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Ngồi xuống, thở ra một cái.",
+     "noi": "Người bán điện thoại nghỉ trưa làm gì?",
+     "chu": "Nghỉ trưa"
+    },
+    {
+     "goc": "vat",
+     "giay": 4,
+     "lam": "Quay gần hộp cơm.",
+     "noi": "Hôm nay ăn món này.",
+     "chu": "Ăn gì"
+    },
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay con đường hoặc quán quen cạnh shop.",
+     "noi": "Ăn xong đi một vòng.",
+     "chu": "Đi đâu"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Kể một chuyện vui sáng nay, không nêu tên ai.",
+     "noi": "Sáng nay có chuyện vui lắm.",
+     "chu": "Chuyện sáng nay"
+    }
+   ],
+   "hoi": "Trưa nay bạn ăn gì?",
+   "nho": "Quay đúng giờ nghỉ, khi shop cho phép."
+  },
+  {
+   "ma": "ngay-mua",
+   "kieu": "ngay",
+   "ten": "Ngày mưa ở quầy",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "di",
+     "giay": 4,
+     "lam": "Quay mưa ngoài cửa kính.",
+     "noi": "Mưa vầy chắc không ai ghé.",
+     "chu": "Mưa rồi"
+    },
+    {
+     "goc": "vat",
+     "giay": 4,
+     "lam": "Quay gần giọt nước trên kính.",
+     "noi": "",
+     "chu": ""
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Lau lại máy trưng bày, chậm rãi.",
+     "noi": "Rảnh thì lau máy.",
+     "chu": "Lau máy"
+    },
+    {
+     "goc": "khach",
+     "giay": 6,
+     "lam": "Cửa mở, bạn cầm khăn giấy đưa ra.",
+     "noi": "Ủa, có khách. Bạn lau tay cho khô đã.",
+     "chu": "Có khách"
+    }
+   ],
+   "hoi": "Trời chỗ bạn hôm nay sao?",
+   "nho": "Cảnh cuối nhờ đồng nghiệp đứng vai khách."
+  },
+  {
+   "ma": "biet-roi",
+   "kieu": "chuyen",
+   "ten": "Khách cái gì cũng biết rồi",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Bạn vừa mở miệng, khách đã giơ tay chặn.",
+     "noi": "Dạ máy này… – Biết rồi, biết rồi.",
+     "chu": "Khách biết rồi"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Khách tự cầm máy, bấm lung tung.",
+     "noi": "Để tôi tự làm, cái này dễ.",
+     "chu": "Để tôi"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Tay khách bấm mãi không ra chỗ cần tìm.",
+     "noi": "Ủa… nó đâu rồi ta?",
+     "chu": "Ủa?"
+    },
+    {
+     "goc": "doi",
+     "giay": 7,
+     "lam": "Khách đẩy máy lại, nói nhỏ. Bạn cười, chỉ cho một lần.",
+     "noi": "Thôi, bạn chỉ tôi đi.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn có quen ai giống vầy không?",
+   "nho": "Khách là đồng nghiệp đóng. Kết phải vui, không làm khách quê."
+  },
+  {
+   "ma": "mot-tieng",
+   "kieu": "chuyen",
+   "ten": "Em mới vào làm được một tiếng",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Khách hỏi, bạn đứng thẳng người, hơi run.",
+     "noi": "Dạ em mới vào làm được một tiếng.",
+     "chu": "Ngày đầu đi làm"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Khách hỏi chuyện dễ, bạn lúng túng nhìn quanh.",
+     "noi": "Dạ nhà vệ sinh… em cũng đang tìm.",
+     "chu": "Chưa biết"
+    },
+    {
+     "goc": "doi",
+     "giay": 7,
+     "lam": "Khách hỏi cách chụp ảnh, bạn nói trôi chảy, chỉ từng bước.",
+     "noi": "Cái này thì em biết! Bạn mở lên, chạm vào đây.",
+     "chu": "Cái này em biết"
+    },
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Nhìn ống kính, thở phào.",
+     "noi": "May quá, hỏi trúng tủ.",
+     "chu": "Trúng tủ"
+    }
+   ],
+   "hoi": "Ngày đầu đi làm của bạn ra sao?",
+   "nho": "Cảnh 3 chọn đúng một mẹo bạn làm thật thạo."
+  },
+  {
+   "ma": "chi-xem-thoi",
+   "kieu": "chuyen",
+   "ten": "\"Em chỉ ghé xem thôi\"",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "khach",
+     "giay": 4,
+     "lam": "Khách bước vào, xua tay.",
+     "noi": "Em chỉ ghé xem thôi nha.",
+     "chu": "Chỉ xem thôi"
+    },
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Khách cầm máy chụp thử một tấm.",
+     "noi": "Chụp thử một tấm thôi.",
+     "chu": "Một tấm"
+    },
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Khách chụp tấm thứ mười, tạo đủ dáng.",
+     "noi": "Tấm này nữa, chụp lại giùm em.",
+     "chu": "Tấm thứ 10"
+    },
+    {
+     "goc": "khach",
+     "giay": 6,
+     "lam": "Trời tối, khách vẫn còn đó. Bạn rót ly nước đưa ra.",
+     "noi": "Dạ em cứ xem, tụi chị đóng cửa lúc chín giờ.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn từng \"chỉ xem thôi\" bao lâu?",
+   "nho": "Câu cuối sửa theo giờ đóng cửa thật của shop."
+  },
+  {
+   "ma": "bao-nhieu-anh",
+   "kieu": "hoi",
+   "ten": "Trong máy bạn có bao nhiêu tấm ảnh?",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Cầm máy như cầm micro.",
+     "noi": "Đố bạn, máy của mấy người ở đây có bao nhiêu tấm ảnh?",
+     "chu": "Bao nhiêu ảnh?"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Hỏi người thứ nhất, cho đoán trước rồi mở máy xem.",
+     "noi": "Bạn đoán đi. Mấy tấm?",
+     "chu": "Người 1"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Hỏi người thứ hai.",
+     "noi": "Chụp gì mà nhiều dữ vậy?",
+     "chu": "Người 2"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Mở máy của chính bạn, che lại rồi cười.",
+     "noi": "Còn máy mình thì… thôi khỏi coi.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Máy bạn có bao nhiêu tấm?",
+   "nho": "Chỉ quay con số, không quay ảnh riêng. Hỏi ý từng người trước."
+  },
+  {
+   "ma": "may-cho-me",
+   "kieu": "hoi",
+   "ten": "Mua máy cho mẹ, bạn để ý điều gì?",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Nhìn ống kính.",
+     "noi": "Mình hỏi mọi người ở shop: mua máy cho mẹ thì để ý gì?",
+     "chu": "Máy cho mẹ"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Người thứ nhất trả lời một câu.",
+     "noi": "Mẹ mình cần chữ to.",
+     "chu": "Chữ to"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Người thứ hai trả lời một câu.",
+     "noi": "Loa phải to, mẹ hay để máy xa.",
+     "chu": "Loa to"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Bạn trả lời câu của mình.",
+     "noi": "Còn mình thì coi mẹ cầm có vừa tay không.",
+     "chu": "Vừa tay"
+    }
+   ],
+   "hoi": "Mẹ bạn đang dùng máy gì?",
+   "nho": "Lời ở đây là ví dụ. Để mỗi người nói đúng chuyện nhà mình."
+  },
+  {
+   "ma": "mot-tu",
+   "kieu": "hoi",
+   "ten": "Tả nghề này bằng một từ",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Nhìn ống kính.",
+     "noi": "Tả nghề bán điện thoại bằng đúng một từ.",
+     "chu": "Một từ thôi"
+    },
+    {
+     "goc": "doi",
+     "giay": 4,
+     "lam": "Người thứ nhất nghĩ rồi nói.",
+     "noi": "Một từ thôi nha.",
+     "chu": "Người 1"
+    },
+    {
+     "goc": "doi",
+     "giay": 4,
+     "lam": "Người thứ hai nói ngay, không nghĩ.",
+     "noi": "Nhanh lên, không được nghĩ!",
+     "chu": "Người 2"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Bạn nói từ của mình và vì sao.",
+     "noi": "Từ của mình là \"chờ\", vì ngày nào cũng có người mình chờ quay lại.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Nghề của bạn là từ gì?",
+   "nho": "Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn."
+  }
+ ]
+}
