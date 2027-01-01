@@ -96,7 +96,7 @@ y('mot-gio-phim','thu','Xem phim một tiếng, hết bao nhiêu pin?',1,0,75,[
 'Bạn muốn mình thử gì tiếp?','Chỉ nói kết quả của máy vừa thử, không nói thay cho mọi máy.')
 y('mo-hop-im-lang','mo_hop','Mở hộp, không nói một lời',1,0,15,[
 ('ban',3,'Đặt hộp vào giữa bàn.','','Nghe thử nha'),
-('vat',4,'Kéo nắp hộp thật chậm.','',''),
+('ban',4,'Kéo nắp hộp thật chậm.','',''),
 ('ban',4,'Nhấc máy ra, đặt xuống nhẹ.','',''),
 ('can',4,'Bóc miếng dán từ từ.','',''),
 ('can',4,'Xoay mặt lưng cho bắt sáng.','','')],
@@ -147,7 +147,7 @@ y('nghi-trua','ngay','Giờ nghỉ trưa của người bán điện thoại',1,
 'Trưa nay bạn ăn gì?','Quay đúng giờ nghỉ, khi shop cho phép.')
 y('ngay-mua','ngay','Ngày mưa ở quầy',2,1,15,[
 ('di',4,'Quay mưa ngoài cửa kính.','Mưa vầy chắc không ai ghé.','Mưa rồi'),
-('vat',4,'Quay gần giọt nước trên kính.','',''),
+('di',4,'Quay gần giọt nước trên kính.','',''),
 ('can',5,'Lau lại máy trưng bày, chậm rãi.','Rảnh thì lau máy.','Lau máy'),
 ('khach',6,'Cửa mở, bạn cầm khăn giấy đưa ra.','Ủa, có khách. Bạn lau tay cho khô đã.','Có khách')],
 'Trời chỗ bạn hôm nay sao?','Cảnh cuối nhờ đồng nghiệp đứng vai khách.')
