@@ -27,7 +27,7 @@ Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, 
 
 ## Nhân vật
 Màn đầu là nhân vật pixel tự vẽ, nền trời xanh bãi cỏ, 7 kỹ năng tỏa ra xung quanh, kỹ năng đã tập thì sáng lên. Mỗi chặng xong nhân vật có thêm một món đồ: tai nghe, áo choàng, vương miện.
-Nền là quầy theo chuỗi (`QUAY`, `canhNen`): biển hiệu, màu tường, đồ bày riêng, vẽ tay, không dùng logo. Mạng 7 trục quanh nhân vật (`mang`) cho thấy đã tập tới đâu: viền ngoài là đích, mảng xanh là số lần đã tập, không phải điểm chấm.
+Nền là quầy theo chuỗi (`QUAY`, `canhNen`): biển hiệu, màu tường, đồ bày riêng, vẽ tay, không dùng logo. Mạng 7 trục quanh nhân vật (`mang`) cho thấy đã tập tới đâu: viền trắng ngoài là đích, mảng xanh là số lần đã tập, không phải điểm chấm.
 Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk_elmt` là tóc dài, có mái, màu đen, đeo kính, áo đen, mi dài, cười mỉm, bông tai. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk_elmt` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
 Biểu tượng kỹ năng ở `bieu_tuong.py`.
 
