@@ -126,3 +126,4 @@
 .kyt .kb{list-style:none;margin:0;padding:3px;display:grid;gap:12px}.kyt .kb li{display:flex;gap:14px;padding:12px;background:var(--the);box-shadow:0 0 0 2px var(--go)}.kyt .kb svg{flex:none;width:68px;height:121px;display:block}.kyt .kb div{flex:1}.kyt .kb b{display:block;font-weight:700;color:#0c6a3f}.kyt .kb .mo{display:block;line-height:1.4}.kyt .kb p{margin-top:6px;font-size:19px;line-height:1.45;font-weight:500}
 .kyt .phu.ai{display:flex;width:calc(100% - 6px);margin:18px 3px 8px;background:#e9e4f5}.kyt .them{margin-top:10px}.kyt .them h2{margin-top:20px}
 @media(max-width:350px){.kyt .bon b{font-size:12px}.kyt .kb svg{width:54px;height:96px}.kyt .kb li{gap:10px;padding:10px}}
+.kyt .quay-nen{position:sticky;overflow:hidden;background:none}.kyt .quay-nen>.px{position:relative;z-index:1;filter:drop-shadow(0 6px 5px #1d140e60)}
