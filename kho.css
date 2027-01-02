@@ -8,10 +8,11 @@
 .kyt .phu{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 18px;border-radius:24px;background:var(--nh);color:var(--xd);font-weight:600}
 .kyt .phim{display:flex;gap:8px}.kyt .phim svg{flex:0 1 92px;width:0;border-radius:8px;display:block}
 .kyt h1:focus{outline:none}.kyt .duoi{margin:-10px 0 16px}.kyt .cach{margin-top:24px}
-/* danh sách: chạm một dòng là sang màn sau */
-.kyt .ds{list-style:none;margin:0;padding:0}.kyt .ds li+li{border-top:1px solid var(--vien)}.kyt .ds button{display:flex;gap:16px;align-items:center;width:100%;min-height:64px;padding:8px 0}.kyt .ds button>span{flex:1}.kyt .ds b{display:block;font-weight:600;line-height:1.35}.kyt .ds .mo{display:block;line-height:1.4}
-.kyt .ds button::after,.kyt .xem::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border:solid var(--mo);border-width:2px 2px 0 0;transform:rotate(45deg)}
-.kyt .ds.to button{padding:16px 0}.kyt .ds.to b{font-size:19px;margin-bottom:4px}.kyt .ds svg{flex:none;width:72px;border-radius:8px;display:block}
+/* màn đầu: chỉ hai ý, chạm đâu trong thẻ cũng được */
+.kyt .hai{display:grid;gap:16px}.kyt .y{display:flex;gap:16px;align-items:center;width:100%;background:var(--the);border-radius:20px;padding:16px}.kyt .y svg{flex:none;width:104px;border-radius:10px;display:block}.kyt .y>span{flex:1}.kyt .y b{display:block;font-size:21px;line-height:1.3;font-weight:700;text-wrap:balance}.kyt .y .mo{display:block;margin:6px 0 14px;line-height:1.4}
+.kyt .y .di{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:24px;background:var(--x);color:#fff;font-weight:600}
+.kyt .khac{display:block;min-height:48px;margin:16px auto 0;padding:0 20px;font-weight:600;color:var(--x);text-align:center}
+.kyt .xem::after{content:"";flex:none;width:9px;height:9px;margin-right:4px;border:solid var(--mo);border-width:2px 2px 0 0;transform:rotate(45deg)}
 .kyt .mo-dau{font-size:22px;line-height:1.35;font-weight:600;text-wrap:pretty}
 .kyt .xem{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:56px;border-top:1px solid var(--vien);font-weight:600}.kyt .mo-dau+.xem{margin-top:24px}
 .kyt .ve{min-height:48px;padding:0 12px 0 0;font-weight:600;color:var(--x)}

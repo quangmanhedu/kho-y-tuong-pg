@@ -9,14 +9,14 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `index.html`: trang chạy độc lập.
 
 ## Các màn
-Đi từ tổng quan đến chi tiết, mỗi màn một việc: chọn kiểu, chọn ý, xem qua, xem từng cảnh (nếu cần), quay.
-Link: `#mã-kiểu`, `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Thêm thông tin mới thì đặt vào đúng màn, không dồn lên màn đầu.
+Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
+Sau đó: xem qua, xem từng cảnh (nếu cần), quay. Link: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Không thêm lựa chọn vào màn đầu.
 
 ## Gắn vào app khác
 Chèn `kho.css`, `kho.js`, rồi gọi:
 
 ```js
-KhoYTuong(theCanGan, duLieu)            // trong app, khung nhúng
+KhoYTuong(theCanGan, duLieu, {ai: maNguoiDung}) // trong app; ai chỉ để chia ý, không gửi đi đâu
 KhoYTuong(theCanGan, duLieu, {bam:true}) // trang riêng, mỗi ý có link riêng
 ```
 
