@@ -127,3 +127,4 @@
 .kyt .phu.ai{display:flex;width:calc(100% - 6px);margin:18px 3px 8px;background:#e9e4f5}.kyt .them{margin-top:10px}.kyt .them h2{margin-top:20px}
 @media(max-width:350px){.kyt .bon b{font-size:12px}.kyt .kb svg{width:54px;height:96px}.kyt .kb li{gap:10px;padding:10px}}
 .kyt .quay-nen{position:sticky;overflow:hidden;background:none}.kyt .quay-nen>.px{position:relative;z-index:1;filter:drop-shadow(0 6px 5px #1d140e60)}
+.kyt .than>.phu{margin:3px;align-self:flex-start}

@@ -11,7 +11,7 @@ GOC={ # tên góc, chỗ đặt máy
 'di':('Lia máy quanh chỗ làm','Cầm hai tay, đi chậm một hướng. Mỗi cảnh chỉ đi vài bước.'),
 'doi':('Hai người nói chuyện','Dựng máy bên cạnh, thấy cả hai người từ hông trở lên.'),
 'khach':('Nhìn từ mắt của khách','Cầm máy quay trước ngực như người đang đứng ở quầy.'),
-'ghep':('Bạn và video gốc cùng màn hình','Dùng Duet trong TikTok hoặc ghép trong CapCut. Mặt bạn phải thấy rõ.'),
+'ghep':('Bạn và video gốc cùng màn hình','Dùng Duet trong TikTok hoặc quay riêng, trainer ghép giúp. Mặt bạn phải thấy rõ.'),
 'anh':('Ảnh hoặc video vừa chụp','Lấy đúng ảnh gốc trong máy, không chỉnh lại bằng app khác.')}
 K=[('meo','Mẹo dùng máy','Chỉ một việc nhỏ, làm theo được ngay'),('so_sanh','So sánh','Đặt hai thứ cạnh nhau cho người xem chọn'),('top','Top 3','Đếm ba điều, mỗi điều một cảnh'),('thu','Thử thật','Thử trước ống kính, ra sao nói vậy'),('mo_hop','Mở hộp','Mở máy mới, khoe phụ kiện'),('tu_van','Tư vấn','Trả lời câu khách hay hỏi'),('ngay','Một ngày','Chuyện thường ngày ở shop'),('chuyen','Diễn vui','Đóng cảnh ngắn với đồng nghiệp'),('hoi','Phỏng vấn','Hỏi nhiều người cùng một câu'),('kenh','Giới thiệu kênh','Để người xem biết bạn là ai'),('ke','Kể chuyện','Chuyện đời, chuyện nghề của bạn'),('binh','Bình phẩm','Nói ý của bạn về điều đang được xem nhiều'),('sp','Nói về sản phẩm','Cho xem máy làm được gì')]
 Y=[]
@@ -259,5 +259,5 @@ G=sorted(sum(c['giay'] for c in v['canh']) for v in Y);print('dài video: ngắn
 print('chặng',[sum(v['chang']==i for v in Y) for i in(1,2,3,4)],'kỹ năng',{b:sum(a in v['ky'] for v in Y) for a,b,_ in KY})
 # đổi số bản sau mỗi lần sửa css/js để điện thoại không giữ bản cũ
 import re,hashlib
-G=pathlib.Path(__file__).parent;ban=hashlib.md5(b''.join((G/x).read_bytes() for x in('kho.css','kho.js','nhan-vat.js'))).hexdigest()[:8]
+G=pathlib.Path(__file__).parent;ban=hashlib.md5(b''.join((G/x).read_bytes() for x in('kho.css','kho.js','nhan-vat.js','noi-luu.js'))).hexdigest()[:8]
 I=G/'index.html';I.write_text(re.sub(r'\?v=\w+','?v='+ban,I.read_text(encoding='utf8')),encoding='utf8')

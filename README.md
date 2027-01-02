@@ -12,7 +12,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `index.html`: trang chạy độc lập.
 
 ## Trò chơi "Xưởng phim"
-Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, có nút nhờ AI sửa lời ngay từ video đầu), Quay từng cảnh, Ghép (chỉ từng nút), Đăng (có sẵn chữ). Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
+Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, có nút nhờ AI sửa lời ngay từ video đầu), Quay từng cảnh, Gửi (PG tải cảnh lên Video Raw, trainer ghép, PG nhận ở Video Edited), Đăng (có sẵn chữ). Ai muốn tự ghép thì bấm "Mình muốn tự ghép" ở bước Gửi (`x.tu`), đi đường CapCut cũ và tập thẻ Dựng phim. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
 
 - **7 kỹ năng** quanh nhân vật: 5 kỹ năng quay (`KY`), Dựng phim (10 thẻ) và Khả năng sử dụng AI (9 thẻ) ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.
 - **5 mục tiêu theo cách chấm của HO** (`ho.py`): Nhịp đăng, Đúng chủ đề, Thu hút, Giữ chân, Đối thoại. Mỗi thẻ giúp đúng một mục tiêu. Game đếm số lần tập, không hiện cấp hay số liệu kênh của HO.
@@ -44,6 +44,9 @@ Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_l
 
 ## Nhớ trên máy
 Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
+
+## Nhớ theo người, đổi máy vẫn còn
+`noi-luu.js`: app mở trang bằng `#ma=<mã>`, mỗi mã một ngăn riêng trên máy. Điền `LINK` (Apps Script của trainer) thì tiến trình lưu chung, hai máy tự gộp. `LINK` trống thì chỉ nhớ trên máy.
 
 ## Gắn vào app khác
 Chèn `kho.css`, `nhan-vat.js`, `kho.js`, rồi gọi:
