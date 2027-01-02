@@ -12,7 +12,7 @@ GOC={ # tên góc, chỗ đặt máy
 'doi':('Hai người nói chuyện','Dựng máy bên cạnh, thấy cả hai người từ hông trở lên.'),
 'khach':('Nhìn từ mắt của khách','Cầm máy quay trước ngực như người đang đứng ở quầy.'),
 'anh':('Ảnh hoặc video vừa chụp','Lấy đúng ảnh gốc trong máy, không chỉnh lại bằng app khác.')}
-K=[('meo','Mẹo dùng máy'),('so_sanh','So sánh'),('top','Top 3'),('thu','Thử thật'),('mo_hop','Mở hộp'),('tu_van','Tư vấn'),('ngay','Một ngày'),('chuyen','Diễn vui'),('hoi','Phỏng vấn')]
+K=[('meo','Mẹo dùng máy','Chỉ một việc nhỏ, làm theo được ngay'),('so_sanh','So sánh','Đặt hai thứ cạnh nhau cho người xem chọn'),('top','Top 3','Đếm ba điều, mỗi điều một cảnh'),('thu','Thử thật','Thử trước ống kính, ra sao nói vậy'),('mo_hop','Mở hộp','Mở máy mới, khoe phụ kiện'),('tu_van','Tư vấn','Trả lời câu khách hay hỏi'),('ngay','Một ngày','Chuyện thường ngày ở shop'),('chuyen','Diễn vui','Đóng cảnh ngắn với đồng nghiệp'),('hoi','Phỏng vấn','Hỏi nhiều người cùng một câu')]
 Y=[]
 def y(ma,kieu,ten,nguoi,mat,phut,canh,hoi,nho):
     Y.append(dict(ma=ma,kieu=kieu,ten=ten,nguoi=nguoi,mat=mat,phut=phut,canh=[dict(zip(('goc','giay','lam','noi','chu'),c)) for c in canh],hoi=hoi,nho=nho))
@@ -189,13 +189,13 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 'Nghề của bạn là từ gì?','Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn.')
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.','Không dùng hình của người khác, không chê hãng khác.']
 for v in Y:
-    assert v['kieu'] in dict(K) and all(c['goc'] in GOC for c in v['canh']),v['ma']
+    assert v['kieu'] in {k[0] for k in K} and all(c['goc'] in GOC for c in v['canh']),v['ma']
     v['mat']=int(any(c['goc'] in('mat','doi','khach') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
-assert len({v['ma'] for v in Y})==len(Y)
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b) for a,b in K],truoc_dang=TRUOC_DANG,y=Y)
+assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
-print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b in K})
+print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:
     s=sum(c['giay'] for c in v['canh'])
     for c in v['canh']:

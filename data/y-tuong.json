@@ -49,39 +49,48 @@
  "kieu": [
   {
    "ma": "meo",
-   "ten": "Mẹo dùng máy"
+   "ten": "Mẹo dùng máy",
+   "mo": "Chỉ một việc nhỏ, làm theo được ngay"
   },
   {
    "ma": "so_sanh",
-   "ten": "So sánh"
+   "ten": "So sánh",
+   "mo": "Đặt hai thứ cạnh nhau cho người xem chọn"
   },
   {
    "ma": "top",
-   "ten": "Top 3"
+   "ten": "Top 3",
+   "mo": "Đếm ba điều, mỗi điều một cảnh"
   },
   {
    "ma": "thu",
-   "ten": "Thử thật"
+   "ten": "Thử thật",
+   "mo": "Thử trước ống kính, ra sao nói vậy"
   },
   {
    "ma": "mo_hop",
-   "ten": "Mở hộp"
+   "ten": "Mở hộp",
+   "mo": "Mở máy mới, khoe phụ kiện"
   },
   {
    "ma": "tu_van",
-   "ten": "Tư vấn"
+   "ten": "Tư vấn",
+   "mo": "Trả lời câu khách hay hỏi"
   },
   {
    "ma": "ngay",
-   "ten": "Một ngày"
+   "ten": "Một ngày",
+   "mo": "Chuyện thường ngày ở shop"
   },
   {
    "ma": "chuyen",
-   "ten": "Diễn vui"
+   "ten": "Diễn vui",
+   "mo": "Đóng cảnh ngắn với đồng nghiệp"
   },
   {
    "ma": "hoi",
-   "ten": "Phỏng vấn"
+   "ten": "Phỏng vấn",
+   "mo": "Hỏi nhiều người cùng một câu"
   }
  ],
  "truoc_dang": [

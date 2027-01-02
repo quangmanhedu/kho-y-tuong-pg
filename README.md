@@ -8,6 +8,10 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `kho.js`, `kho.css`: phần hiển thị, đóng gói riêng trong lớp `.kyt`.
 - `index.html`: trang chạy độc lập.
 
+## Các màn
+Đi từ tổng quan đến chi tiết, mỗi màn một việc: chọn kiểu, chọn ý, xem qua, xem từng cảnh (nếu cần), quay.
+Link: `#mã-kiểu`, `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Thêm thông tin mới thì đặt vào đúng màn, không dồn lên màn đầu.
+
 ## Gắn vào app khác
 Chèn `kho.css`, `kho.js`, rồi gọi:
 
