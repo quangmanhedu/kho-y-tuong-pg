@@ -193,6 +193,7 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 'Nghề của bạn là từ gì?','Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn.')
 from y_moi import them
 them(y)
+import trend_ngay;trend_ngay.them(y)
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.','Không dùng hình của người khác, không chê hãng khác.']
 # 7 loại hiện ở trang đầu. Loại mặc định theo kiểu, ý nào khác thì ghi ở RIENG
 LOAI=[('meo','Mẹo'),('san_pham','Sản phẩm'),('trend','Trend vui'),('nghi','Nghỉ ngơi'),('ke','Kể chuyện'),('binh','Bình phẩm'),('quen','Làm quen')]
@@ -226,9 +227,11 @@ for v in Y:
         h=VE.get(v['ma'],{}).get(c['goc'])
         if h:c['ve']=h
 from loi import loi
-import the
+import the,bieu_tuong
 import math
-LOI=loi();assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
+for v in Y:
+    if v['ma'] in trend_ngay.NGAY:v['ngay']=trend_ngay.NGAY[v['ma']]
+LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
 for v in Y:
     assert len(LOI[v['ma']])==len(v['canh']),(v['ma'],len(LOI[v['ma']]),len(v['canh']))
     for c,t in zip(v['canh'],LOI[v['ma']]):
@@ -240,7 +243,7 @@ for v in Y:
     v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],chang=CHANG,y=Y)
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),bt=bieu_tuong.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],chang=CHANG,y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
 print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:

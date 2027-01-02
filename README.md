@@ -20,17 +20,25 @@ Một video là một lần đóng máy: nhờ AI (nếu có), quay từng cản
 - Không khoá, không phạt, không xếp hạng.
 - Thẻ nào có video hướng dẫn thì điền link vào `video` trong `the.py`, nút "Xem video hướng dẫn" tự hiện.
 
+## Nhân vật
+Màn đầu là nhân vật pixel tự vẽ, 7 kỹ năng tỏa ra xung quanh, kỹ năng đã tập thì sáng lên. Mỗi chặng xong nhân vật có thêm một món đồ: tai nghe, áo choàng, vương miện.
+Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk` là tóc dài, có mái, màu đen, đeo kính. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
+Biểu tượng kỹ năng ở `bieu_tuong.py`.
+
+## Trend theo ngày
+Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất vào luôn 2 ý gợi ý.
+
 ## Các màn
-`#` trang đầu (cuộn phim, 7 loại, 2 ý), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận thẻ, `#xuong` tổng quan 3 nhóm thẻ và 4 chặng, `#nhom/quay|dung|ai`, `#the/mã-thẻ`.
+`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` chọn nhiệm vụ (7 loại, 2 ý), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#the/mã-thẻ`.
 
 ## Nhớ trên máy
 Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
 
 ## Gắn vào app khác
-Chèn `kho.css`, `kho.js`, rồi gọi:
+Chèn `kho.css`, `nhan-vat.js`, `kho.js`, rồi gọi:
 
 ```js
-KhoYTuong(theCanGan, duLieu, {ai: maNguoiDung}) // trong app; ai chỉ để chia ý, không gửi đi đâu
+KhoYTuong(theCanGan, duLieu, {ai: maNguoiDung, nv: maDangNhanVat}) // trong app; ai chỉ để chia ý, không gửi đi đâu
 KhoYTuong(theCanGan, duLieu, {bam:true}) // trang riêng, mỗi ý có link riêng
 ```
 
