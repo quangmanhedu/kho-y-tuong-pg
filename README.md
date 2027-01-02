@@ -10,15 +10,21 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `kho.js`, `kho.css`: phần hiển thị, đóng gói riêng trong lớp `.kyt`.
 - `index.html`: trang chạy độc lập.
 
-## Các màn
-Trang đầu: dòng chặng đang tập, 7 loại video, 2 ý. Ý 1 vừa sức (chặng đang tập), ý 2 khó hơn một chút. 3 video đầu chỉ đưa ý dưới 10 phút. Không khoá gì: bấm loại nào cũng quay được.
-Chạm dòng chặng thì mở màn kỹ năng (`#ky-nang`): 5 kỹ năng, mỗi video tập 1–2 kỹ năng, chạm kỹ năng thì trang chọn 2 ý tập đúng kỹ năng đó.
-Bấm "Xong" ở cuối thì cộng vào kỹ năng. Thanh đếm số video đã tập, không phải điểm chấm.
-Chặng và kỹ năng tự tính trong `tao_du_lieu.py` (`CHANG`, `KY`, `ky_nang`, `chang`). Không có phạt, không xếp hạng.
-Link khác: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`.
+## Trò chơi "Xưởng phim"
+Một video là một lần đóng máy: nhờ AI (nếu có), quay từng cảnh, xem lại, dựng trong CapCut, đăng. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
 
-## Nhớ ý đang quay dở
-Lưu trên máy người xem (`localStorage.kyt_luu`): tối đa 5 ý đang dở, tới cảnh mấy, và cặp ý đã đổi trong ngày. Bấm "Xong" ở màn cuối thì xoá khỏi danh sách. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
+- **Thẻ** có 3 nhóm: Quay (5, `KY` trong `tao_du_lieu.py`), Dựng (10) và Nhờ AI (9), hai nhóm sau ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững. Đây là số lần tập, không phải điểm chấm.
+- **Mỗi loại video có bộ thẻ riêng** (`BO` trong `the.py`): 3 thẻ dựng, 3 thẻ AI, xếp từ dễ đến khó. Mỗi video chỉ tập 1 thẻ dựng và 1 thẻ AI, làm đủ 2 lần thì sang thẻ sau. Video không có lời thì bỏ các thẻ về lời.
+- **Mở dần ở trang Gợi ý:** video 1 chỉ quay, từ video 2 thêm bước dựng, từ video 4 thêm bước nhờ AI. Bước dựng và AI bỏ qua được.
+- **4 chặng**, chặng đầu cần 3 video, các chặng sau 5 video. Quay video khó hơn cũng tính cho chặng dễ.
+- Không khoá, không phạt, không xếp hạng.
+- Thẻ nào có video hướng dẫn thì điền link vào `video` trong `the.py`, nút "Xem video hướng dẫn" tự hiện.
+
+## Các màn
+`#` trang đầu (cuộn phim, 7 loại, 2 ý), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận thẻ, `#xuong` tổng quan 3 nhóm thẻ và 4 chặng, `#nhom/quay|dung|ai`, `#the/mã-thẻ`.
+
+## Nhớ trên máy
+Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
 
 ## Gắn vào app khác
 Chèn `kho.css`, `kho.js`, rồi gọi:

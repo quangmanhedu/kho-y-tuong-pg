@@ -226,6 +226,7 @@ for v in Y:
         h=VE.get(v['ma'],{}).get(c['goc'])
         if h:c['ve']=h
 from loi import loi
+import the
 import math
 LOI=loi();assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
 for v in Y:
@@ -239,7 +240,7 @@ for v in Y:
     v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],chang=CHANG,y=Y)
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],chang=CHANG,y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
 print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:
