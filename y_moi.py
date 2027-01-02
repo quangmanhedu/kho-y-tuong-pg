@@ -2,7 +2,7 @@
 def them(y):
     TET='2027-02-20'
     # ---------- GIỚI THIỆU KÊNH ----------
-    y('minh-la-ai','kenh','Mình là ai, nói trong 15 giây',1,1,10,[
+    y('minh-la-ai','kenh','Mình là ai, nói trong 20 giây',1,1,10,[
     ('mat',4,'Đứng ở quầy, vẫy tay.','Chào bạn, mình bán điện thoại ở đây.','Chào bạn'),
     ('mat',5,'Nói tên gọi ở nhà và tên khu vực.','Cứ gọi mình là… Mình ở…, đi làm gần nhà.','Mình là…'),
     ('mat',6,'Nói một điều bạn thích ngoài công việc.','Ngoài giờ làm mình mê nấu ăn, mà nấu hay cháy.','Ngoài giờ làm')],

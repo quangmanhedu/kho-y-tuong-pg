@@ -4,6 +4,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 
 ## Các file
 - `tao_du_lieu.py`: nơi sửa và thêm ý tưởng. Chạy `python tao_du_lieu.py`, file tự kiểm rồi ghi ra `data/y-tuong.json`.
+- `loi.py`: lời thoại đầy đủ từng cảnh. Sửa lời ở đây. `[ngoặc vuông]` là chỗ PG thay bằng chuyện của mình, trang tô vàng.
 - `y_moi.py`: các ý thêm sau, chia 4 nhóm: giới thiệu kênh, đời sống kể chuyện, bình phẩm, nói về sản phẩm. Ý theo dịp có ngày hết hạn `den`, quá ngày tự ẩn.
 - `data/y-tuong.json`: toàn bộ nội dung.
 - `kho.js`, `kho.css`: phần hiển thị, đóng gói riêng trong lớp `.kyt`.
@@ -12,6 +13,9 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 ## Các màn
 Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp, hai ý luôn khác nhóm. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
 Sau đó: xem qua, xem từng cảnh (nếu cần), quay. Link: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Không thêm lựa chọn vào màn đầu.
+
+## Nhớ ý đang quay dở
+Lưu trên máy người xem (`localStorage.kyt_luu`): tối đa 5 ý đang dở, tới cảnh mấy, và cặp ý đã đổi trong ngày. Bấm "Xong" ở màn cuối thì xoá khỏi danh sách. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
 
 ## Gắn vào app khác
 Chèn `kho.css`, `kho.js`, rồi gọi:

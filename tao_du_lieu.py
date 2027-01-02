@@ -194,12 +194,20 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 from y_moi import them
 them(y)
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.','Không dùng hình của người khác, không chê hãng khác.']
+from loi import loi
+import math
+LOI=loi();assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
+for v in Y:
+    assert len(LOI[v['ma']])==len(v['canh']),(v['ma'],len(LOI[v['ma']]),len(v['canh']))
+    for c,t in zip(v['canh'],LOI[v['ma']]):
+        if t!='=':c['noi']=t
+        c['giay']=max(c['giay'],math.ceil(len(c['noi'].split())/3.5)+1)
 for v in Y:
     assert v['kieu'] in {k[0] for k in K} and all(c['goc'] in GOC for c in v['canh']),v['ma']
     v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,y=Y)
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
 print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:
@@ -208,3 +216,4 @@ for v in Y:
         n=len(c['noi'].split())
         if n/c['giay']>4.2: print('nói quá nhanh:',v['ma'],n,'chữ trong',c['giay'],'giây')
 print({n:sum(v['nhom']==n for v in Y) for n in dict.fromkeys(v['nhom'] for v in Y)})
+G=sorted(sum(c['giay'] for c in v['canh']) for v in Y);print('dài video: ngắn nhất',G[0],'giữa',G[len(G)//2],'dài nhất',G[-1],'giây')

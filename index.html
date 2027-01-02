@@ -8,5 +8,5 @@
 <link rel="stylesheet" href="kho.css"><style>body{margin:0;background:#eef2ef}</style></head>
 <body><main id="kho"><p style="padding:24px">Đang mở kho ý tưởng…</p></main>
 <script src="kho.js"></script><script>
-fetch('data/y-tuong.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var ai='';try{ai=localStorage.kyt_ai||(localStorage.kyt_ai=String(Math.random()).slice(2,8))}catch(e){}KhoYTuong(document.getElementById('kho'),d,{bam:true,ai:ai})}).catch(function(){document.getElementById('kho').innerHTML='<p style="padding:24px">Chưa tải được. Kiểm tra mạng rồi mở lại trang.</p>'});
+fetch('data/y-tuong.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var ai='';try{ai=localStorage.kyt_ai||(localStorage.kyt_ai=String(Math.random()).slice(2,8))}catch(e){}KhoYTuong(document.getElementById('kho'),d,{bam:true,ai:ai,luu:{doc:function(){return JSON.parse(localStorage.kyt_luu||'null')},ghi:function(x){localStorage.kyt_luu=JSON.stringify(x)}}})}).catch(function(){document.getElementById('kho').innerHTML='<p style="padding:24px">Chưa tải được. Kiểm tra mạng rồi mở lại trang.</p>'});
 </script></body></html>
