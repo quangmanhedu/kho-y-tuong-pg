@@ -138,11 +138,14 @@ function veDau(){var t=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4))
  return ve1('Nhân vật')+'<h1 tabindex="-1">'+(t?'Tập: '+h(t.t.ten):'Nhiệm vụ hôm nay')+'</h1><p class="mo duoi">'+(t?'Hai video này đều tập được kỹ năng đó.':'Chọn một trong hai video.')+'</p>'+veLoai()+'<div class="hai">'+homNay().map(function(y,i){var z=dangDo(y.ma);
   return the(y,z?xongMay(z):(laMoi(y)?'<em>Trend mới</em>':S.loai?'':'<em>'+(y.chang>c?'Khó hơn một chút':i&&y.chang<c?'Nhẹ nhàng hơn':'Vừa sức')+'</em>')+gon(y),z?toiDau(z):'Quay ý này',y.ma+(z?'/quay':''))}).join('')+'</div><button class="khac" data-khac>Đổi hai ý khác</button>'
  +(L.do[0]?'<h2>Đang quay dở</h2>'+L.do.map(function(z){return'<button class="xem" data-di="'+z.ma+'"><span>'+h(tim(z.ma).ten)+'<span class="mo">'+xongMay(z)+'</span></span></button>'}).join(''):'')}
+/* ảnh thật nên chụp cho ý này; có người khác trong hình thì kèm câu xin phép để chép */
+var XIN='Em xin phép chụp chung một tấm và đăng lên kênh TikTok của em được không ạ?';
+var anhThat=function(y){return'<ul class="anh">'+y.anh.map(function(a){return'<li>'+h(a.ten)+(a.xin?' <u>Xin phép trước</u>':'')+'</li>'}).join('')+'</ul>'+(y.anh.some(function(a){return a.xin})?'<p class="mo">Câu xin phép: "'+XIN+'"</p>':'')};
 /* ---- xem qua một ý: quay gì và nhận được thẻ nào ---- */
 function veY(){var y=S.y,c=y.canh[0].noi,z=dangDo(y.ma),x=z||taoDo(y);return ve1('Nhiệm vụ')+'<h1 tabindex="-1">'+h(y.ten)+'</h1><p class="mo duoi">'+(z?xongMay(z):tt(y))+'</p>'+phim(y)
  +(c?'<p class="mo cach">Câu mở đầu</p><p class="mo-dau">'+noiHtml(c)+'</p>':'<p class="mo-dau cach">Video này không cần nói</p>')
  +'<button class="xem" data-di="'+y.ma+'/canh">Đọc kịch bản đầy đủ</button>'+(z?'<button class="xem" data-tudau>Quay lại từ đầu</button>':'')
- +'<h2>Phần thưởng kỹ năng</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,{quay:'Quay',dung:'Dựng',ai:'Sử dụng AI'}[timThe(m).n.ma])}).join('')+nutQuay(y)}
+ +'<h2>Ảnh thật nên chụp</h2>'+anhThat(y)+'<h2>Phần thưởng kỹ năng</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,{quay:'Quay',dung:'Dựng',ai:'Sử dụng AI'}[timThe(m).n.ma])}).join('')+nutQuay(y)}
 var nutQuay=function(y){var z=dangDo(y.ma);return'<div class="day">'+nut('data-di="'+y.ma+'/quay"',z?toiDau(z):'Bắt đầu quay')+'</div>'};
 /* kịch bản đầy đủ: từng cảnh ghi rõ làm gì, đặt máy sao, nói gì; lời liền mạch và chữ đăng bài nằm trong mục mở ra */
 var lienMach=function(y){return y.canh.map(function(c){return c.noi}).filter(Boolean).concat(y.hoi).join('\n\n')};
@@ -158,9 +161,9 @@ var linkVideo=function(t){return t.video?'<a class="phu" href="'+h(t.video)+'" t
 var cachLam=function(t,n){return n==='ai'?'<ol class="dan"><li>Bấm nút chép câu lệnh bên dưới.</li><li>Mở Gemini hoặc ChatGPT, dán vào rồi gửi'+(t.ma==='gop_y'?', kèm video (dưới 5 phút)':'')+'.</li><li>Đọc lại, sửa theo ý mình. AI có thể nói sai.'+(t.luc==='truoc'?' Có lời mới thì quay theo lời mới, trang này vẫn hiện lời cũ.':'')+'</li></ol>':'<ol class="dan">'+t.buoc.map(function(b){return'<li>'+h(b)+'</li>'}).join('')+'</ol>'};
 /* ---- làm từng bước, mỗi màn một việc ---- */
 function veQuay(){var x=S.x,y=tim(x.ma),n=y.canh.length,B=buoc(x),b=B[x.b],c=y.canh[b.i],dau,than,toi,bo='',t;
- if(b.k==='nho'){dau='Trước khi quay';toi='Quay cảnh 1';than='<p class="cau">'+h(y.nho)+'</p>'}
+ if(b.k==='nho'){dau='Trước khi quay';toi='Quay cảnh 1';than='<p class="cau c2">'+h(y.nho)+'</p><div><p class="mo">Ảnh thật nên chụp để chèn vào video</p>'+anhThat(y)+'</div>'}
  else if(b.k==='canh'){dau='Cảnh '+(b.i+1)+' trên '+n;toi=b.i<n-1?'Quay xong, cảnh tiếp':'Quay xong cảnh cuối';than='<div class="tren">'+hinh(c.ve||c.goc,c.chu)+'<div><h3>'+h(c.lam)+'</h3><p class="mo">'+h(D.goc[c.goc].dat)+'</p></div></div>'+(c.noi?'<div><p class="mo">Bạn nói, khoảng '+c.giay+' giây</p><p class="cau'+(c.noi.length>150?' c3':c.noi.length>70?' c2':'')+'">'+noiHtml(c.noi)+'</p></div>':'<p class="cau">Không cần nói, quay '+c.giay+' giây</p>')}
- else if(b.k==='xem'){dau='Xem lại';toi='Ổn rồi';than='<p class="cau">Quay đủ '+n+' cảnh rồi!</p><p>Mở từng cảnh xem hình có rõ, tiếng có nghe được không. Cảnh nào chưa ổn thì quay lại ngay.</p>'}
+ else if(b.k==='xem'){dau='Xem lại';toi='Ổn rồi';than='<p class="cau">Quay đủ '+n+' cảnh rồi!</p><p>Mở từng cảnh xem hình có rõ, tiếng có nghe được không. Cảnh nào chưa ổn thì quay lại ngay.</p><p><b>Ảnh thật đã chụp chưa?</b> Chụp luôn lúc còn ở đây, khỏi phải tạo ảnh.</p>'}
  else if(b.k==='dang'){dau='Trước khi đăng';toi='Đăng rồi, đóng máy';than='<div><p class="mo">Hỏi người xem một câu</p><p class="cau nho2">'+h(y.hoi)+'</p></div><ul class="dan">'+D.truoc_dang.map(function(t){return'<li>'+h(t)+'</li>'}).join('')+'</ul>'+nut('data-chep="dang"','Chép chữ đăng bài','phu')}
  else{t=lay(b.k==='ai'?D.ai:D.dung,b.k==='ai'?x.a:x.d);dau=b.k==='ai'?'Nhờ AI một việc':'Dựng trong CapCut';toi=b.k==='ai'?'Đã nhờ AI':'Dựng xong';bo='<button class="bo" data-bo>Bỏ qua bước này</button>';
   than='<div><p class="cau c2">'+h(t.ten)+'</p><p class="mo">'+h(t.mo)+'</p></div>'+cachLam(t,b.k)+linkVideo(t)+(b.k==='ai'?nut('data-chep="ai"','Chép câu lệnh','phu')+'<p class="mo">Đừng dán tên, số điện thoại hay ảnh của khách.</p>':'')}

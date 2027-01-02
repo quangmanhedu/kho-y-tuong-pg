@@ -75,3 +75,4 @@
 .kyt .kn>span{background:#fffaf0;padding:0 4px;margin-top:2px}.kyt .kn .cham{padding:3px;background:#fffaf0}.kyt .nv span{background:#fffaf0;display:table;margin:6px auto 0;padding:0 6px}
 .kyt .day{background:#fff3d6;border-top:3px solid var(--go)}.kyt .mung{background:linear-gradient(#bdeaff 74%,#9adf7f 0)}
 .kyt .mung.dinh{position:sticky;top:0;z-index:4;height:180px;border-bottom:3px solid var(--go)}.kyt .mung.dinh .px{height:170px}@media(max-height:560px){.kyt .mung.dinh{height:130px}.kyt .mung.dinh .px{height:122px}}
+.kyt .anh{list-style:none;margin:8px 0;padding:0;display:grid;gap:8px}.kyt .anh li{padding:12px 14px;background:#fffaf0;border-left:6px solid #f08a2c;line-height:1.45}.kyt .anh u{display:inline-block;padding:0 6px;background:#ffe3ea;color:#8a2440;font-size:14px;font-weight:600;text-decoration:none}

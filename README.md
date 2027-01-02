@@ -25,6 +25,9 @@ Màn đầu là nhân vật pixel tự vẽ, nền trời xanh bãi cỏ, 7 kỹ
 Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk_elmt` là tóc dài, có mái, màu đen, đeo kính, áo đen, mi dài, cười mỉm, bông tai. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk_elmt` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
 Biểu tượng kỹ năng ở `bieu_tuong.py`.
 
+## Ảnh thật
+Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*` là có người khác trong hình, trang tự nhắc xin phép. Không hướng dẫn tạo ảnh bằng AI.
+
 ## Trend theo ngày
 Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất vào luôn 2 ý gợi ý.
 

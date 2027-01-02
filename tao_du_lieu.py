@@ -194,7 +194,7 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 from y_moi import them
 them(y)
 import trend_ngay;trend_ngay.them(y)
-TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.','Không dùng hình của người khác, không chê hãng khác.']
+TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Khách có trong ảnh, video thì phải đồng ý trước. Không lộ số điện thoại, giấy tờ, không quay trẻ em.','Dùng ảnh thật bạn tự chụp, không dùng ảnh AI hay ảnh trên mạng. Không chê hãng khác.']
 # 7 loại hiện ở trang đầu. Loại mặc định theo kiểu, ý nào khác thì ghi ở RIENG
 LOAI=[('meo','Mẹo'),('san_pham','Sản phẩm'),('trend','Trend vui'),('nghi','Nghỉ ngơi'),('ke','Kể chuyện'),('binh','Bình phẩm'),('quen','Làm quen')]
 THEO_KIEU=dict(meo='meo',so_sanh='san_pham',top='meo',thu='san_pham',mo_hop='san_pham',tu_van='san_pham',ngay='nghi',chuyen='trend',hoi='trend',kenh='quen',ke='ke',binh='binh',sp='meo')
@@ -229,6 +229,10 @@ for v in Y:
 from loi import loi
 import the,bieu_tuong
 import math
+# ảnh thật nên chụp; ý nào chưa viết (trend mới) thì dùng câu chung
+from anh import anh
+ANH=anh({v['ma'] for v in Y});CHUA=[v['ma'] for v in Y if v['ma'] not in ANH and v['ma'] not in trend_ngay.NGAY];assert not CHUA,CHUA
+for v in Y:v['anh']=ANH.get(v['ma'],[dict(ten='Bạn đứng ở quầy, tay cầm Reno17')])
 for v in Y:
     if v['ma'] in trend_ngay.NGAY:v['ngay']=trend_ngay.NGAY[v['ma']]
 LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}

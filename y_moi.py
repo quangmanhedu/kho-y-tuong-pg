@@ -75,7 +75,7 @@ def them(y):
     ('di',6,'Quay chỗ người khách đó từng đứng.','Hôm đó bác đứng đúng chỗ này, cầm cái máy cũ.','Bác đứng ở đây'),
     ('mat',8,'Kể đoạn quan trọng nhất.','Bác không mua máy. Bác nhờ mình lấy lại ảnh của bà.','Bác nhờ một việc'),
     ('mat',6,'Dừng một nhịp rồi nói.','Từ hôm đó, ai nhờ gì về ảnh mình cũng cố.','')],
-    'Bạn có gặp ai một lần mà nhớ mãi không?','Lời là ví dụ, hãy kể chuyện thật của bạn. Không nêu tên, không tả để ai đó bị nhận ra.')
+    'Bạn có gặp ai một lần mà nhớ mãi không?','Lời là ví dụ, hãy kể chuyện thật của bạn. Khách đồng ý thì mới đăng ảnh chung. Chưa hỏi được thì đừng nêu tên hay tả rõ người đó.')
     y('may-dau-tien-ban','ke','Lần đầu mình bán được một chiếc máy',1,1,10,[
     ('mat',5,'Cười khi nhớ lại.','Chiếc máy đầu tiên mình bán được, tay mình run hơn tay khách.','Chiếc đầu tiên'),
     ('mat',7,'Kể lúc đó đã lúng túng thế nào.','Mình nói liền một hơi, khách chưa kịp hỏi câu nào.','Nói một hơi'),
@@ -330,7 +330,7 @@ def them(y):
     ('mat',5,'Nói như khoe với mẹ.','Hôm nay có chuyện vui: khách cũ dẫn thêm bạn tới.','Chuyện vui'),
     ('mat',7,'Kể câu khách đã nói.','Bác bảo bạn: cứ vào đây, con bé này chỉ kỹ lắm.','Chỉ kỹ lắm'),
     ('mat',6,'Nói bạn nghĩ gì.','Câu đó với mình quý hơn bán được máy.','Quý hơn bán máy')],
-    'Bạn hay quay lại cửa hàng nào, vì sao?','Kể chuyện thật. Không nêu tên, không quay mặt khách.')
+    'Bạn hay quay lại cửa hàng nào, vì sao?','Kể chuyện thật. Khách đồng ý thì mới nêu tên hay đăng ảnh chung.')
     y('muoi-hai-dieu','ke','12 tháng, 12 điều mình mong',1,1,15,[
     ('ban',5,'Viết số 1 đến 12 lên tờ giấy.','Năm mới, mình viết mười hai điều, mỗi tháng một điều.','12 điều'),
     ('ban',6,'Quay tay viết hai điều đầu.','Tháng một: ngủ sớm. Tháng hai: về nhà nhiều hơn.','Tháng 1, tháng 2'),

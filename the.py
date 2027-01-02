@@ -31,7 +31,7 @@ nghi=(['chinh_sang','cat_nhip','anh_bia'],['chu_dang','giong_minh','them_y']),
 ke=(['phu_de','cat_thua','anh_bia'],['hoi_nguoc','rut_gon','chu_dang']),
 binh=(['phu_de','hai_khung','tieng_dong'],['soat','mo_dau','gop_y']),
 quen=(['phu_de','anh_bia','cat_thua'],['giong_minh','chu_dang','them_y']))
-CHUNG='Yêu cầu chung: viết tiếng Việt, xưng "mình", câu ngắn, đọc thành tiếng nghe tự nhiên, không dùng giọng quảng cáo. Không tự thêm giá, quà, thông số hay tính năng mà mình chưa nêu. Chỗ trong [ngoặc vuông] giữ nguyên.'
+CHUNG='Yêu cầu chung: viết tiếng Việt, xưng "mình", câu ngắn, đọc thành tiếng nghe tự nhiên, không dùng giọng quảng cáo. Không tự thêm giá, quà, thông số hay tính năng mà mình chưa nêu. Chỗ trong [ngoặc vuông] giữ nguyên. Không tạo ảnh, chỗ nào cần hình thì gợi ý ảnh thật mình tự chụp được.'
 def du_lieu():
     d={x[0] for x in DUNG};a={x[0] for x in AI}
     assert set().union(*[set(b[0]) for b in BO.values()])==d and set().union(*[set(b[1]) for b in BO.values()])==a

@@ -389,7 +389,7 @@
    ]
   }
  },
- "ai_chung": "Yêu cầu chung: viết tiếng Việt, xưng \"mình\", câu ngắn, đọc thành tiếng nghe tự nhiên, không dùng giọng quảng cáo. Không tự thêm giá, quà, thông số hay tính năng mà mình chưa nêu. Chỗ trong [ngoặc vuông] giữ nguyên.",
+ "ai_chung": "Yêu cầu chung: viết tiếng Việt, xưng \"mình\", câu ngắn, đọc thành tiếng nghe tự nhiên, không dùng giọng quảng cáo. Không tự thêm giá, quà, thông số hay tính năng mà mình chưa nêu. Chỗ trong [ngoặc vuông] giữ nguyên. Không tạo ảnh, chỗ nào cần hình thì gợi ý ảnh thật mình tự chụp được.",
  "bt": {
   "may": [
    "...kkkkk...",
@@ -733,8 +733,8 @@
  "truoc_dang": [
   "Nói đúng những gì máy làm được. Chưa chắc thì thử lại.",
   "Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.",
-  "Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.",
-  "Không dùng hình của người khác, không chê hãng khác."
+  "Khách có trong ảnh, video thì phải đồng ý trước. Không lộ số điện thoại, giấy tờ, không quay trẻ em.",
+  "Dùng ảnh thật bạn tự chụp, không dùng ảnh AI hay ảnh trên mạng. Không chê hãng khác."
  ],
  "hashtag": [
   "OPPOThanhHóa"
@@ -860,6 +860,14 @@
    "nho": "Dùng ảnh mẫu, không mở thư viện ảnh riêng của bạn hay của khách.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Một tấm bạn tự chụp có biển, hoa hoặc món ăn, để lúc tìm là hiện ra"
+    },
+    {
+     "ten": "Bạn cầm Reno17 đang mở thư viện ảnh"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -907,6 +915,14 @@
    "nho": "Dùng công thức nấu ăn hoặc bài thơ. Không dùng hoá đơn, giấy tờ.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Tờ công thức nấu ăn viết tay thật"
+    },
+    {
+     "ten": "Bạn cầm Reno17 chụp tờ giấy đó"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -954,6 +970,14 @@
    "nho": "Dùng máy mẫu, tắt thông báo trước khi quay.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Màn hình trước khi dọn"
+    },
+    {
+     "ten": "Màn hình sau khi dọn"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1008,6 +1032,14 @@
    "nho": "Chụp cả ba tấm cùng một máy, cùng một lúc trong ngày.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Ba tấm ly nước thật, chụp bằng chính máy trong video"
+    },
+    {
+     "ten": "Bạn cầm Reno17 lúc đang chụp ly nước"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1055,6 +1087,14 @@
    "nho": "So máy OPPO với máy OPPO. Không chê hãng khác.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Bạn cầm máy cũ của mình và Reno17, mỗi tay một máy"
+    },
+    {
+     "ten": "Một tấm cũ chụp bằng máy cũ của bạn"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -1102,6 +1142,14 @@
    "nho": "Lau sạch dấu tay trước khi quay.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Bạn cầm hai chiếc Reno17 khác màu"
+    },
+    {
+     "ten": "Mỗi màu một tấm cạnh món đồ cùng tông"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1156,6 +1204,14 @@
    "nho": "Không hứa máy dùng được thêm bao nhiêu giờ.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Màn hình phần pin trên máy của bạn"
+    },
+    {
+     "ten": "Bạn cầm máy ở chỗ nắng ngoài cửa shop"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -1210,6 +1266,15 @@
    "nho": "Đùa nhẹ, tự đóng vai. Không nhại khách thật.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn đứng ở quầy của mình"
+    },
+    {
+     "ten": "Bạn và đồng nghiệp cùng diễn",
+     "xin": 1
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -1281,6 +1346,14 @@
    "nho": "Nói tên chỗ thật cho người ở đây dễ tìm. Tránh quay rõ mặt người lạ.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Ba góc thật gần shop, tự chụp bằng Reno17"
+    },
+    {
+     "ten": "Bạn đứng ở góc bạn thích nhất, tay cầm Reno17"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -1328,6 +1401,14 @@
    "nho": "Cùng món, cùng góc, cùng máy. Tấm nào xấu cũng cứ để, người xem tin hơn.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Món ăn chụp buổi trưa"
+    },
+    {
+     "ten": "Đúng món đó chụp buổi tối, cùng góc"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1375,6 +1456,15 @@
    "nho": "Nghe sao nói vậy. Lời ở cảnh cuối chỉ là ví dụ, hãy nói kết quả thật.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Chỗ ồn thật bạn đang đứng"
+    },
+    {
+     "ten": "Đồng nghiệp đang nghe máy trong shop",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "mat"
@@ -1422,6 +1512,14 @@
    "nho": "Chỉ nói kết quả của máy vừa thử, không nói thay cho mọi máy.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Màn hình số pin lúc bắt đầu"
+    },
+    {
+     "ten": "Màn hình số pin sau một tiếng"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1476,6 +1574,14 @@
    "nho": "Chọn chỗ thật yên. Để máy quay gần tay thì tiếng mới rõ.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Hộp máy thật trước khi mở"
+    },
+    {
+     "ten": "Bạn cầm máy vừa mở hộp"
+    }
+   ],
    "ky": [
     "may"
    ],
@@ -1515,6 +1621,14 @@
    "nho": "Đọc đúng món có trong hộp bạn đang mở. Hộp khác có thể khác.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Mọi món trong hộp xếp ra bàn, chụp từ trên xuống"
+    },
+    {
+     "ten": "Bạn cầm Reno17 vừa lấy ra"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1562,6 +1676,14 @@
    "nho": "Quay máy của bạn hoặc máy mẫu. Máy của khách thì phải xin phép.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Máy trước khi lên đồ"
+    },
+    {
+     "ten": "Bạn cầm máy đã lắp ốp xong"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -1616,6 +1738,15 @@
    "nho": "Nói cách chọn, chưa cần nói tên máy hay giá.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Một món đồ nhỏ chụp thật bằng Reno17"
+    },
+    {
+     "ten": "Người bán online quen cầm máy chụp hàng",
+     "xin": 1
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -1663,6 +1794,14 @@
    "nho": "Không quay học sinh, trẻ em. Không nói giá.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Góc học có máy mẫu đang mở bài học"
+    },
+    {
+     "ten": "Bạn cầm chiếc máy bạn gợi ý"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -1717,6 +1856,14 @@
    "nho": "Nói thật lòng. Nhắc người xem lưu dữ liệu quan trọng trước khi xoá.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Màn hình bộ nhớ trước khi dọn"
+    },
+    {
+     "ten": "Màn hình bộ nhớ sau khi dọn"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -1771,6 +1918,14 @@
    "nho": "Không quay kho, phiếu, bảng giá nội bộ.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Cửa shop lúc chưa mở"
+    },
+    {
+     "ten": "Quầy sáng đèn, bạn đứng bên kệ Reno17"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -1818,6 +1973,14 @@
    "nho": "Quay đúng giờ nghỉ, khi shop cho phép.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Hộp cơm trưa của bạn hôm nay"
+    },
+    {
+     "ten": "Con đường hoặc quán quen cạnh shop"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -1865,6 +2028,14 @@
    "nho": "Cảnh cuối nhờ đồng nghiệp đứng vai khách.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Mưa thật nhìn từ cửa shop"
+    },
+    {
+     "ten": "Bạn đứng ở quầy ngày mưa"
+    }
+   ],
    "ky": [
     "phoi",
     "ke"
@@ -1912,6 +2083,12 @@
    "nho": "Khách là đồng nghiệp đóng. Kết phải vui, không làm khách quê.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn và đồng nghiệp đóng vai khách",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi"
    ],
@@ -1958,6 +2135,14 @@
    "nho": "Cảnh 3 chọn đúng một mẹo bạn làm thật thạo.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn cầm Reno17 ở quầy"
+    },
+    {
+     "ten": "Ảnh ngày đầu đi làm của bạn, nếu còn"
+    }
+   ],
    "ky": [
     "phoi"
    ],
@@ -2004,6 +2189,15 @@
    "nho": "Câu cuối sửa theo giờ đóng cửa thật của shop.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn và đồng nghiệp đóng vai khách",
+     "xin": 1
+    },
+    {
+     "ten": "Cửa shop lúc trời tối"
+    }
+   ],
    "ky": [
     "phoi"
    ],
@@ -2050,6 +2244,15 @@
    "nho": "Chỉ quay con số, không quay ảnh riêng. Hỏi ý từng người trước.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Chụp chung với người vừa trả lời",
+     "xin": 1
+    },
+    {
+     "ten": "Màn hình chỉ có con số ảnh của bạn"
+    }
+   ],
    "ky": [
     "phoi",
     "mat"
@@ -2097,6 +2300,16 @@
    "nho": "Lời ở đây là ví dụ. Để mỗi người nói đúng chuyện nhà mình.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Bạn chụp cùng mẹ",
+     "xin": 1
+    },
+    {
+     "ten": "Mẹ đang cầm điện thoại, nhìn từ phía sau cũng được",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "mat"
@@ -2144,6 +2357,15 @@
    "nho": "Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Chụp chung cả nhóm vừa trả lời",
+     "xin": 1
+    },
+    {
+     "ten": "Bạn ở quầy"
+    }
+   ],
    "ky": [
     "phoi",
     "mat"
@@ -2184,6 +2406,14 @@
    "nho": "Chỉ nói tên gọi và khu vực. Không nói số điện thoại, địa chỉ nhà.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn đứng ở quầy, tay cầm Reno17"
+    },
+    {
+     "ten": "Bạn lúc làm việc mình thích ngoài giờ"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -2230,6 +2460,14 @@
    "nho": "Chỉ hứa những thứ bạn làm được đều.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn ở quầy, tay cầm Reno17"
+    },
+    {
+     "ten": "Quầy nhìn từ phía khách"
+    }
+   ],
    "ky": [
     "mat",
     "may"
@@ -2270,6 +2508,14 @@
    "nho": "Lời ở cảnh 2 là ví dụ. Hãy kể lý do thật của bạn.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn lúc đang tự quay video"
+    },
+    {
+     "ten": "Chỗ bạn hay đứng quay"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2320,6 +2566,17 @@
    "nho": "Đi bộ mà quay. Không vừa chạy xe vừa quay.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Biển hiệu shop"
+    },
+    {
+     "ten": "Một chỗ trên đường ai ở đây cũng biết"
+    },
+    {
+     "ten": "Bạn đứng trước cửa shop"
+    }
+   ],
    "ky": [
     "may"
    ],
@@ -2373,6 +2630,11 @@
    "nho": "Thay bằng chuyện của bạn. Đăng xong nhớ vào bình luận trả lời.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Ảnh thật của hai điều đúng, đăng ở bình luận khi trả lời"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -2419,6 +2681,17 @@
    "nho": "Tránh quay giấy tờ, màn hình máy tính, kho.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Quầy nhìn từ phía khách"
+    },
+    {
+     "ten": "Món đồ riêng của bạn ở quầy"
+    },
+    {
+     "ten": "Bạn đứng cạnh kệ Reno17"
+    }
+   ],
    "ky": [
     "may"
    ],
@@ -2458,6 +2731,14 @@
    "nho": "Tự đùa mình thôi, không đùa đồng nghiệp mới.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Ảnh cũ của bạn hồi mới đi làm"
+    },
+    {
+     "ten": "Bạn bây giờ, đứng đúng chỗ đó"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2498,6 +2779,11 @@
    "nho": "Đã hứa thì đăng đủ. Chưa chắc thì hứa ba ngày.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn cầm Reno17, giơ tay ra dấu số ngày"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -2537,6 +2823,14 @@
    "nho": "Thử trước trên máy mẫu. Mỗi máy để chỗ hơi khác nhau.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn ở quầy, tay cầm Reno17"
+    },
+    {
+     "ten": "Mẩu giấy ghi câu khách hay hỏi, do bạn tự viết"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -2583,6 +2877,12 @@
    "nho": "Hỏi ý trước khi quay. Ai không thích lên hình thì chỉ thu tiếng.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn chụp chung với đồng nghiệp ở quầy",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "mat"
@@ -2630,6 +2930,14 @@
    "nho": "Giữ lại cảnh hỏng khi quay video khác, đừng xoá.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Ảnh chụp từ chính những cảnh quay hỏng của bạn"
+    },
+    {
+     "ten": "Bạn lúc đang dựng máy để quay"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2670,6 +2978,14 @@
    "nho": "Che tin nhắn riêng khi quay màn hình. Đã hứa thì làm.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Màn hình số người theo dõi của kênh"
+    },
+    {
+     "ten": "Bạn cầm tờ giấy viết tay chữ cảm ơn"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -2713,9 +3029,21 @@
     }
    ],
    "hoi": "Bạn có gặp ai một lần mà nhớ mãi không?",
-   "nho": "Lời là ví dụ, hãy kể chuyện thật của bạn. Không nêu tên, không tả để ai đó bị nhận ra.",
+   "nho": "Lời là ví dụ, hãy kể chuyện thật của bạn. Khách đồng ý thì mới đăng ảnh chung. Chưa hỏi được thì đừng nêu tên hay tả rõ người đó.",
    "nhom": "doi_song",
    "loai": "ke",
+   "anh": [
+    {
+     "ten": "Bạn chụp chung với người khách đó, nếu gặp lại",
+     "xin": 1
+    },
+    {
+     "ten": "Chỗ khách từng đứng ở quầy"
+    },
+    {
+     "ten": "Món quà hay lời nhắn khách để lại, che tên"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2756,6 +3084,18 @@
    "nho": "Kể đúng chuyện của bạn. Không nói giá, không nêu tên khách.",
    "nhom": "doi_song",
    "loai": "ke",
+   "anh": [
+    {
+     "ten": "Quầy nơi bạn bán chiếc máy đầu tiên"
+    },
+    {
+     "ten": "Ảnh bạn hồi đó, nếu còn"
+    },
+    {
+     "ten": "Bạn chụp chung với khách đó, nếu còn liên lạc",
+     "xin": 1
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2796,6 +3136,14 @@
    "nho": "Không chê máy cũ hay hãng nào. Chỉ kể kỷ niệm.",
    "nhom": "doi_song",
    "loai": "ke",
+   "anh": [
+    {
+     "ten": "Chiếc điện thoại cũ của bạn, nếu còn giữ"
+    },
+    {
+     "ten": "Bạn cầm máy cũ và Reno17 cạnh nhau"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2843,6 +3191,14 @@
    "nho": "Đổi áo hoặc đổi chỗ đứng để phân biệt hai vai.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Ảnh thật của bạn 10 năm trước"
+    },
+    {
+     "ten": "Bạn bây giờ, đứng giống dáng cũ"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2890,6 +3246,15 @@
    "nho": "Tự diễn một mình, không cần gọi thật. Không cười cợt người lớn tuổi.",
    "nhom": "doi_song",
    "loai": "ke",
+   "anh": [
+    {
+     "ten": "Bạn chụp cùng mẹ",
+     "xin": 1
+    },
+    {
+     "ten": "Bạn đang gọi về nhà"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -2939,6 +3304,14 @@
    "nho": "Đừng quay mặt người nhà khi chưa hỏi.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Mâm cơm nhà hôm nay, chụp từ trên xuống"
+    },
+    {
+     "ten": "Món bạn thích nhất, chụp gần"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -2988,6 +3361,18 @@
    "nho": "Xin phép người bán trước khi quay gần. Tránh quay rõ mặt người khác.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Cổng chợ buổi sáng"
+    },
+    {
+     "ten": "Món chỉ quê bạn có"
+    },
+    {
+     "ten": "Người bán quen ở chợ",
+     "xin": 1
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -3035,6 +3420,14 @@
    "nho": "Chọn từ vui, không chọn từ tục. Không nhại giọng vùng khác.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Một góc quê bạn, tự chụp"
+    },
+    {
+     "ten": "Đồ vật hoặc cảnh đúng với từ đó"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -3084,6 +3477,14 @@
    "nho": "Tin nhắn trong hình phải là tự soạn, không dùng tin thật của khách.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Ly nước buổi sáng của bạn"
+    },
+    {
+     "ten": "Chỗ bạn đi chơi chiều nay"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -3131,6 +3532,14 @@
    "nho": "Sửa giờ theo shop mình. Không quay ổ khoá, két, chỗ cất hàng.",
    "nhom": "doi_song",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Shop lúc tắt đèn"
+    },
+    {
+     "ten": "Con đường bạn về nhà"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -3178,6 +3587,15 @@
    "nho": "Thay bằng điều bạn nghiệm ra thật.",
    "nhom": "doi_song",
    "loai": "ke",
+   "anh": [
+    {
+     "ten": "Bạn đang tư vấn cho khách",
+     "xin": 1
+    },
+    {
+     "ten": "Quầy lúc vắng"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -3228,6 +3646,17 @@
    "nhom": "doi_song",
    "den": "2027-02-06",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Góc nhà trước khi dọn"
+    },
+    {
+     "ten": "Góc nhà sau khi dọn"
+    },
+    {
+     "ten": "Món nhà bạn tự làm"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -3275,6 +3704,14 @@
    "nho": "Chỉ dùng clip công ty gửi. Đăng nguyên clip, không có bạn, sẽ bị coi là reup.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Bạn cầm đúng chiếc máy có trong clip"
+    },
+    {
+     "ten": "Ảnh bạn tự chụp bằng tính năng vừa nói"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -3322,6 +3759,11 @@
    "nho": "Kể lại bằng lời, không cần chiếu video người khác. Không thử mẹo có lửa, nước, tháo máy.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Kết quả thật trên máy bạn vừa thử"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -3369,6 +3811,14 @@
    "nho": "Dùng máy khô để diễn, không làm ướt máy thật. Không hứa máy sẽ cứu được.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Nắm gạo thật và khăn khô trên bàn"
+    },
+    {
+     "ten": "Bạn lau máy mẫu bằng khăn"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -3409,6 +3859,14 @@
    "nho": "Chưa có bình luận thì lấy câu khách hay hỏi ở quầy. Không đôi co với người chê.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Màn hình bình luận đó, che tên người hỏi"
+    },
+    {
+     "ten": "Bạn cầm máy làm theo câu hỏi"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -3449,6 +3907,14 @@
    "nho": "Chỉ dùng video của chính bạn.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Ảnh chụp từ video đầu tiên của bạn"
+    },
+    {
+     "ten": "Bạn bây giờ ở đúng chỗ đó"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -3489,6 +3955,12 @@
    "nho": "Hỏi đồng nghiệp trước và gắn tên kênh của bạn ấy.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Bạn chụp chung với đồng nghiệp đó",
+     "xin": 1
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -3536,6 +4008,15 @@
    "nho": "Chụp mới, không lấy ảnh của người khác để so.",
    "nhom": "binh",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Tấm bạn vừa tự chụp theo kiểu đó bằng Reno17"
+    },
+    {
+     "ten": "Cảnh hậu trường lúc loay hoay tạo dáng",
+     "xin": 1
+    }
+   ],
    "ky": [
     "mat",
     "may"
@@ -3583,6 +4064,14 @@
    "nho": "Dùng ảnh đồ vật, phong cảnh. Ảnh có người thì phải hỏi.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Hai tấm đồng nghiệp chụp bằng Reno17"
+    },
+    {
+     "ten": "Một tấm bạn chụp để so"
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -3623,6 +4112,11 @@
    "nho": "Tự diễn, không ghép cảnh phim thật.",
    "nhom": "binh",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn đang nghe điện thoại ở quầy"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -3662,6 +4156,15 @@
    "nho": "Chỉ mượn cách làm, tự quay cảnh của mình. Bỏ qua trend nguy hiểm hoặc chê bai ai.",
    "nhom": "binh",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn làm trend đó ngay tại quầy"
+    },
+    {
+     "ten": "Cả nhóm cùng làm",
+     "xin": 1
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -3701,6 +4204,14 @@
    "nho": "Không chê máy hãng nào.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Chiếc máy bạn đang dùng hằng ngày"
+    },
+    {
+     "ten": "Bạn đứng ở quầy"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -3748,6 +4259,14 @@
    "nho": "Dùng hai máy OPPO. Đăng xong nhớ trả lời ở bình luận.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Hai tấm cùng cảnh, chụp bằng hai máy OPPO"
+    },
+    {
+     "ten": "Bạn cầm hai máy đó"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -3788,6 +4307,14 @@
    "nho": "Nói ý của mình, không khẳng định thay hãng.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Bạn cầm Reno17"
+    },
+    {
+     "ten": "Một tấm bạn tự chụp làm bạn đổi ý"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -3835,6 +4362,14 @@
    "nho": "Ảnh ra sao để vậy. Chỉ nói về tấm vừa chụp.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Con đường trước shop, chụp đêm bằng Reno17"
+    },
+    {
+     "ten": "Bạn đứng trước cửa shop buổi tối, tay cầm Reno17"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -3882,6 +4417,16 @@
    "nho": "Hỏi ý đồng nghiệp trước khi đăng ảnh có mặt họ.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Đồng nghiệp đứng ngược nắng, tấm chưa chạm",
+     "xin": 1
+    },
+    {
+     "ten": "Đúng chỗ đó, tấm đã chạm vào mặt",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -3922,6 +4467,18 @@
    "nho": "Dùng tin nhắn tự soạn. Tên mục có thể khác tuỳ máy.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Màn hình chữ nhỏ"
+    },
+    {
+     "ten": "Màn hình chữ to"
+    },
+    {
+     "ten": "Ba mẹ đang đọc tin nhắn chữ to",
+     "xin": 1
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -3969,6 +4526,14 @@
    "nho": "Dùng hai máy mẫu. Không quay danh bạ, tin nhắn thật.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Máy cũ và Reno17 cạnh nhau"
+    },
+    {
+     "ten": "Cùng một tấm ảnh hiện trên hai máy"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4019,6 +4584,14 @@
    "nho": "Lau sạch mặt lưng. Gọi đúng tên màu ghi trên hộp.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Reno17 đặt trên áo thật của bạn"
+    },
+    {
+     "ten": "Bạn mặc áo đó, tay cầm Reno17"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4059,6 +4632,14 @@
    "nho": "Thử trước vì mỗi máy mở một kiểu. Dùng video của chính bạn.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Màn hình đang chia đôi trên máy bạn"
+    },
+    {
+     "ten": "Bạn cầm Reno17 đang chia đôi màn hình"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4106,6 +4687,12 @@
    "nho": "Dựng máy chỗ chắc, không để sát mép bàn.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Cả nhóm chụp bằng hẹn giờ, đủ người",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -4146,6 +4733,14 @@
    "nho": "Không ép, không doạ con vật. Thử trước xem máy giữ nút nào.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Con vật nhà bạn, chụp bằng Reno17"
+    },
+    {
+     "ten": "Bạn chụp cùng con vật đó"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4193,6 +4788,14 @@
    "nho": "Nói về sở thích, không nói xấu máy. Dùng đúng máy đang cầm.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Bàn tay bạn cầm máy, thấy rõ cỡ máy"
+    },
+    {
+     "ten": "Bạn đứng cầm máy ở quầy"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -4233,6 +4836,14 @@
    "nho": "Tin thoại phải do bạn tự thu. Nghe sao nói vậy.",
    "nhom": "san_pham",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Máy đặt trên bàn lúc đang thử loa"
+    },
+    {
+     "ten": "Bạn đứng cách máy vài bước"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4281,6 +4892,16 @@
    "nhom": "san_pham",
    "den": "2027-02-20",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Ba kiểu ảnh thật, chụp bằng Reno17",
+     "xin": 1
+    },
+    {
+     "ten": "Ảnh Tết cũ của nhà bạn",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -4329,6 +4950,15 @@
    "nhom": "san_pham",
    "den": "2027-02-06",
    "loai": "san_pham",
+   "anh": [
+    {
+     "ten": "Bạn chụp cùng ba mẹ",
+     "xin": 1
+    },
+    {
+     "ten": "Màn hình đã chỉnh chữ to"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -4369,6 +4999,14 @@
    "nho": "Dùng ảnh bạn tự chụp, không có mặt người lạ.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Tấm nghiêng bạn tự chụp"
+    },
+    {
+     "ten": "Đúng tấm đó sau khi sửa"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4409,6 +5047,11 @@
    "nho": "Thử trước trên máy mẫu xem bật ở đâu. Không bấm máy khi đang chạy xe.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Bạn một tay xách đồ, một tay cầm Reno17"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4449,6 +5092,14 @@
    "nho": "Nói chậm, không cần diễn. Nhớ trả lời từng bình luận đầu tiên.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Quầy lúc vắng"
+    },
+    {
+     "ten": "Bạn ở quầy, nhìn ống kính"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -4488,6 +5139,14 @@
    "nho": "Ngày sau đánh số tiếp. Bỏ một ngày thì quay tiếp, không cần làm lại.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn cầm tờ giấy ghi \"Ngày 1\""
+    },
+    {
+     "ten": "Chỗ bạn hay đứng quay"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -4534,6 +5193,14 @@
    "nho": "Nói cách bạn đã làm thật. Có thể đổi ba việc này.",
    "nhom": "kenh",
    "loai": "quen",
+   "anh": [
+    {
+     "ten": "Ảnh bạn hồi còn ngại máy quay"
+    },
+    {
+     "ten": "Bạn đang tự quay video"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -4580,6 +5247,15 @@
    "nho": "Khách do đồng nghiệp đóng.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Tờ lời thoại viết tay của bạn"
+    },
+    {
+     "ten": "Bạn và đồng nghiệp đóng vai khách",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "mat"
@@ -4627,6 +5303,12 @@
    "nho": "Tập không quay hai lần trước. Dùng máy mẫu, nhẹ tay.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Cả quầy chụp chung sau khi quay xong",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi"
    ],
@@ -4673,6 +5355,12 @@
    "nho": "Chỉ quay khi vắng khách. Khách do đồng nghiệp đóng.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn và đồng nghiệp tạo dáng ở quầy",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi"
    ],
@@ -4709,9 +5397,18 @@
     }
    ],
    "hoi": "Bạn hay quay lại cửa hàng nào, vì sao?",
-   "nho": "Kể chuyện thật. Không nêu tên, không quay mặt khách.",
+   "nho": "Kể chuyện thật. Khách đồng ý thì mới nêu tên hay đăng ảnh chung.",
    "nhom": "doi_song",
    "loai": "ke",
+   "anh": [
+    {
+     "ten": "Bạn chụp chung với hai người khách",
+     "xin": 1
+    },
+    {
+     "ten": "Quầy nơi bạn gặp họ"
+    }
+   ],
    "ky": [
     "ke",
     "mat"
@@ -4755,6 +5452,14 @@
    "nhom": "doi_song",
    "den": "2027-02-20",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Tờ giấy 12 điều viết tay"
+    },
+    {
+     "ten": "Bạn cầm tờ giấy, che bớt một dòng"
+    }
+   ],
    "ky": [
     "may"
    ],
@@ -4802,6 +5507,17 @@
    "nhom": "doi_song",
    "den": "2027-02-06",
    "loai": "nghi",
+   "anh": [
+    {
+     "ten": "Quầy trước khi dọn"
+    },
+    {
+     "ten": "Quầy sau khi dọn, cùng một chỗ đứng"
+    },
+    {
+     "ten": "Bạn đứng cạnh chậu hoa ở quầy"
+    }
+   ],
    "ky": [
     "ke",
     "may"
@@ -4842,6 +5558,11 @@
    "nho": "Dùng máy mẫu hoặc máy của bạn. Không chê ai dùng ít hay nhiều.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Màn hình bộ nhớ trên máy bạn"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -4889,6 +5610,11 @@
    "nho": "Đùa vui, không khuyên gì về pin.",
    "nhom": "binh",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Màn hình số pin của bạn ngay lúc này"
+    }
+   ],
    "ky": [
     "mat"
    ],
@@ -4928,6 +5654,11 @@
    "nho": "Nói \"chưa chắc\", không khẳng định thay hãng, không hứa thêm giờ pin.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Màn hình phần pin trên máy bạn"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -4968,6 +5699,11 @@
    "nho": "Tin tự soạn, link giả không bấm được. Không dùng tên ngân hàng, công ty thật.",
    "nhom": "binh",
    "loai": "binh",
+   "anh": [
+    {
+     "ten": "Màn hình tin nhắn do bạn tự soạn"
+    }
+   ],
    "ky": [
     "mat",
     "noi"
@@ -5015,6 +5751,15 @@
    "nho": "Khách do đồng nghiệp đóng. Không bịa câu trả lời.",
    "nhom": "doi_song",
    "loai": "trend",
+   "anh": [
+    {
+     "ten": "Bạn và đồng nghiệp đóng vai khách",
+     "xin": 1
+    },
+    {
+     "ten": "Bạn đang tra lại câu trả lời trên máy mẫu"
+    }
+   ],
    "ky": [
     "phoi"
    ],
@@ -5068,6 +5813,12 @@
    "nho": "Cố ý chụp lỗi bằng cùng một máy. Hỏi ý người mẫu trước khi đăng.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Ba tấm lỗi và một tấm đẹp, cùng một người mẫu",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -5108,6 +5859,12 @@
    "nho": "Hỏi ý người được chụp. Mặc đồ kín đáo vì máy để thấp.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Hai tấm cùng người, máy để thường và máy lật ngược",
+     "xin": 1
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -5148,6 +5905,14 @@
    "nho": "Không bẻ hoa, không giẫm vào luống.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Khóm hoa thật gần shop, chụp bằng Reno17"
+    },
+    {
+     "ten": "Bạn ngồi hạ máy ngang bông hoa"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -5196,6 +5961,15 @@
    "nhom": "san_pham",
    "den": "2027-02-20",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Người mẫu áo dài chụp bằng Reno17",
+     "xin": 1
+    },
+    {
+     "ten": "Bạn mặc áo dài, tay cầm Reno17"
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -5245,6 +6019,14 @@
    "nhom": "san_pham",
    "den": "2027-02-07",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Pháo hoa hoặc đèn đường bạn tự chụp"
+    },
+    {
+     "ten": "Bạn tì máy vào lan can lúc chụp"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -5285,6 +6067,15 @@
    "nho": "Thử trước trên máy mẫu, mỗi máy để mục này một chỗ.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Đồng nghiệp đang mượn máy của bạn",
+     "xin": 1
+    },
+    {
+     "ten": "Màn hình lúc đang ghim"
+    }
+   ],
    "ky": [
     "phoi",
     "noi"
@@ -5332,6 +6123,14 @@
    "nho": "Dùng máy mẫu. Nhắc người xem xem kỹ trước khi xoá.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Màn hình bộ nhớ trước khi dọn"
+    },
+    {
+     "ten": "Màn hình bộ nhớ sau khi dọn"
+    }
+   ],
    "ky": [
     "noi",
     "may"
@@ -5379,6 +6178,14 @@
    "nho": "Dùng hình có sẵn trong máy hoặc hình bạn chụp.",
    "nhom": "san_pham",
    "loai": "meo",
+   "anh": [
+    {
+     "ten": "Ba màn hình thật sau khi đổi"
+    },
+    {
+     "ten": "Bạn cầm Reno17 với kiểu bạn thích nhất"
+    }
+   ],
    "ky": [
     "noi",
     "may"
