@@ -11,8 +11,11 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `index.html`: trang chạy độc lập.
 
 ## Các màn
-Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp, hai ý luôn khác loại. Hàng trên cùng là 7 loại (`LOAI` trong `tao_du_lieu.py`): bấm loại nào thì hai ý đổi theo loại đó. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
-Sau đó: xem qua, xem từng cảnh (nếu cần), quay. Link: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Không thêm lựa chọn vào màn đầu.
+Trang đầu: dòng chặng đang tập, 7 loại video, 2 ý. Ý 1 vừa sức (chặng đang tập), ý 2 khó hơn một chút. 3 video đầu chỉ đưa ý dưới 10 phút. Không khoá gì: bấm loại nào cũng quay được.
+Chạm dòng chặng thì mở màn kỹ năng (`#ky-nang`): 5 kỹ năng, mỗi video tập 1–2 kỹ năng, chạm kỹ năng thì trang chọn 2 ý tập đúng kỹ năng đó.
+Bấm "Xong" ở cuối thì cộng vào kỹ năng. Thanh đếm số video đã tập, không phải điểm chấm.
+Chặng và kỹ năng tự tính trong `tao_du_lieu.py` (`CHANG`, `KY`, `ky_nang`, `chang`). Không có phạt, không xếp hạng.
+Link khác: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`.
 
 ## Nhớ ý đang quay dở
 Lưu trên máy người xem (`localStorage.kyt_luu`): tối đa 5 ý đang dở, tới cảnh mấy, và cặp ý đã đổi trong ngày. Bấm "Xong" ở màn cuối thì xoá khỏi danh sách. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
