@@ -23,29 +23,39 @@ hai:function(){return nen+quay+may(8,48,34)+'<circle cx="25" cy="74" r="8" fill=
 di:function(){return'<g class="lia"><rect x="-12" width="120" height="160" fill="var(--tuong)"/><rect x="-12" y="120" width="120" height="40" fill="var(--san)"/><rect x="4" y="34" width="34" height="86" fill="#fff"/><rect x="8" y="39" width="26" height="81" fill="#bcd8e4"/><circle cx="30" cy="84" r="1.8" fill="var(--may)"/><rect x="48" y="88" width="52" height="36" rx="3" fill="var(--x)"/>'+lung(54,66,10)+lung(70,66,10)+lung(86,66,10)+'<rect x="48" y="36" width="44" height="12" rx="2" fill="var(--vang)"/></g>'},
 doi:function(){return nen+nguoi(21,62,.92,'var(--x)','#2b211c')+nguoi(69,68,.92,'#c77b4a','#4a3224')+'<rect y="124" width="90" height="36" fill="var(--san)"/>'+may(39,106,11)},
 khach:function(){return nen+nguoi(45,48,.95,'var(--x)','#2b211c')+'<rect y="104" width="90" height="56" fill="var(--xd)"/><rect y="100" width="90" height="7" fill="#fff"/>'+lung(12,82,9)+lung(70,82,9)+'<path d="M6 160c0-14 6-22 13-22s11 8 11 22zM60 160c0-14 4-22 11-22s13 8 13 22z" fill="var(--da)"/>'},
+/* hình riêng cho cảnh không ở quầy: mâm cơm, tờ giấy, áo, ngoài đường, trong nhà */
+mam:function(){return'<rect width="90" height="160" fill="#e6d8c3"/><circle cx="45" cy="80" r="40" fill="#b9854f"/><circle cx="45" cy="80" r="36" fill="#cf9a62"/><circle cx="32" cy="66" r="12" fill="#fff"/><circle cx="32" cy="66" r="8" fill="#4f9a70"/><circle cx="59" cy="68" r="12" fill="#fff"/><circle cx="59" cy="68" r="8" fill="#d98a4e"/><circle cx="45" cy="95" r="14" fill="#fff"/><circle cx="45" cy="95" r="10" fill="#f6e7b0"/><path d="M68 92l9 22M73 90l9 22" stroke="#7a4a30" stroke-width="2" stroke-linecap="round"/>'},
+giay:function(){return'<rect width="90" height="160" fill="#e6d8c3"/><rect x="14" y="26" width="62" height="96" rx="3" fill="#fff"/><path d="M24 42h42M24 56h36M24 70h40M24 84h26" stroke="#7fb698" stroke-width="3" stroke-linecap="round"/><path d="M54 90l22 34" stroke="#12683c" stroke-width="5" stroke-linecap="round"/><path d="M62 112c8-6 18-2 28 8v40H66c-6-16-10-34-4-48z" fill="var(--da)"/>'},
+ao:function(){return'<rect width="90" height="160" fill="#e6d8c3"/><path d="M30 34l-22 16 8 22 10-5v62h38V67l10 5 8-22-22-16c-6 9-24 9-30 0z" fill="var(--x)"/>'+lung(36,72,19)},
+duong:function(){return'<rect width="90" height="160" fill="#cfe5ef"/><circle cx="70" cy="28" r="9" fill="var(--vang)"/><rect y="92" width="90" height="68" fill="#7fb698"/><path d="M38 92h14l26 68H12z" fill="#e6d8c3"/><path d="M45 100v10M45 120v12M45 142v14" stroke="#fff" stroke-width="3"/><rect x="14" y="68" width="5" height="30" fill="#7a4a30"/><circle cx="16" cy="58" r="16" fill="#4f9a70"/><path d="M60 92V70l12-10 12 10v22z" fill="#fff"/><rect x="68" y="78" width="8" height="14" fill="#d98a4e"/>'},
+nha:function(){return nen+'<rect y="120" width="90" height="40" fill="#e6d8c3"/><rect x="12" y="26" width="38" height="44" fill="#fff"/><rect x="16" y="30" width="30" height="36" fill="#a9d3e6"/><path d="M31 30v36M16 48h30" stroke="#fff" stroke-width="3"/><path d="M62 104h18l-3 20H65z" fill="#d98a4e"/><path d="M71 104V74M71 90c-10 0-12-8-12-12 8 0 12 5 12 12zM71 84c9 0 11-8 11-12-8 0-11 5-11 12z" stroke="#4f9a70" stroke-width="2" fill="#4f9a70"/>'},
 ghep:function(){return nen+'<rect width="90" height="72" fill="#16211b"/><path d="M38 24v24l20-12z" fill="#fff"/><rect y="70" width="90" height="4" fill="#fff"/>'+nguoi(45,98,1.05,'var(--x)','#2b211c')},
 anh:function(){return'<rect width="90" height="160" fill="#16211b"/><rect x="9" y="30" width="72" height="96" fill="#fff"/><rect x="13" y="34" width="64" height="76" fill="#a9d3e6"/><circle cx="62" cy="50" r="7" fill="var(--vang)"/><path d="M13 110V88l18-18 16 17 11-9 19 19v13z" fill="#4f9a70"/>'}};
 var hinh=function(g,chu){return'<svg viewBox="0 0 90 160" aria-hidden="true">'+V[g]()+(chu?chuHinh(chu):'')+'</svg>'};
 /* chữ trên hình: xuống dòng theo bề rộng, đặt ở vùng TikTok không che */
 function chuHinh(s){var d=[''],i;s.split(' ').forEach(function(t){i=d.length-1;if((d[i]+' '+t).trim().length>12&&d[i])d.push(t);else d[i]=(d[i]+' '+t).trim()});
  return d.map(function(t,k){var y=14+k*13,w=Math.min(84,t.length*5.5+8);return'<rect x="'+(45-w/2)+'" y="'+(y-1)+'" width="'+w+'" height="13" fill="#fff"/><text x="45" y="'+(y+9)+'" text-anchor="middle" font-size="9" font-weight="700" fill="#17201b">'+h(t)+'</text>'}).join('')}
-var phim=function(y){return'<div class="phim">'+y.canh.slice(0,5).map(function(c){return hinh(c.goc)}).join('')+'</div>'};
+var phim=function(y){return'<div class="phim">'+y.canh.slice(0,5).map(function(c){return hinh(c.ve||c.goc)}).join('')+'</div>'};
 /* ---- chọn sẵn 2 ý cho hôm nay ----
    Ý 1 dễ nhất: quay một mình, không lộ mặt. Ý 2: có mặt hoặc quay cùng đồng nghiệp.
    Mỗi người bắt đầu ở một chỗ khác nhau để cả khu vực không đăng trùng ý; mỗi ngày sang ý kế tiếp. */
 var so=function(t){var n=7;String(t||'').split('').forEach(function(c){n=(n*31+c.charCodeAt(0))%99991});return n};
 var NHOM=[D.y.filter(function(y){return y.nguoi===1&&!y.mat}),D.y.filter(function(y){return y.nguoi!==1||y.mat})];
-/* xếp xen kẽ 4 nhóm nội dung, trong nhóm lại xen kẽ kiểu, để hôm sau khác hôm trước */
+/* xếp xen kẽ các loại, trong loại lại xen kẽ kiểu, để hôm sau khác hôm trước */
 var xen=function(L,ma){var theo={},ra=[],i,m;L.forEach(function(y){(theo[y[ma]]=theo[y[ma]]||[]).push(y)});for(i=0;ra.length<L.length;i++)for(m in theo)if(theo[m][i])ra.push(theo[m][i]);return ra};
 var ngay=new Date(),homISO=new Date(ngay-ngay.getTimezoneOffset()*6e4).toISOString().slice(0,10);
-NHOM=NHOM.map(function(L){return xen(xen(L.filter(function(y){return!y.den||y.den>=homISO}),'kieu'),'nhom')});
-/* hai ý luôn khác nhóm nội dung: ý 2 đi lần lượt, trùng nhóm thì ý 1 nhường sang ý dễ kế tiếp */
-var homNay=function(){var d=Math.floor(Date.parse(homISO)/864e5)+so(O.ai)+S.lan,L=NHOM[0],b=NHOM[1][d%NHOM[1].length],i=d;while(L[i%L.length].nhom===b.nhom&&i<d+L.length)i++;return[L[i%L.length],b]};
+NHOM=NHOM.map(function(L){return xen(xen(L.filter(function(y){return!y.den||y.den>=homISO}),'kieu'),'loai')});
+/* Chưa chọn loại: hai ý khác loại, ý 2 đi lần lượt, trùng loại thì ý 1 nhường sang ý dễ kế tiếp.
+   Đã chọn loại: lấy lần lượt từng đôi trong loại đó, ý dễ đứng trước. */
+var de=function(y){return y.nguoi===1&&!y.mat?0:1},tenLoai=function(m){return D.loai.filter(function(l){return l.ma===m})[0]};
+var homNay=function(){var d=Math.floor(Date.parse(homISO)/864e5)+so(O.ai)+S.lan,A=NHOM[0];
+ if(S.loai){var T=xen(A.concat(NHOM[1]).filter(function(y){return y.loai===S.loai}),'kieu');return[T[2*d%T.length],T[(2*d+1)%T.length]].sort(function(a,b){return de(a)-de(b)})}
+ var b=NHOM[1][d%NHOM[1].length],i=d;while(A[i%A.length].loai===b.loai&&i<d+A.length)i++;return[A[i%A.length],b]};
 /* ---- nhớ ý đang quay dở: L.do=[{ma,i}] mới nhất đứng đầu, L.ngay/L.lan giữ cặp ý đã đổi trong ngày ---- */
 var L=(function(){var d=null;try{d=O.luu&&O.luu.doc()}catch(e){}d=d&&typeof d==='object'?d:{};
- return{ngay:d.ngay,lan:+d.lan||0,do:(Array.isArray(d.do)?d.do:[]).filter(function(x){var y=x&&tim(x.ma);return y&&x.i>=0&&x.i<=y.canh.length}).slice(0,5)}})();
-if(L.ngay===homISO)S.lan=L.lan;
-var ghi=function(){L.ngay=homISO;L.lan=S.lan;try{if(O.luu)O.luu.ghi(L)}catch(e){}};
+ return{ngay:d.ngay,loai:d.loai&&tenLoai(d.loai)?d.loai:'',lan:+d.lan||0,do:(Array.isArray(d.do)?d.do:[]).filter(function(x){var y=x&&tim(x.ma);return y&&x.i>=0&&x.i<=y.canh.length}).slice(0,5)}})();
+if(L.ngay===homISO){S.lan=L.lan;S.loai=L.loai}
+var ghi=function(){L.ngay=homISO;L.lan=S.lan;L.loai=S.loai||'';try{if(O.luu)O.luu.ghi(L)}catch(e){}};
 var dangDo=function(ma){return L.do.filter(function(x){return x.ma===ma})[0]};
 var boDo=function(ma){L.do=L.do.filter(function(x){return x.ma!==ma})};
 var nhoCanh=function(){boDo(S.y.ma);if(S.i>=0)L.do=[{ma:S.y.ma,i:Math.min(S.i,S.y.canh.length)}].concat(L.do).slice(0,5);ghi()};
@@ -53,10 +63,14 @@ var toiDau=function(x){var n=tim(x.ma).canh.length;return x.i<n?'Quay tiếp c�
 var xongMay=function(x){var n=tim(x.ma).canh.length;return x.i<n?'Đã quay '+x.i+' trên '+n+' cảnh':'Đã quay đủ '+n+' cảnh'};
 /* ---- các màn: ý đang dở (nếu có) hoặc 2 ý hôm nay > xem qua > quay từng cảnh. Đường dẫn: '' | mã ý | mã ý/canh | mã ý/quay ---- */
 var ve1=function(t){return'<button class="ve" data-ve>‹ '+h(t)+'</button>'};
-var the=function(y,mo,nut,d,lop){return'<button class="y'+(lop||'')+'" data-di="'+d+'">'+hinh(y.canh[0].goc)+'<span><b>'+h(y.ten)+'</b><span class="mo">'+mo+'</span><span class="di">'+nut+'</span></span></button>'};
+var the=function(y,mo,nut,d,lop){return'<button class="y'+(lop||'')+'" data-di="'+d+'">'+hinh(y.canh[0].ve||y.canh[0].goc)+'<span><b>'+h(y.ten)+'</b><span class="mo">'+mo+'</span><span class="di">'+nut+'</span></span></button>'};
+/* hàng phân loại: bấm loại nào thì hai ý bên dưới đổi theo loại đó */
+var net=function(d){return'<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>'};
+var ICON={'':'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.500 15.500 18 18M18 6l-2.500 2.500M8.500 15.500 6 18"/>',meo:'<path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-.7.700-1 1.300-1 2H9c0-.7-.3-1.300-1-2Z"/>',san_pham:'<rect x="7" y="2.500" width="10" height="19" rx="2.500"/><path d="M11 18.500h2"/>',trend:'<path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="17.500" cy="16" r="2.500"/>',nghi:'<path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5ZM17 10.500h1.500a2.500 2.500 0 0 1 0 5H17M8 3v2.500M12.500 3v2.500"/>',ke:'<path d="M12 6c-2-1.700-5-2-8-2v14c3 0 6 .3 8 2 2-1.700 5-2 8-2V4c-3 0-6 .3-8 2Zm0 0v14"/>',binh:'<path d="M4 5h16v11h-9l-4 4v-4H4ZM8 9h8M8 12h5"/>',quen:'<circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c.8-4 3.700-6 7.500-6s6.700 2 7.500 6"/>'};
+var veLoai=function(){return'<div class="loai" role="group" aria-label="Loại video">'+[{ma:'',ten:'Gợi ý'}].concat(D.loai).map(function(l){return'<button data-loai="'+l.ma+'" aria-pressed="'+((S.loai||'')===l.ma)+'">'+net(ICON[l.ma])+'<span>'+h(l.ten)+'</span></button>'}).join('')+'</div>'};
 function veDau(){var x=L.do[0];
  if(x&&!S.khac)return'<h1 tabindex="-1">Bạn đang quay dở</h1><div class="hai">'+the(tim(x.ma),xongMay(x),toiDau(x),x.ma+'/quay',' dang')+'</div><button class="khac" data-ykhac>Quay ý khác</button>';
- return'<h1 tabindex="-1">Hôm nay quay gì?</h1><div class="hai">'+homNay().map(function(y){var z=dangDo(y.ma);return the(y,z?xongMay(z):tt(y),z?toiDau(z):'Quay ý này',y.ma+(z?'/quay':''))}).join('')+'</div><button class="khac" data-khac>Đổi hai ý khác</button>'
+ return'<h1 tabindex="-1">Hôm nay quay gì?</h1>'+veLoai()+'<div class="hai">'+homNay().map(function(y){var z=dangDo(y.ma);return the(y,z?xongMay(z):(S.loai?'':'<em>'+h(tenLoai(y.loai).ten)+'</em>')+tt(y),z?toiDau(z):'Quay ý này',y.ma+(z?'/quay':''))}).join('')+'</div><button class="khac" data-khac>Đổi hai ý khác</button>'
  +(x?'<h2>Đang quay dở</h2>'+L.do.map(function(z){return'<button class="xem" data-di="'+z.ma+'"><span>'+h(tim(z.ma).ten)+'<span class="mo">'+xongMay(z)+'</span></span></button>'}).join(''):'')}
 function veY(){var y=S.y,n=y.canh.length,c=y.canh[0].noi,z=dangDo(y.ma);return ve1('Hôm nay quay gì')+'<h1 tabindex="-1">'+h(y.ten)+'</h1><p class="mo duoi">'+(z?xongMay(z):tt(y))+'</p>'+phim(y)
  +(c?'<p class="mo cach">Câu mở đầu</p><p class="mo-dau">'+noiHtml(c)+'</p>':'<p class="mo-dau cach">Video này không cần nói</p>')
@@ -68,13 +82,13 @@ var lienMach=function(y){return y.canh.map(function(c){return c.noi}).filter(Boo
 var chuDang=function(y){return y.ten+'. '+y.hoi+' '+(D.hashtag||[]).map(function(t){return'#'+t}).join(' ')};
 function veCanh(){var y=S.y,coNoi=y.canh.some(function(c){return c.noi});return ve1(y.ten)+'<h1 tabindex="-1">Kịch bản</h1><p class="mo duoi">'+y.canh.length+' cảnh, khoảng '+giay(y)+' giây</p>'
  +(/\[/.test(lienMach(y))?'<p class="nho"><mark>[Chữ tô vàng]</mark> là chỗ bạn thay bằng chuyện của mình.</p>':'')
- +'<ol class="canh">'+y.canh.map(function(c,i){return'<li><h2>Cảnh '+(i+1)+', '+c.giay+' giây</h2><div class="hc">'+hinh(c.goc,c.chu)+'<dl><dt>Làm gì</dt><dd>'+h(c.lam)+'</dd><dt>Đặt máy</dt><dd>'+h(D.goc[c.goc].dat)+'</dd></dl></div><div class="noi">'+(c.noi?'<span class="mo">Bạn nói</span><p>'+noiHtml(c.noi)+'</p>':'<span class="mo">Cảnh này không cần nói</span>')+'</div></li>'}).join('')+'</ol>'
+ +'<ol class="canh">'+y.canh.map(function(c,i){return'<li><h2>Cảnh '+(i+1)+', '+c.giay+' giây</h2><div class="hc">'+hinh(c.ve||c.goc,c.chu)+'<dl><dt>Làm gì</dt><dd>'+h(c.lam)+'</dd><dt>Đặt máy</dt><dd>'+h(D.goc[c.goc].dat)+'</dd></dl></div><div class="noi">'+(c.noi?'<span class="mo">Bạn nói</span><p>'+noiHtml(c.noi)+'</p>':'<span class="mo">Cảnh này không cần nói</span>')+'</div></li>'}).join('')+'</ol>'
  +(coNoi?'<details><summary>Lời thoại liền một mạch</summary><p class="mach">'+noiHtml(lienMach(y))+'</p><button class="phu" data-chep="mach">Chép lời thoại</button></details>':'')
  +'<details><summary>Chữ khi đăng bài</summary><p class="mach">'+h(chuDang(y))+'</p><button class="phu" data-chep="dang">Chép chữ đăng bài</button></details>'+nutQuay(y)}
 /* lúc quay: nhớ điều cần tránh, từng cảnh, xem lại, rồi mới tới việc đăng */
 function veQuay(){var y=S.y,n=y.canh.length,i=S.i,c=y.canh[i],dau,than,toi;
  if(i<0){dau='Trước khi quay';toi='Quay cảnh 1';than='<p class="cau">'+h(y.nho)+'</p>'}
- else if(i<n){dau='Cảnh '+(i+1)+' trên '+n;toi=i<n-1?'Quay xong, cảnh tiếp':'Quay xong cảnh cuối';than='<div class="tren">'+hinh(c.goc,c.chu)+'<div><h3>'+h(c.lam)+'</h3><p class="mo">'+h(D.goc[c.goc].dat)+'</p></div></div>'+(c.noi?'<div><p class="mo">Bạn nói, khoảng '+c.giay+' giây</p><p class="cau'+(c.noi.length>150?' c3':c.noi.length>70?' c2':'')+'">'+noiHtml(c.noi)+'</p></div>':'<p class="cau">Không cần nói, quay '+c.giay+' giây</p>')}
+ else if(i<n){dau='Cảnh '+(i+1)+' trên '+n;toi=i<n-1?'Quay xong, cảnh tiếp':'Quay xong cảnh cuối';than='<div class="tren">'+hinh(c.ve||c.goc,c.chu)+'<div><h3>'+h(c.lam)+'</h3><p class="mo">'+h(D.goc[c.goc].dat)+'</p></div></div>'+(c.noi?'<div><p class="mo">Bạn nói, khoảng '+c.giay+' giây</p><p class="cau'+(c.noi.length>150?' c3':c.noi.length>70?' c2':'')+'">'+noiHtml(c.noi)+'</p></div>':'<p class="cau">Không cần nói, quay '+c.giay+' giây</p>')}
  else if(i===n){dau='Xem lại';toi='Ổn rồi, xem cách đăng';than='<p class="cau">Quay đủ '+n+' cảnh rồi!</p><p>Mở từng cảnh xem hình có rõ, tiếng có nghe được không. Cảnh nào chưa ổn thì quay lại ngay.</p>'}
  else{dau='Trước khi đăng';toi='Xong';than='<div><p class="mo">Hỏi người xem một câu</p><p class="cau nho2">'+h(y.hoi)+'</p></div><ul class="dan">'+D.truoc_dang.map(function(t){return'<li>'+h(t)+'</li>'}).join('')+'</ul><button class="phu" data-chep="dang">Chép chữ đăng bài</button>'}
  return'<div class="quay" role="dialog" aria-modal="true" aria-label="Quay từng cảnh" tabindex="-1"><div class="dau"><span>'+dau+'</span><button data-ve>Đóng</button></div><div class="vach">'+y.canh.map(function(_,k){return'<i class="'+(k<=i?'r':'')+'"></i>'}).join('')+'</div><div class="than">'+than+'</div><div class="nut"><button class="phu" data-lui '+(i<0?'hidden':'')+'>Lùi</button><button class="chinh" '+(i>n?'data-xong':'data-toi')+' style="'+(i<0?'grid-column:1/-1':'')+'">'+toi+'</button></div></div>'}
@@ -94,7 +108,8 @@ function len(){var d=cha(),t=O.bam&&history.state;if(t&&t.kyt===d)history.back()
 function veDauTrang(){S.khac=0;if(O.bam)history.replaceState(null,'',link(''));mo('');bao('Xong một video')}
 E.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!E.contains(b))return;var d=b.dataset;
  if('di'in d)toi(d.di);else if('ykhac'in d){S.khac=1;ve();scrollTo(0,0);q('h1').focus({preventScroll:true})}
- else if('tudau'in d){boDo(S.y.ma);ghi();toi(S.y.ma+'/quay')}else if('xong'in d){boDo(S.y.ma);ghi();veDauTrang()}else if('khac'in d){S.lan++;ghi();ve();q('[data-khac]').focus({preventScroll:true})}else if('ve'in d)len();else if('chep'in d)chep(d.chep==='dang'?chuDang(S.y):lienMach(S.y));
+ else if('tudau'in d){boDo(S.y.ma);ghi();toi(S.y.ma+'/quay')}else if('xong'in d){boDo(S.y.ma);ghi();veDauTrang()}else if('loai'in d){S.loai=d.loai;ghi();ve();q('[data-loai="'+d.loai+'"]').focus({preventScroll:true})}
+ else if('khac'in d){S.lan++;ghi();ve();q('[data-khac]').focus({preventScroll:true})}else if('ve'in d)len();else if('chep'in d)chep(d.chep==='dang'?chuDang(S.y):lienMach(S.y));
  else if('toi'in d||'lui'in d){S.i+='toi'in d?1:-1;nhoCanh();ve();q('.quay').focus({preventScroll:true})}});
 E.addEventListener('keydown',function(e){if(e.key==='Escape'&&S.man==='quay')len()});
 if(O.bam)addEventListener('popstate',function(){mo(location.hash.slice(1))});

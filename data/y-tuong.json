@@ -126,6 +126,36 @@
  "hashtag": [
   "OPPOThanhHóa"
  ],
+ "loai": [
+  {
+   "ma": "meo",
+   "ten": "Mẹo"
+  },
+  {
+   "ma": "san_pham",
+   "ten": "Sản phẩm"
+  },
+  {
+   "ma": "trend",
+   "ten": "Trend vui"
+  },
+  {
+   "ma": "nghi",
+   "ten": "Nghỉ ngơi"
+  },
+  {
+   "ma": "ke",
+   "ten": "Kể chuyện"
+  },
+  {
+   "ma": "binh",
+   "ten": "Bình phẩm"
+  },
+  {
+   "ma": "quen",
+   "ten": "Làm quen"
+  }
+ ],
  "y": [
   {
    "ma": "tim-anh",
@@ -166,7 +196,8 @@
    ],
    "hoi": "Tấm ảnh cũ nhất trong máy bạn chụp gì?",
    "nho": "Dùng ảnh mẫu, không mở thư viện ảnh riêng của bạn hay của khách.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "chep-chu",
@@ -207,7 +238,8 @@
    ],
    "hoi": "Bạn hay phải gõ lại thứ gì nhất?",
    "nho": "Dùng công thức nấu ăn hoặc bài thơ. Không dùng hoá đơn, giấy tờ.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "don-man-hinh",
@@ -248,7 +280,8 @@
    ],
    "hoi": "Màn hình bạn đang có mấy trang app?",
    "nho": "Dùng máy mẫu, tắt thông báo trước khi quay.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "mot-canh-ba-goc",
@@ -296,7 +329,8 @@
    ],
    "hoi": "Bạn chọn cách 1, 2 hay 3?",
    "nho": "Chụp cả ba tấm cùng một máy, cùng một lúc trong ngày.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "may-cu-may-moi",
@@ -337,7 +371,8 @@
    ],
    "hoi": "Máy bạn đang dùng được mấy năm rồi?",
    "nho": "So máy OPPO với máy OPPO. Không chê hãng khác.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "hai-mau",
@@ -378,7 +413,8 @@
    ],
    "hoi": "Bạn chọn bên trái hay bên phải?",
    "nho": "Lau sạch dấu tay trước khi quay.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "hao-pin",
@@ -426,7 +462,8 @@
    ],
    "hoi": "Bạn dính mấy thói quen?",
    "nho": "Không hứa máy dùng được thêm bao nhiêu giờ.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "bon-kieu-khach",
@@ -474,7 +511,8 @@
    ],
    "hoi": "Bạn là kiểu nào?",
    "nho": "Đùa nhẹ, tự đóng vai. Không nhại khách thật.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "goc-gan-shop",
@@ -489,14 +527,16 @@
      "giay": 7,
      "lam": "Đi bộ ra một chỗ quen gần shop.",
      "noi": "Gần shop mình có ba góc chụp đẹp lắm, đi bộ vài phút là tới. Mình dẫn bạn đi.",
-     "chu": "3 góc gần shop"
+     "chu": "3 góc gần shop",
+     "ve": "duong"
     },
     {
      "goc": "di",
      "giay": 7,
      "lam": "Quay góc thứ nhất.",
      "noi": "Góc đầu tiên là [tên chỗ]. Bạn tới lúc sáng sớm, nắng chưa gắt, đứng quay mặt về phía có nắng.",
-     "chu": "1"
+     "chu": "1",
+     "ve": "duong"
     },
     {
      "goc": "anh",
@@ -510,7 +550,8 @@
      "giay": 6,
      "lam": "Quay góc thứ hai.",
      "noi": "Góc thứ hai là [tên chỗ]. Chỗ này hợp buổi chiều, tầm năm giờ là đẹp nhất.",
-     "chu": "2"
+     "chu": "2",
+     "ve": "duong"
     },
     {
      "goc": "anh",
@@ -524,7 +565,8 @@
      "giay": 7,
      "lam": "Quay góc thứ ba.",
      "noi": "Góc thứ ba ít ai để ý, ngay [tên chỗ]. Đứng sát vào tường, người chụp lùi ra xa một chút.",
-     "chu": "3"
+     "chu": "3",
+     "ve": "duong"
     },
     {
      "goc": "anh",
@@ -536,7 +578,8 @@
    ],
    "hoi": "Chỗ bạn ở có góc nào đẹp nữa?",
    "nho": "Nói tên chỗ thật cho người ở đây dễ tìm. Tránh quay rõ mặt người lạ.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "trua-va-toi",
@@ -577,7 +620,8 @@
    ],
    "hoi": "Bạn thích tấm trưa hay tấm tối?",
    "nho": "Cùng món, cùng góc, cùng máy. Tấm nào xấu cũng cứ để, người xem tin hơn.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "goi-giua-cho",
@@ -618,7 +662,8 @@
    ],
    "hoi": "Chỗ bạn làm có ồn không?",
    "nho": "Nghe sao nói vậy. Lời ở cảnh cuối chỉ là ví dụ, hãy nói kết quả thật.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "mot-gio-phim",
@@ -659,7 +704,8 @@
    ],
    "hoi": "Bạn muốn mình thử gì tiếp?",
    "nho": "Chỉ nói kết quả của máy vừa thử, không nói thay cho mọi máy.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "mo-hop-im-lang",
@@ -707,7 +753,8 @@
    ],
    "hoi": "Tiếng nào nghe đã nhất?",
    "nho": "Chọn chỗ thật yên. Để máy quay gần tay thì tiếng mới rõ.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "trong-hop-co-gi",
@@ -741,7 +788,8 @@
    ],
    "hoi": "Món nào bạn hay làm mất nhất?",
    "nho": "Đọc đúng món có trong hộp bạn đang mở. Hộp khác có thể khác.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "len-do-cho-may",
@@ -782,7 +830,8 @@
    ],
    "hoi": "Bạn để máy trần hay dùng ốp?",
    "nho": "Quay máy của bạn hoặc máy mẫu. Máy của khách thì phải xin phép.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "ban-hang-online",
@@ -830,7 +879,8 @@
    ],
    "hoi": "Bạn đang bán món gì?",
    "nho": "Nói cách chọn, chưa cần nói tên máy hay giá.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "di-hoc-xa",
@@ -871,7 +921,8 @@
    ],
    "hoi": "Hồi đi học bạn dùng máy gì?",
    "nho": "Không quay học sinh, trẻ em. Không nói giá.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "dung-voi-doi-may",
@@ -919,7 +970,8 @@
    ],
    "hoi": "Máy bạn đang bị chậm chỗ nào?",
    "nho": "Nói thật lòng. Nhắc người xem lưu dữ liệu quan trọng trước khi xoá.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "truoc-gio-mo-cua",
@@ -967,7 +1019,8 @@
    ],
    "hoi": "Sáng nay bạn bắt đầu làm lúc mấy giờ?",
    "nho": "Không quay kho, phiếu, bảng giá nội bộ.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "nghi-trua",
@@ -1008,7 +1061,8 @@
    ],
    "hoi": "Trưa nay bạn ăn gì?",
    "nho": "Quay đúng giờ nghỉ, khi shop cho phép.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "ngay-mua",
@@ -1049,7 +1103,8 @@
    ],
    "hoi": "Trời chỗ bạn hôm nay sao?",
    "nho": "Cảnh cuối nhờ đồng nghiệp đứng vai khách.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "biet-roi",
@@ -1090,7 +1145,8 @@
    ],
    "hoi": "Bạn có quen ai giống thế này không?",
    "nho": "Khách là đồng nghiệp đóng. Kết phải vui, không làm khách quê.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "mot-tieng",
@@ -1131,7 +1187,8 @@
    ],
    "hoi": "Ngày đầu đi làm của bạn ra sao?",
    "nho": "Cảnh 3 chọn đúng một mẹo bạn làm thật thạo.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "chi-xem-thoi",
@@ -1172,7 +1229,8 @@
    ],
    "hoi": "Bạn từng \"chỉ xem thôi\" bao lâu?",
    "nho": "Câu cuối sửa theo giờ đóng cửa thật của shop.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "bao-nhieu-anh",
@@ -1213,7 +1271,8 @@
    ],
    "hoi": "Máy bạn có bao nhiêu tấm?",
    "nho": "Chỉ quay con số, không quay ảnh riêng. Hỏi ý từng người trước.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "may-cho-me",
@@ -1254,7 +1313,8 @@
    ],
    "hoi": "Mẹ bạn đang dùng máy gì?",
    "nho": "Lời ở đây là ví dụ. Để mỗi người nói đúng chuyện nhà mình.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "mot-tu",
@@ -1295,7 +1355,8 @@
    ],
    "hoi": "Nghề của bạn là từ gì?",
    "nho": "Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "minh-la-ai",
@@ -1329,7 +1390,8 @@
    ],
    "hoi": "Bạn đang xem video này từ đâu?",
    "nho": "Chỉ nói tên gọi và khu vực. Không nói số điện thoại, địa chỉ nhà.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "kenh-co-gi",
@@ -1370,7 +1432,8 @@
    ],
    "hoi": "Bạn muốn xem mục nào trước?",
    "nho": "Chỉ hứa những thứ bạn làm được đều.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "vi-sao-lam-kenh",
@@ -1404,7 +1467,8 @@
    ],
    "hoi": "Có việc gì bạn ngại mà vẫn làm không?",
    "nho": "Lời ở cảnh 2 là ví dụ. Hãy kể lý do thật của bạn.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "duong-toi-shop",
@@ -1419,21 +1483,24 @@
      "giay": 6,
      "lam": "Quay từ một chỗ ai ở đây cũng biết.",
      "noi": "Từ [tên chỗ ai cũng biết] tới quầy mình mất mấy phút? Đi cùng mình nhé.",
-     "chu": "Bắt đầu từ đây"
+     "chu": "Bắt đầu từ đây",
+     "ve": "duong"
     },
     {
      "goc": "di",
      "giay": 7,
      "lam": "Quay vài bước đường, cây, hàng quán quen.",
      "noi": "Bạn đi thẳng, qua [hàng nước], thấy [cái cây to] ở bên tay phải là đúng đường rồi.",
-     "chu": "Đi thẳng"
+     "chu": "Đi thẳng",
+     "ve": "duong"
     },
     {
      "goc": "di",
      "giay": 5,
      "lam": "Quay biển hiệu shop.",
      "noi": "Đây, biển hiệu đây. Từ chỗ kia tới đây mất [số] phút đi bộ.",
-     "chu": "Tới rồi"
+     "chu": "Tới rồi",
+     "ve": "duong"
     },
     {
      "goc": "khach",
@@ -1445,7 +1512,8 @@
    ],
    "hoi": "Nhà bạn cách đây bao xa?",
    "nho": "Đi bộ mà quay. Không vừa chạy xe vừa quay.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "hai-that-mot-dua",
@@ -1493,7 +1561,8 @@
    ],
    "hoi": "Bạn đoán điều nào là bịa?",
    "nho": "Thay bằng chuyện của bạn. Đăng xong nhớ vào bình luận trả lời.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "goc-quay-cua-minh",
@@ -1534,7 +1603,8 @@
    ],
    "hoi": "Chỗ làm của bạn có món gì không thể thiếu?",
    "nho": "Tránh quay giấy tờ, màn hình máy tính, kho.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "ngay-dau-va-nay",
@@ -1568,7 +1638,8 @@
    ],
    "hoi": "Ngày đầu đi làm bạn run cỡ nào?",
    "nho": "Tự đùa mình thôi, không đùa đồng nghiệp mới.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "bay-ngay-bay-meo",
@@ -1602,7 +1673,8 @@
    ],
    "hoi": "Bạn muốn ngày hai là mẹo gì?",
    "nho": "Đã hứa thì đăng đủ. Chưa chắc thì hứa ba ngày.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "hoi-gi-cung-duoc",
@@ -1636,7 +1708,8 @@
    ],
    "hoi": "Câu bạn ngại hỏi nhất là gì?",
    "nho": "Thử trước trên máy mẫu. Mỗi máy để chỗ hơi khác nhau.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "dong-nghiep-ke",
@@ -1677,7 +1750,8 @@
    ],
    "hoi": "Đồng nghiệp hay nói gì về bạn?",
    "nho": "Hỏi ý trước khi quay. Ai không thích lên hình thì chỉ thu tiếng.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "canh-hong",
@@ -1718,7 +1792,8 @@
    ],
    "hoi": "Bạn từng quay hỏng bao nhiêu lần?",
    "nho": "Giữ lại cảnh hỏng khi quay video khác, đừng xoá.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "cam-on-moc-nho",
@@ -1752,7 +1827,8 @@
    ],
    "hoi": "Bạn muốn mình quay gì tiếp?",
    "nho": "Che tin nhắn riêng khi quay màn hình. Đã hứa thì làm.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "khach-nho-nhat",
@@ -1793,7 +1869,8 @@
    ],
    "hoi": "Bạn có gặp ai một lần mà nhớ mãi không?",
    "nho": "Lời là ví dụ, hãy kể chuyện thật của bạn. Không nêu tên, không tả để ai đó bị nhận ra.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "ke"
   },
   {
    "ma": "may-dau-tien-ban",
@@ -1827,7 +1904,8 @@
    ],
    "hoi": "Lần đầu bạn làm được việc gì mà run?",
    "nho": "Kể đúng chuyện của bạn. Không nói giá, không nêu tên khách.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "ke"
   },
   {
    "ma": "may-dau-tien-dung",
@@ -1861,7 +1939,8 @@
    ],
    "hoi": "Máy đầu tiên của bạn là máy gì?",
    "nho": "Không chê máy cũ hay hãng nào. Chỉ kể kỷ niệm.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "ke"
   },
   {
    "ma": "muoi-nam-truoc",
@@ -1902,7 +1981,8 @@
    ],
    "hoi": "Bạn muốn hỏi mình của 10 năm trước điều gì?",
    "nho": "Đổi áo hoặc đổi chỗ đứng để phân biệt hai vai.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "goi-ve-cho-me",
@@ -1943,7 +2023,8 @@
    ],
    "hoi": "Bạn hay phải chỉ ba mẹ việc gì nhất?",
    "nho": "Tự diễn một mình, không cần gọi thật. Không cười cợt người lớn tuổi.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "ke"
   },
   {
    "ma": "bua-com-nha",
@@ -1958,7 +2039,8 @@
      "giay": 5,
      "lam": "Quay mâm cơm từ trên xuống.",
      "noi": "Cơm nhà mình hôm nay có gì? Bạn vào ăn cùng cho vui.",
-     "chu": "Cơm nhà"
+     "chu": "Cơm nhà",
+     "ve": "mam"
     },
     {
      "goc": "vat",
@@ -1979,12 +2061,14 @@
      "giay": 6,
      "lam": "Quay lại mâm cơm lúc đã ăn xong.",
      "noi": "Xong, sạch bong. Giờ tới câu hỏi khó nhất trong ngày: hôm nay ai rửa bát?",
-     "chu": "Ai rửa bát?"
+     "chu": "Ai rửa bát?",
+     "ve": "mam"
     }
    ],
    "hoi": "Nhà bạn hôm nay ăn gì?",
    "nho": "Đừng quay mặt người nhà khi chưa hỏi.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "mot-vong-cho",
@@ -1999,7 +2083,8 @@
      "giay": 5,
      "lam": "Quay cổng chợ buổi sáng.",
      "noi": "Chợ quê mình đây, mới sáu giờ sáng mà đã đông thế này rồi.",
-     "chu": "Chợ quê"
+     "chu": "Chợ quê",
+     "ve": "duong"
     },
     {
      "goc": "vat",
@@ -2020,12 +2105,14 @@
      "giay": 7,
      "lam": "Đi ra, quay lại nhìn chợ.",
      "noi": "Mua xong rồi, mình đi làm đây. Bạn về đây chơi thì nhớ dậy sớm đi chợ nhé.",
-     "chu": "Rồi đi làm"
+     "chu": "Rồi đi làm",
+     "ve": "duong"
     }
    ],
    "hoi": "Chợ chỗ bạn có món gì ngon?",
    "nho": "Xin phép người bán trước khi quay gần. Tránh quay rõ mặt người khác.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "tu-que-minh",
@@ -2066,7 +2153,8 @@
    ],
    "hoi": "Quê bạn gọi cái này là gì?",
    "nho": "Chọn từ vui, không chọn từ tục. Không nhại giọng vùng khác.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "ngay-nghi",
@@ -2088,14 +2176,16 @@
      "giay": 6,
      "lam": "Quay việc nhà đang làm dở.",
      "noi": "Thực tế là giặt đồ, lau nhà, rồi đi chợ. Nghỉ mà còn mệt hơn đi làm.",
-     "chu": "Thực tế"
+     "chu": "Thực tế",
+     "ve": "nha"
     },
     {
      "goc": "di",
      "giay": 5,
      "lam": "Quay chỗ bạn ra ngoài chiều nay.",
      "noi": "Tới chiều mới được ra ngoài một lúc, ra [tên chỗ] ngồi cho thoáng.",
-     "chu": "Chiều"
+     "chu": "Chiều",
+     "ve": "nha"
     },
     {
      "goc": "man",
@@ -2107,7 +2197,8 @@
    ],
    "hoi": "Ngày nghỉ bạn làm gì?",
    "nho": "Tin nhắn trong hình phải là tự soạn, không dùng tin thật của khách.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "dong-cua",
@@ -2148,7 +2239,8 @@
    ],
    "hoi": "Mấy giờ bạn mới tan làm?",
    "nho": "Sửa giờ theo shop mình. Không quay ổ khoá, két, chỗ cất hàng.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "nghi"
   },
   {
    "ma": "ba-dieu-hoc-duoc",
@@ -2189,7 +2281,8 @@
    ],
    "hoi": "Công việc dạy bạn điều gì?",
    "nho": "Thay bằng điều bạn nghiệm ra thật.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "ke"
   },
   {
    "ma": "chuan-bi-tet",
@@ -2204,7 +2297,8 @@
      "giay": 6,
      "lam": "Quay một góc nhà đang dọn.",
      "noi": "Sắp Tết rồi, nhà mình bắt đầu dọn từ góc này. Nhìn là thấy nản.",
-     "chu": "Sắp Tết"
+     "chu": "Sắp Tết",
+     "ve": "nha"
     },
     {
      "goc": "vat",
@@ -2225,13 +2319,15 @@
      "giay": 6,
      "lam": "Quay góc nhà đã dọn xong.",
      "noi": "Góc này xong rồi, nhìn khác hẳn chưa? Còn cả căn nhà nữa, mai mình dọn tiếp.",
-     "chu": "Xong một góc"
+     "chu": "Xong một góc",
+     "ve": "nha"
     }
    ],
    "hoi": "Nhà bạn chuẩn bị Tết tới đâu rồi?",
    "nho": "Không quay giấy tờ, két, khoá cửa nhà.",
    "nhom": "doi_song",
-   "den": "2027-02-06"
+   "den": "2027-02-06",
+   "loai": "nghi"
   },
   {
    "ma": "clip-cong-ty-loi-minh",
@@ -2272,7 +2368,8 @@
    ],
    "hoi": "Bạn thích đoạn nào nhất?",
    "nho": "Chỉ dùng clip công ty gửi. Đăng nguyên clip, không có bạn, sẽ bị coi là reup.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "meo-tren-mang-that-khong",
@@ -2313,7 +2410,8 @@
    ],
    "hoi": "Bạn muốn mình thử mẹo nào tiếp?",
    "nho": "Kể lại bằng lời, không cần chiếu video người khác. Không thử mẹo có lửa, nước, tháo máy.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "may-uot-bo-gao",
@@ -2354,7 +2452,8 @@
    ],
    "hoi": "Bạn từng làm rơi máy xuống nước chưa?",
    "nho": "Dùng máy khô để diễn, không làm ướt máy thật. Không hứa máy sẽ cứu được.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "tra-loi-binh-luan",
@@ -2388,7 +2487,8 @@
    ],
    "hoi": "Bạn còn thắc mắc gì không?",
    "nho": "Chưa có bình luận thì lấy câu khách hay hỏi ở quầy. Không đôi co với người chê.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "xem-lai-video-dau",
@@ -2422,7 +2522,8 @@
    ],
    "hoi": "Video đầu tiên của bạn là gì?",
    "nho": "Chỉ dùng video của chính bạn.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "khen-video-dong-nghiep",
@@ -2456,7 +2557,8 @@
    ],
    "hoi": "Bạn thấy video này hay ở đâu?",
    "nho": "Hỏi đồng nghiệp trước và gắn tên kênh của bạn ấy.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "kieu-chup-dang-hot",
@@ -2497,7 +2599,8 @@
    ],
    "hoi": "Bạn chấm ảnh này mấy điểm?",
    "nho": "Chụp mới, không lấy ảnh của người khác để so.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "trend"
   },
   {
    "ma": "cham-anh-dong-nghiep",
@@ -2538,7 +2641,8 @@
    ],
    "hoi": "Bạn cho tấm nào điểm cao hơn?",
    "nho": "Dùng ảnh đồ vật, phong cảnh. Ảnh có người thì phải hỏi.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "phim-va-doi-that",
@@ -2572,7 +2676,8 @@
    ],
    "hoi": "Bạn chào mấy lần mới cúp máy?",
    "nho": "Tự diễn, không ghép cảnh phim thật.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "trend"
   },
   {
    "ma": "quay-lai-trend",
@@ -2606,7 +2711,8 @@
    ],
    "hoi": "Trend nào bạn muốn mình làm tiếp?",
    "nho": "Chỉ mượn cách làm, tự quay cảnh của mình. Bỏ qua trend nguy hiểm hoặc chê bai ai.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "trend"
   },
   {
    "ma": "khong-ai-cung-can",
@@ -2640,7 +2746,8 @@
    ],
    "hoi": "Máy bạn còn ổn hay đang bực?",
    "nho": "Không chê máy hãng nào.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "doan-anh-may-nao",
@@ -2681,7 +2788,8 @@
    ],
    "hoi": "Tấm A là máy bên trái hay bên phải?",
    "nho": "Dùng hai máy OPPO. Đăng xong nhớ trả lời ở bình luận.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "danh-gia-cu-va-moi",
@@ -2715,7 +2823,8 @@
    ],
    "hoi": "Bạn từng nghĩ sai điều gì về điện thoại?",
    "nho": "Nói ý của mình, không khẳng định thay hãng.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "chup-dem-truoc-cua",
@@ -2756,7 +2865,8 @@
    ],
    "hoi": "Bạn hay chụp buổi tối ở đâu?",
    "nho": "Ảnh ra sao để vậy. Chỉ nói về tấm vừa chụp.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "nguoc-sang",
@@ -2797,7 +2907,8 @@
    ],
    "hoi": "Ảnh ngược nắng của bạn ra sao?",
    "nho": "Hỏi ý đồng nghiệp trước khi đăng ảnh có mặt họ.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "chu-to-cho-ba-me",
@@ -2831,7 +2942,8 @@
    ],
    "hoi": "Ba mẹ bạn để cỡ chữ nào?",
    "nho": "Dùng tin nhắn tự soạn. Tên mục có thể khác tuỳ máy.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "chuyen-du-lieu",
@@ -2872,7 +2984,8 @@
    ],
    "hoi": "Bạn sợ mất gì nhất khi đổi máy?",
    "nho": "Dùng hai máy mẫu. Không quay danh bạ, tin nhắn thật.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "mau-nao-hop-do",
@@ -2894,26 +3007,30 @@
      "giay": 7,
      "lam": "Đặt máy lên áo sáng màu.",
      "noi": "Đây là màu [tên màu]. Đặt lên áo sáng thì nhìn nhẹ nhàng, hai thứ hoà vào nhau.",
-     "chu": "Áo sáng"
+     "chu": "Áo sáng",
+     "ve": "ao"
     },
     {
      "goc": "ban",
      "giay": 5,
      "lam": "Đặt máy lên áo tối màu.",
      "noi": "Đặt lên áo tối thì máy nổi hẳn lên, nhìn phát thấy ngay.",
-     "chu": "Áo tối"
+     "chu": "Áo tối",
+     "ve": "ao"
     },
     {
      "goc": "ban",
      "giay": 8,
      "lam": "Đặt máy lên vải bò.",
      "noi": "Còn quần bò thì gần như màu nào cũng hợp. Bạn hay mặc màu gì, viết xuống đây mình chọn giúp cho.",
-     "chu": "Vải bò"
+     "chu": "Vải bò",
+     "ve": "ao"
     }
    ],
    "hoi": "Bạn hay mặc màu gì?",
    "nho": "Lau sạch mặt lưng. Gọi đúng tên màu ghi trên hộp.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "chia-doi-man-hinh",
@@ -2947,7 +3064,8 @@
    ],
    "hoi": "Bạn hay làm hai việc gì cùng lúc?",
    "nho": "Thử trước vì mỗi máy mở một kiểu. Dùng video của chính bạn.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "chup-nhom-hen-gio",
@@ -2988,7 +3106,8 @@
    ],
    "hoi": "Nhóm bạn ai hay phải cầm máy?",
    "nho": "Dựng máy chỗ chắc, không để sát mép bàn.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "chup-thu-cung",
@@ -3022,7 +3141,8 @@
    ],
    "hoi": "Nhà bạn nuôi con gì?",
    "nho": "Không ép, không doạ con vật. Thử trước xem máy giữ nút nào.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "khong-hop-voi-ai",
@@ -3063,7 +3183,8 @@
    ],
    "hoi": "Bạn thích máy to hay máy nhỏ?",
    "nho": "Nói về sở thích, không nói xấu máy. Dùng đúng máy đang cầm.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "thu-tieng-loa",
@@ -3097,7 +3218,8 @@
    ],
    "hoi": "Bạn hay nghe tin nhắn thoại hay gõ chữ?",
    "nho": "Tin thoại phải do bạn tự thu. Nghe sao nói vậy.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "san_pham"
   },
   {
    "ma": "ba-tam-anh-tet",
@@ -3139,7 +3261,8 @@
    "hoi": "Nhà bạn hay chụp kiểu nào?",
    "nho": "Nhờ đồng nghiệp đóng vai. Không quay trẻ em.",
    "nhom": "san_pham",
-   "den": "2027-02-20"
+   "den": "2027-02-20",
+   "loai": "meo"
   },
   {
    "ma": "may-cho-ba-me-tet",
@@ -3181,7 +3304,8 @@
    "hoi": "Ba mẹ bạn thích món quà gì nhất?",
    "nho": "Dùng số giả. Không nói giá, quà khi chưa hỏi Sale.",
    "nhom": "san_pham",
-   "den": "2027-02-06"
+   "den": "2027-02-06",
+   "loai": "san_pham"
   },
   {
    "ma": "tam-anh-xau-nhat",
@@ -3215,7 +3339,8 @@
    ],
    "hoi": "Bạn có tấm nào tiếc mà chưa xoá?",
    "nho": "Dùng ảnh bạn tự chụp, không có mặt người lạ.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "cam-bang-mot-tay",
@@ -3249,7 +3374,8 @@
    ],
    "hoi": "Bạn hay bấm máy tay trái hay tay phải?",
    "nho": "Thử trước trên máy mẫu xem bật ở đâu. Không bấm máy khi đang chạy xe.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "chao-nguoi-la",
@@ -3283,7 +3409,8 @@
    ],
    "hoi": "Bạn tên gì, đang ở đâu?",
    "nho": "Nói chậm, không cần diễn. Nhớ trả lời từng bình luận đầu tiên.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "ngay-mot",
@@ -3317,7 +3444,8 @@
    ],
    "hoi": "Bạn muốn tập việc gì trong 30 ngày?",
    "nho": "Ngày sau đánh số tiếp. Bỏ một ngày thì quay tiếp, không cần làm lại.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "het-ngai",
@@ -3358,7 +3486,8 @@
    ],
    "hoi": "Bạn ngại nhất là giọng hay mặt?",
    "nho": "Nói cách bạn đã làm thật. Có thể đổi ba việc này.",
-   "nhom": "kenh"
+   "nhom": "kenh",
+   "loai": "quen"
   },
   {
    "ma": "quen-kich-ban",
@@ -3399,7 +3528,8 @@
    ],
    "hoi": "Bạn từng quên sạch lời lúc nào?",
    "nho": "Khách do đồng nghiệp đóng.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "phoi-hop-nhip",
@@ -3440,7 +3570,8 @@
    ],
    "hoi": "Chỗ làm bạn ai ăn ý nhất?",
    "nho": "Tập không quay hai lần trước. Dùng máy mẫu, nhẹ tay.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "ban-du-trend",
@@ -3481,7 +3612,8 @@
    ],
    "hoi": "Shop bạn có hay đu trend cùng nhau không?",
    "nho": "Chỉ quay khi vắng khách. Khách do đồng nghiệp đóng.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "khach-quen-dan-ban",
@@ -3515,7 +3647,8 @@
    ],
    "hoi": "Bạn hay quay lại cửa hàng nào, vì sao?",
    "nho": "Kể chuyện thật. Không nêu tên, không quay mặt khách.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "ke"
   },
   {
    "ma": "muoi-hai-dieu",
@@ -3530,14 +3663,16 @@
      "giay": 7,
      "lam": "Viết số 1 đến 12 lên tờ giấy.",
      "noi": "Năm mới, mình không đặt mục tiêu to. Mình viết mười hai điều nhỏ, mỗi tháng làm một điều.",
-     "chu": "12 điều"
+     "chu": "12 điều",
+     "ve": "giay"
     },
     {
      "goc": "ban",
      "giay": 8,
      "lam": "Quay tay viết hai điều đầu.",
      "noi": "Tháng một, ngủ trước mười một giờ. Tháng hai, về nhà ăn cơm nhiều hơn. Tháng ba, [điều của bạn]. Toàn việc nhỏ thôi.",
-     "chu": "Tháng 1, tháng 2"
+     "chu": "Tháng 1, tháng 2",
+     "ve": "giay"
     },
     {
      "goc": "mat",
@@ -3550,7 +3685,8 @@
    "hoi": "Tháng một của bạn là điều gì?",
    "nho": "Viết điều nhỏ, làm được. Không viết số tiền, chuyện riêng của người khác.",
    "nhom": "doi_song",
-   "den": "2027-02-20"
+   "den": "2027-02-20",
+   "loai": "trend"
   },
   {
    "ma": "don-quay-don-tet",
@@ -3592,7 +3728,8 @@
    "hoi": "Chỗ bạn làm đã trang trí Tết chưa?",
    "nho": "Cảnh đầu và cảnh cuối đứng cùng một chỗ. Không quay kho, giấy tờ.",
    "nhom": "doi_song",
-   "den": "2027-02-06"
+   "den": "2027-02-06",
+   "loai": "nghi"
   },
   {
    "ma": "bao-nhieu-gb",
@@ -3626,7 +3763,8 @@
    ],
    "hoi": "Máy bạn đang dùng bao nhiêu GB?",
    "nho": "Dùng máy mẫu hoặc máy của bạn. Không chê ai dùng ít hay nhiều.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "pin-con-bao-nhieu",
@@ -3667,7 +3805,8 @@
    ],
    "hoi": "Ghi số pin của bạn xuống đây xem nào?",
    "nho": "Đùa vui, không khuyên gì về pin.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "trend"
   },
   {
    "ma": "lam-tuong",
@@ -3701,7 +3840,8 @@
    ],
    "hoi": "Bạn có thói quen vuốt tắt app không?",
    "nho": "Nói \"chưa chắc\", không khẳng định thay hãng, không hứa thêm giờ pin.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "tin-nhan-la",
@@ -3735,7 +3875,8 @@
    ],
    "hoi": "Bạn từng nhận tin kiểu này chưa?",
    "nho": "Tin tự soạn, link giả không bấm được. Không dùng tên ngân hàng, công ty thật.",
-   "nhom": "binh"
+   "nhom": "binh",
+   "loai": "binh"
   },
   {
    "ma": "khach-hoi-kho",
@@ -3776,7 +3917,8 @@
    ],
    "hoi": "Câu khó nhất bạn từng bị hỏi là gì?",
    "nho": "Khách do đồng nghiệp đóng. Không bịa câu trả lời.",
-   "nhom": "doi_song"
+   "nhom": "doi_song",
+   "loai": "trend"
   },
   {
    "ma": "ba-loi-bo-cuc",
@@ -3824,7 +3966,8 @@
    ],
    "hoi": "Bạn hay dính lỗi nào?",
    "nho": "Cố ý chụp lỗi bằng cùng một máy. Hỏi ý người mẫu trước khi đăng.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "lat-nguoc-may",
@@ -3858,7 +4001,8 @@
    ],
    "hoi": "Bạn thử chưa, chân dài ra bao nhiêu?",
    "nho": "Hỏi ý người được chụp. Mặc đồ kín đáo vì máy để thấp.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "hoa-thap",
@@ -3892,7 +4036,8 @@
    ],
    "hoi": "Chỗ bạn đang có hoa gì?",
    "nho": "Không bẻ hoa, không giẫm vào luống.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "ao-dai-tet",
@@ -3934,7 +4079,8 @@
    "hoi": "Tết này bạn mặc màu gì?",
    "nho": "Hỏi ý người mẫu trước khi đăng.",
    "nhom": "san_pham",
-   "den": "2027-02-20"
+   "den": "2027-02-20",
+   "loai": "meo"
   },
   {
    "ma": "chup-phao-hoa",
@@ -3976,7 +4122,8 @@
    "hoi": "Tết này bạn xem pháo hoa ở đâu?",
    "nho": "Chưa có pháo hoa thì tập với đèn đường. Không tự bắn pháo.",
    "nhom": "san_pham",
-   "den": "2027-02-07"
+   "den": "2027-02-07",
+   "loai": "meo"
   },
   {
    "ma": "cho-muon-may",
@@ -4010,7 +4157,8 @@
    ],
    "hoi": "Bạn có ngại cho mượn điện thoại không?",
    "nho": "Thử trước trên máy mẫu, mỗi máy để mục này một chỗ.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "don-dung-luong",
@@ -4051,7 +4199,8 @@
    ],
    "hoi": "Dọn xong bạn trống thêm được bao nhiêu?",
    "nho": "Dùng máy mẫu. Nhắc người xem xem kỹ trước khi xoá.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   },
   {
    "ma": "trang-tri-man-hinh",
@@ -4092,7 +4241,8 @@
    ],
    "hoi": "Màn hình bạn đang để hình gì?",
    "nho": "Dùng hình có sẵn trong máy hoặc hình bạn chụp.",
-   "nhom": "san_pham"
+   "nhom": "san_pham",
+   "loai": "meo"
   }
  ]
 }

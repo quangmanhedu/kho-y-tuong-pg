@@ -194,6 +194,21 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 from y_moi import them
 them(y)
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.','Không dùng hình của người khác, không chê hãng khác.']
+# 7 loại hiện ở trang đầu. Loại mặc định theo kiểu, ý nào khác thì ghi ở RIENG
+LOAI=[('meo','Mẹo'),('san_pham','Sản phẩm'),('trend','Trend vui'),('nghi','Nghỉ ngơi'),('ke','Kể chuyện'),('binh','Bình phẩm'),('quen','Làm quen')]
+THEO_KIEU=dict(meo='meo',so_sanh='san_pham',top='meo',thu='san_pham',mo_hop='san_pham',tu_van='san_pham',ngay='nghi',chuyen='trend',hoi='trend',kenh='quen',ke='ke',binh='binh',sp='meo')
+RIENG=dict({m:'san_pham' for m in 'mau-nao-hop-do khong-hop-voi-ai thu-tieng-loa may-cho-ba-me-tet may-cho-me'.split()},
+ **{m:'meo' for m in 'mot-canh-ba-goc trua-va-toi'.split()},
+ **{m:'trend' for m in 'bon-kieu-khach quay-lai-trend kieu-chup-dang-hot phim-va-doi-that pin-con-bao-nhieu muoi-nam-truoc muoi-hai-dieu'.split()},
+ **{m:'nghi' for m in 'goc-gan-shop ngay-nghi bua-com-nha mot-vong-cho dong-cua chuan-bi-tet don-quay-don-tet tu-que-minh'.split()})
+assert set(RIENG)<={v['ma'] for v in Y},set(RIENG)-{v['ma'] for v in Y}
+for v in Y:v['loai']=RIENG.get(v['ma']) or THEO_KIEU[v['kieu']]
+# hình vẽ riêng cho cảnh không ở quầy: ý -> {góc: hình}
+VE={'bua-com-nha':{'ban':'mam'},'muoi-hai-dieu':{'ban':'giay'},'mau-nao-hop-do':{'ban':'ao'},'goc-gan-shop':{'di':'duong'},'mot-vong-cho':{'di':'duong'},'duong-toi-shop':{'di':'duong'},'chuan-bi-tet':{'di':'nha'},'ngay-nghi':{'di':'nha'}}
+for v in Y:
+    for c in v['canh']:
+        h=VE.get(v['ma'],{}).get(c['goc'])
+        if h:c['ve']=h
 from loi import loi
 import math
 LOI=loi();assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
@@ -207,7 +222,7 @@ for v in Y:
     v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],y=Y)
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
 print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:
@@ -215,5 +230,5 @@ for v in Y:
     for c in v['canh']:
         n=len(c['noi'].split())
         if n/c['giay']>4.2: print('nói quá nhanh:',v['ma'],n,'chữ trong',c['giay'],'giây')
-print({n:sum(v['nhom']==n for v in Y) for n in dict.fromkeys(v['nhom'] for v in Y)})
+print({b:(sum(v['loai']==a for v in Y),'dễ',sum(v['loai']==a and v['nguoi']==1 and not v['mat'] for v in Y)) for a,b in LOAI})
 G=sorted(sum(c['giay'] for c in v['canh']) for v in Y);print('dài video: ngắn nhất',G[0],'giữa',G[len(G)//2],'dài nhất',G[-1],'giây')

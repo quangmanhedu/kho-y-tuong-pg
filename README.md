@@ -11,7 +11,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `index.html`: trang chạy độc lập.
 
 ## Các màn
-Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp, hai ý luôn khác nhóm. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
+Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp, hai ý luôn khác loại. Hàng trên cùng là 7 loại (`LOAI` trong `tao_du_lieu.py`): bấm loại nào thì hai ý đổi theo loại đó. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
 Sau đó: xem qua, xem từng cảnh (nếu cần), quay. Link: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Không thêm lựa chọn vào màn đầu.
 
 ## Nhớ ý đang quay dở
