@@ -12,7 +12,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `index.html`: trang chạy độc lập.
 
 ## Trò chơi "Xưởng phim"
-Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, có nút nhờ AI sửa lời ngay từ video đầu), Quay từng cảnh, Gửi (PG tải cảnh lên Video Raw, trainer ghép, PG nhận ở Video Edited), Đăng (có sẵn chữ). Ai muốn tự ghép thì bấm "Mình muốn tự ghép" ở bước Gửi (`x.tu`), đi đường CapCut cũ và tập thẻ Dựng phim. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
+Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, có nút nhờ AI sửa lời ngay từ video đầu), Quay từng cảnh, Gửi (PG tải cảnh lên Video Raw, trainer ghép, PG nhận ở Video Edited), Đăng (có sẵn chữ). Ai muốn tự ghép thì bấm "Mình muốn tự ghép" ở bước Gửi (`x.tu`), tự ghép bằng CapCut. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
 
 - **7 kỹ năng** quanh nhân vật: 5 kỹ năng quay (`KY`), Liền mạch (8 thẻ: quay sao cho các cảnh ăn khớp, mã nhóm vẫn là `dung`) và Khả năng sử dụng AI (9 thẻ) ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.
 - **5 mục tiêu theo cách chấm của HO** (`ho.py`): Nhịp đăng, Đúng chủ đề, Thu hút, Giữ chân, Đối thoại. Mỗi thẻ giúp đúng một mục tiêu. Game đếm số lần tập, không hiện cấp hay số liệu kênh của HO.
@@ -74,3 +74,4 @@ Phần này không đọc thông tin của app và không gửi gì đi đâu.
 - Hàng số trong bước Quay: quay cảnh nào trước cũng được. Cảnh đã quay nhớ ở `x.q`, bước đang đứng ở `x.b`.
 - Lời: sửa ở `loi.py`; việc phải làm khác đi thì ghi ở `LAM` cùng file; hình đúng với thứ đang nói ở `HINH` trong `tao_du_lieu.py`. Chuyện riêng, con số, lời khách luôn nằm trong `[ngoặc vuông]`, không viết sẵn như chuyện thật.
 - Nền quầy là ảnh thật đã chuyển pixel (`anh/quay`, trainer cho phép 02/01/2027): không có người, không có tên shop hay địa chỉ. Thêm ảnh phải soi lại các điểm này.
+- `kiem-canh.js`: PG chọn các đoạn vừa quay, trang báo tối, quay ngang, tiếng nhỏ, lệch giữa các đoạn. Chạy trên máy PG, video không rời máy.
