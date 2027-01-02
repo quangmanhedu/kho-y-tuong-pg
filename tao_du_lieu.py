@@ -11,28 +11,32 @@ GOC={ # tên góc, chỗ đặt máy
 'di':('Lia máy quanh chỗ làm','Cầm hai tay, đi chậm một hướng. Mỗi cảnh chỉ đi vài bước.'),
 'doi':('Hai người nói chuyện','Dựng máy bên cạnh, thấy cả hai người từ hông trở lên.'),
 'khach':('Nhìn từ mắt của khách','Cầm máy quay trước ngực như người đang đứng ở quầy.'),
+'ghep':('Bạn và video gốc cùng màn hình','Dùng Duet trong TikTok hoặc ghép trong CapCut. Mặt bạn phải thấy rõ.'),
 'anh':('Ảnh hoặc video vừa chụp','Lấy đúng ảnh gốc trong máy, không chỉnh lại bằng app khác.')}
-K=[('meo','Mẹo dùng máy','Chỉ một việc nhỏ, làm theo được ngay'),('so_sanh','So sánh','Đặt hai thứ cạnh nhau cho người xem chọn'),('top','Top 3','Đếm ba điều, mỗi điều một cảnh'),('thu','Thử thật','Thử trước ống kính, ra sao nói vậy'),('mo_hop','Mở hộp','Mở máy mới, khoe phụ kiện'),('tu_van','Tư vấn','Trả lời câu khách hay hỏi'),('ngay','Một ngày','Chuyện thường ngày ở shop'),('chuyen','Diễn vui','Đóng cảnh ngắn với đồng nghiệp'),('hoi','Phỏng vấn','Hỏi nhiều người cùng một câu')]
+K=[('meo','Mẹo dùng máy','Chỉ một việc nhỏ, làm theo được ngay'),('so_sanh','So sánh','Đặt hai thứ cạnh nhau cho người xem chọn'),('top','Top 3','Đếm ba điều, mỗi điều một cảnh'),('thu','Thử thật','Thử trước ống kính, ra sao nói vậy'),('mo_hop','Mở hộp','Mở máy mới, khoe phụ kiện'),('tu_van','Tư vấn','Trả lời câu khách hay hỏi'),('ngay','Một ngày','Chuyện thường ngày ở shop'),('chuyen','Diễn vui','Đóng cảnh ngắn với đồng nghiệp'),('hoi','Phỏng vấn','Hỏi nhiều người cùng một câu'),('kenh','Giới thiệu kênh','Để người xem biết bạn là ai'),('ke','Kể chuyện','Chuyện đời, chuyện nghề của bạn'),('binh','Bình phẩm','Nói ý của bạn về điều đang được xem nhiều'),('sp','Nói về sản phẩm','Cho xem máy làm được gì')]
 Y=[]
-def y(ma,kieu,ten,nguoi,mat,phut,canh,hoi,nho):
-    Y.append(dict(ma=ma,kieu=kieu,ten=ten,nguoi=nguoi,mat=mat,phut=phut,canh=[dict(zip(('goc','giay','lam','noi','chu'),c)) for c in canh],hoi=hoi,nho=nho))
+# 4 nhóm: kenh giới thiệu kênh, doi_song đời sống kể chuyện, binh bình phẩm, san_pham nói về sản phẩm
+NHOM=dict(meo='san_pham',so_sanh='san_pham',top='san_pham',thu='san_pham',mo_hop='san_pham',tu_van='san_pham',ngay='doi_song',chuyen='doi_song',hoi='doi_song',kenh='kenh',ke='doi_song',binh='binh',sp='san_pham')
+NGOAI={'bon-kieu-khach':'doi_song','goc-gan-shop':'doi_song','bao-nhieu-anh':'doi_song','may-cho-me':'san_pham'}
+def y(ma,kieu,ten,nguoi,mat,phut,canh,hoi,nho,den=''):
+    Y.append(dict(ma=ma,kieu=kieu,ten=ten,nguoi=nguoi,mat=mat,phut=phut,canh=[dict(zip(('goc','giay','lam','noi','chu'),c)) for c in canh],hoi=hoi,nho=nho,nhom=NGOAI.get(ma) or NHOM[kieu],**({'den':den} if den else {})))
 y('tim-anh','meo','Tìm lại tấm ảnh cũ',1,0,10,[
 ('tay',4,'Kéo thư viện ảnh thật nhanh, kéo mãi không tới.','Tìm một tấm ảnh năm ngoái mà kéo mỏi cả tay?','Tìm ảnh cũ?'),
 ('tay',8,'Mở ô tìm kiếm trong thư viện, gõ một từ, ví dụ "biển".','Mở ô tìm kiếm, gõ đúng thứ có trong ảnh.','Gõ "biển"'),
 ('tay',6,'Chỉ vào các ảnh vừa hiện ra.','Ảnh có biển hiện ra hết, khỏi kéo.',''),
-('man',5,'Chạm mở đúng tấm ảnh cần tìm.','Lưu lại, lần sau cần thì làm theo nha.','Lưu lại nhé')],
+('man',5,'Chạm mở đúng tấm ảnh cần tìm.','Lưu lại, lần sau cần thì làm theo nhé.','Lưu lại nhé')],
 'Tấm ảnh cũ nhất trong máy bạn chụp gì?','Dùng ảnh mẫu, không mở thư viện ảnh riêng của bạn hay của khách.')
 y('chep-chu','meo','Lấy chữ từ tờ giấy, khỏi gõ lại',1,0,10,[
-('tay',4,'Một tay cầm tờ giấy dài, một tay gõ từng chữ.','Có tờ giấy dài thế này mà ngồi gõ lại hả?','Đừng gõ lại'),
+('tay',4,'Một tay cầm tờ giấy dài, một tay gõ từng chữ.','Có tờ giấy dài thế này mà ngồi gõ lại à?','Đừng gõ lại'),
 ('tay',8,'Đưa máy lên tờ giấy, bật chức năng lấy chữ trong ảnh.','Đưa máy lên, chọn lấy chữ.','Bước 1'),
 ('tay',7,'Chọn đoạn chữ, chép, rồi dán vào ghi chú.','Chọn đoạn cần, chép, rồi dán.','Bước 2'),
 ('man',4,'Quay gần đoạn chữ đã dán.','Xong, nhớ đọc lại một lượt.','')],
 'Bạn hay phải gõ lại thứ gì nhất?','Dùng công thức nấu ăn hoặc bài thơ. Không dùng hoá đơn, giấy tờ.')
 y('don-man-hinh','meo','Dọn màn hình chính trong 30 giây',1,0,10,[
-('man',4,'Quay gần một màn hình đầy biểu tượng lộn xộn.','Màn hình bạn có giống vầy không?','Trước'),
+('man',4,'Quay gần một màn hình đầy biểu tượng lộn xộn.','Màn hình bạn có giống thế này không?','Trước'),
 ('tay',7,'Kéo các app cùng loại vào một thư mục.','Gom app cùng loại vào một chỗ.','1. Gom lại'),
 ('tay',6,'Gỡ một app không dùng khỏi màn hình.','App không dùng thì gỡ ra.','2. Gỡ bớt'),
-('hai',5,'Đặt hai máy cạnh nhau: máy chưa dọn và máy đã dọn.','Nhìn nhẹ cả người.','Sau')],
+('hai',5,'Đặt hai máy cạnh nhau: máy chưa dọn và máy đã dọn.','Nhìn mà nhẹ cả người.','Sau')],
 'Màn hình bạn đang có mấy trang app?','Dùng máy mẫu, tắt thông báo trước khi quay.')
 y('mot-canh-ba-goc','so_sanh','Một ly nước, ba cách cầm máy',1,0,15,[
 ('di',4,'Quay ly nước đặt trên bàn, nhìn bình thường.','Ly nước này chụp sao cho đẹp?','Cùng một ly nước'),
@@ -53,18 +57,18 @@ y('hai-mau','so_sanh','Hai màu, hai kiểu người',1,0,10,[
 ('can',6,'Nghiêng chậm máy thứ hai.','Còn màu này, lấy ra là có người hỏi.','Nổi bật'),
 ('hai',4,'Đẩy hai máy lại gần ống kính.','Chọn nhanh, không nghĩ.','Trái hay phải?')],
 'Bạn chọn bên trái hay bên phải?','Lau sạch dấu tay trước khi quay.')
-y('hao-pin','top','3 thói quen làm máy mau hết pin',1,1,15,[
+y('hao-pin','top','3 thói quen làm máy nhanh hết pin',1,1,15,[
 ('mat',4,'Cầm máy, làm mặt ngạc nhiên.','Chiều nào máy cũng hết pin? Coi chừng ba thói quen này.','3 thói quen'),
 ('tay',6,'Kéo độ sáng màn hình lên hết cỡ, rồi kéo xuống.','Một, để màn hình sáng hết cỡ cả ngày.','1'),
 ('tay',6,'Mở phần quyền vị trí, chỉ vào một app.','Hai, cho app nào cũng xem vị trí.','2'),
 ('di',6,'Quay chỗ nắng gắt ngoài cửa shop.','Ba, để máy nóng ngoài nắng.','3'),
-('mat',5,'Nhìn ống kính.','Sửa một thứ trước, mai coi có khác không.','')],
+('mat',5,'Nhìn ống kính.','Sửa một thứ trước, mai xem có khác không.','')],
 'Bạn dính mấy thói quen?','Không hứa máy dùng được thêm bao nhiêu giờ.')
 y('bon-kieu-khach','top','3 kiểu khách mình gặp mỗi ngày',1,1,20,[
 ('mat',4,'Đứng ở quầy, cười.','Làm ở đây, ngày nào mình cũng gặp ba kiểu khách.','3 kiểu khách'),
 ('khach',6,'Bạn tự đóng khách: đi vòng quanh, tay chắp sau lưng.','Kiểu một: dạ em chỉ xem thôi.','Chỉ xem thôi'),
 ('khach',6,'Bạn đóng khách thứ hai: chụp thử liên tục.','Kiểu hai: chụp thử năm chục tấm.','Thợ chụp thử'),
-('khach',6,'Bạn đóng khách thứ ba: hỏi dồn.','Kiểu ba: hỏi giùm đứa bạn.','Hỏi giùm bạn'),
+('khach',6,'Bạn đóng khách thứ ba: hỏi dồn.','Kiểu ba: hỏi hộ đứa bạn.','Hỏi hộ bạn'),
 ('mat',4,'Trở lại là bạn.','Kiểu nào mình cũng quý.','')],
 'Bạn là kiểu nào?','Đùa nhẹ, tự đóng vai. Không nhại khách thật.')
 y('goc-gan-shop','top','3 góc chụp đẹp gần shop mình',1,0,30,[
@@ -74,28 +78,28 @@ y('goc-gan-shop','top','3 góc chụp đẹp gần shop mình',1,0,30,[
 ('di',4,'Quay góc thứ hai.','Góc này hợp lúc chiều.','2'),
 ('anh',3,'Hiện ảnh vừa chụp ở đó.','','Ảnh chụp ở đây'),
 ('di',4,'Quay góc thứ ba.','Còn góc này ít ai để ý.','3'),
-('anh',4,'Hiện ảnh vừa chụp ở đó.','Ghé chụp thử rồi khoe mình nha.','')],
+('anh',4,'Hiện ảnh vừa chụp ở đó.','Ghé chụp thử rồi khoe mình nhé.','')],
 'Chỗ bạn ở có góc nào đẹp nữa?','Nói tên chỗ thật cho người ở đây dễ tìm. Tránh quay rõ mặt người lạ.')
 y('trua-va-toi','thu','Một món ăn, chụp trưa và chụp tối',1,0,20,[
-('vat',4,'Quay gần món ăn đang nóng.','Cùng một món, chụp trưa với chụp tối khác nhau cỡ nào?','Trưa và tối'),
+('vat',4,'Quay gần món ăn đang nóng.','Cùng một món, chụp trưa với chụp tối khác nhau thế nào?','Trưa và tối'),
 ('anh',5,'Hiện ảnh chụp buổi trưa.','Đây là buổi trưa, sát cửa sổ.','12 giờ trưa'),
 ('anh',5,'Hiện ảnh chụp buổi tối.','Còn đây là buổi tối, chỉ có đèn quán.','7 giờ tối'),
 ('vat',6,'Quay gần chỗ khác nhau rõ nhất.','Nhìn chỗ này là thấy rõ nhất.','')],
 'Bạn thích tấm trưa hay tấm tối?','Cùng món, cùng góc, cùng máy. Tấm nào xấu cũng cứ để, người xem tin hơn.')
 y('goi-giua-cho','thu','Gọi điện giữa chỗ ồn có nghe rõ không?',2,1,20,[
-('mat',5,'Đứng ở chỗ ồn, nói to.','Ồn vầy mà gọi điện, bên kia nghe được không?','Thử liền'),
-('di',4,'Lia một vòng cho thấy chỗ đó ồn thật.','','Ồn cỡ này'),
+('mat',5,'Đứng ở chỗ ồn, nói to.','Ồn thế này mà gọi điện, bên kia nghe được không?','Thử luôn'),
+('di',4,'Lia một vòng cho thấy chỗ đó ồn thật.','','Ồn thế này'),
 ('doi',8,'Gọi cho đồng nghiệp đứng trong shop.','Alo, nghe em nói rõ không?','Đang gọi'),
 ('mat',7,'Đồng nghiệp kể lại đúng những gì nghe được.','Nghe được câu đầu, câu sau hơi nhỏ.','Nghe sao nói vậy')],
 'Chỗ bạn làm có ồn không?','Nghe sao nói vậy. Lời ở cảnh cuối chỉ là ví dụ, hãy nói kết quả thật.')
 y('mot-gio-phim','thu','Xem phim một tiếng, hết bao nhiêu pin?',1,0,75,[
-('man',4,'Quay gần số pin lúc bắt đầu.','Mình xem phim đúng một tiếng, coi hết bao nhiêu pin.','Bắt đầu'),
-('tay',5,'Cho thấy độ sáng màn hình và âm lượng đang để.','Độ sáng với âm lượng mình để như vầy.','Cách thử'),
+('man',4,'Quay gần số pin lúc bắt đầu.','Mình xem phim đúng một tiếng, xem hết bao nhiêu pin.','Bắt đầu'),
+('tay',5,'Cho thấy độ sáng màn hình và âm lượng đang để.','Độ sáng với âm lượng mình để như thế này.','Cách thử'),
 ('di',4,'Quay đồng hồ chạy, hoặc ghép vài cảnh chờ.','Một tiếng sau.','1 tiếng sau'),
 ('man',6,'Quay gần số pin lúc kết thúc.','Còn lại từng này. Máy bạn có thể khác, tuỳ cách dùng.','Kết quả')],
 'Bạn muốn mình thử gì tiếp?','Chỉ nói kết quả của máy vừa thử, không nói thay cho mọi máy.')
 y('mo-hop-im-lang','mo_hop','Mở hộp, không nói một lời',1,0,15,[
-('ban',3,'Đặt hộp vào giữa bàn.','','Nghe thử nha'),
+('ban',3,'Đặt hộp vào giữa bàn.','','Nghe thử nhé'),
 ('ban',4,'Kéo nắp hộp thật chậm.','',''),
 ('ban',4,'Nhấc máy ra, đặt xuống nhẹ.','',''),
 ('can',4,'Bóc miếng dán từ từ.','',''),
@@ -103,8 +107,8 @@ y('mo-hop-im-lang','mo_hop','Mở hộp, không nói một lời',1,0,15,[
 'Tiếng nào nghe đã nhất?','Chọn chỗ thật yên. Để máy quay gần tay thì tiếng mới rõ.')
 y('trong-hop-co-gi','mo_hop','Trong hộp có gì, xếp ra cho xem',1,0,10,[
 ('ban',4,'Hộp đóng, đặt giữa bàn.','Mua máy này về, trong hộp có gì?','Trong hộp có gì?'),
-('ban',10,'Lấy từng món ra, xếp ngay ngắn, gọi tên từng món.','Máy nè. Rồi tới dây sạc nè…','Tên từng món'),
-('ban',5,'Giữ yên khi mọi thứ đã xếp đủ.','Đủ hết ở đây, về nhà cứ kiểm lại như vầy.','Đủ rồi')],
+('ban',10,'Lấy từng món ra, xếp ngay ngắn, gọi tên từng món.','Máy đây. Rồi tới dây sạc đây…','Tên từng món'),
+('ban',5,'Giữ yên khi mọi thứ đã xếp đủ.','Đủ hết ở đây, về nhà cứ kiểm lại như thế này.','Đủ rồi')],
 'Món nào bạn hay làm mất nhất?','Đọc đúng món có trong hộp bạn đang mở. Hộp khác có thể khác.')
 y('len-do-cho-may','mo_hop','Máy mới lên đồ',1,0,15,[
 ('ban',4,'Xếp máy, ốp, miếng dán lên bàn.','Máy mới về, lên đồ cho em nó thôi.','Lên đồ'),
@@ -113,7 +117,7 @@ y('len-do-cho-may','mo_hop','Máy mới lên đồ',1,0,15,[
 ('can',5,'Xoay máy đã xong cho xem.','Xong, ra đường được rồi.','')],
 'Bạn để máy trần hay dùng ốp?','Quay máy của bạn hoặc máy mẫu. Máy của khách thì phải xin phép.')
 y('ban-hang-online','tu_van','Bán hàng online thì cần gì ở điện thoại?',1,1,15,[
-('mat',5,'Nhìn ống kính.','Bạn bán hàng online? Coi ba thứ này trước khi chọn máy.','Bán online'),
+('mat',5,'Nhìn ống kính.','Bạn bán hàng online? Xem ba thứ này trước khi chọn máy.','Bán online'),
 ('vat',6,'Chụp gần một món đồ nhỏ.','Một, chụp gần có rõ chất vải, rõ chữ không.','1. Chụp gần'),
 ('tay',6,'Mở phần bộ nhớ, chỉ vào chỗ trống.','Hai, còn chỗ chứa ảnh với video không.','2. Chỗ chứa'),
 ('tay',6,'Cầm máy bằng một tay, nhắn thử một câu.','Ba, cầm cả ngày có mỏi tay không.','3. Cầm vừa tay'),
@@ -129,7 +133,7 @@ y('dung-voi-doi-may','tu_van','Khoan đổi máy, thử ba việc này đã',1,1
 ('mat',5,'Đặt tay lên máy như ngăn lại.','Mình bán điện thoại mà mình khuyên: khoan đổi máy.','Khoan đổi máy'),
 ('tay',6,'Tắt máy rồi mở lại.','Một, tắt hẳn rồi mở lại.','1. Mở lại máy'),
 ('tay',6,'Mở phần bộ nhớ, xoá thử một app không dùng.','Hai, xoá bớt app không đụng tới.','2. Xoá bớt'),
-('tay',6,'Mở phần cập nhật phần mềm.','Ba, coi có bản cập nhật nào chưa.','3. Cập nhật'),
+('tay',6,'Mở phần cập nhật phần mềm.','Ba, xem có bản cập nhật nào chưa.','3. Cập nhật'),
 ('mat',5,'Cười.','Vẫn chậm thì ghé mình xem giúp.','')],
 'Máy bạn đang bị chậm chỗ nào?','Nói thật lòng. Nhắc người xem lưu dữ liệu quan trọng trước khi xoá.')
 y('truoc-gio-mo-cua','ngay','Mười phút trước giờ mở cửa',1,0,15,[
@@ -146,17 +150,17 @@ y('nghi-trua','ngay','Giờ nghỉ trưa của người bán điện thoại',1,
 ('mat',6,'Kể một chuyện vui sáng nay, không nêu tên ai.','Sáng nay có chuyện vui lắm.','Chuyện sáng nay')],
 'Trưa nay bạn ăn gì?','Quay đúng giờ nghỉ, khi shop cho phép.')
 y('ngay-mua','ngay','Ngày mưa ở quầy',2,1,15,[
-('di',4,'Quay mưa ngoài cửa kính.','Mưa vầy chắc không ai ghé.','Mưa rồi'),
+('di',4,'Quay mưa ngoài cửa kính.','Mưa thế này chắc không ai ghé.','Mưa rồi'),
 ('di',4,'Quay gần giọt nước trên kính.','',''),
 ('can',5,'Lau lại máy trưng bày, chậm rãi.','Rảnh thì lau máy.','Lau máy'),
-('khach',6,'Cửa mở, bạn cầm khăn giấy đưa ra.','Ủa, có khách. Bạn lau tay cho khô đã.','Có khách')],
+('khach',6,'Cửa mở, bạn cầm khăn giấy đưa ra.','Ơ, có khách. Bạn lau tay cho khô đã.','Có khách')],
 'Trời chỗ bạn hôm nay sao?','Cảnh cuối nhờ đồng nghiệp đứng vai khách.')
 y('biet-roi','chuyen','Khách cái gì cũng biết rồi',2,1,20,[
 ('doi',5,'Bạn vừa mở miệng, khách đã giơ tay chặn.','Dạ máy này… – Biết rồi, biết rồi.','Khách biết rồi'),
 ('doi',6,'Khách tự cầm máy, bấm lung tung.','Để tôi tự làm, cái này dễ.','Để tôi'),
-('tay',5,'Tay khách bấm mãi không ra chỗ cần tìm.','Ủa… nó đâu rồi ta?','Ủa?'),
+('tay',5,'Tay khách bấm mãi không ra chỗ cần tìm.','Ơ… nó đâu rồi nhỉ?','Ơ?'),
 ('doi',7,'Khách đẩy máy lại, nói nhỏ. Bạn cười, chỉ cho một lần.','Thôi, bạn chỉ tôi đi.','')],
-'Bạn có quen ai giống vầy không?','Khách là đồng nghiệp đóng. Kết phải vui, không làm khách quê.')
+'Bạn có quen ai giống thế này không?','Khách là đồng nghiệp đóng. Kết phải vui, không làm khách quê.')
 y('mot-tieng','chuyen','Em mới vào làm được một tiếng',2,1,20,[
 ('doi',5,'Khách hỏi, bạn đứng thẳng người, hơi run.','Dạ em mới vào làm được một tiếng.','Ngày đầu đi làm'),
 ('doi',6,'Khách hỏi chuyện dễ, bạn lúng túng nhìn quanh.','Dạ nhà vệ sinh… em cũng đang tìm.','Chưa biết'),
@@ -164,33 +168,35 @@ y('mot-tieng','chuyen','Em mới vào làm được một tiếng',2,1,20,[
 ('mat',4,'Nhìn ống kính, thở phào.','May quá, hỏi trúng tủ.','Trúng tủ')],
 'Ngày đầu đi làm của bạn ra sao?','Cảnh 3 chọn đúng một mẹo bạn làm thật thạo.')
 y('chi-xem-thoi','chuyen','"Em chỉ ghé xem thôi"',2,1,20,[
-('khach',4,'Khách bước vào, xua tay.','Em chỉ ghé xem thôi nha.','Chỉ xem thôi'),
+('khach',4,'Khách bước vào, xua tay.','Em chỉ ghé xem thôi nhé.','Chỉ xem thôi'),
 ('doi',5,'Khách cầm máy chụp thử một tấm.','Chụp thử một tấm thôi.','Một tấm'),
-('doi',5,'Khách chụp tấm thứ mười, tạo đủ dáng.','Tấm này nữa, chụp lại giùm em.','Tấm thứ 10'),
-('khach',6,'Trời tối, khách vẫn còn đó. Bạn rót ly nước đưa ra.','Dạ em cứ xem, tụi chị đóng cửa lúc chín giờ.','')],
+('doi',5,'Khách chụp tấm thứ mười, tạo đủ dáng.','Tấm này nữa, chụp lại hộ em.','Tấm thứ 10'),
+('khach',6,'Trời tối, khách vẫn còn đó. Bạn rót ly nước đưa ra.','Dạ em cứ xem, bọn chị đóng cửa lúc chín giờ.','')],
 'Bạn từng "chỉ xem thôi" bao lâu?','Câu cuối sửa theo giờ đóng cửa thật của shop.')
 y('bao-nhieu-anh','hoi','Trong máy bạn có bao nhiêu tấm ảnh?',2,1,15,[
 ('mat',4,'Cầm máy như cầm micro.','Đố bạn, máy của mấy người ở đây có bao nhiêu tấm ảnh?','Bao nhiêu ảnh?'),
 ('doi',6,'Hỏi người thứ nhất, cho đoán trước rồi mở máy xem.','Bạn đoán đi. Mấy tấm?','Người 1'),
-('doi',6,'Hỏi người thứ hai.','Chụp gì mà nhiều dữ vậy?','Người 2'),
-('mat',5,'Mở máy của chính bạn, che lại rồi cười.','Còn máy mình thì… thôi khỏi coi.','')],
+('doi',6,'Hỏi người thứ hai.','Chụp gì mà nhiều thế?','Người 2'),
+('mat',5,'Mở máy của chính bạn, che lại rồi cười.','Còn máy mình thì… thôi khỏi xem.','')],
 'Máy bạn có bao nhiêu tấm?','Chỉ quay con số, không quay ảnh riêng. Hỏi ý từng người trước.')
 y('may-cho-me','hoi','Mua máy cho mẹ, bạn để ý điều gì?',2,1,15,[
 ('mat',4,'Nhìn ống kính.','Mình hỏi mọi người ở shop: mua máy cho mẹ thì để ý gì?','Máy cho mẹ'),
 ('doi',6,'Người thứ nhất trả lời một câu.','Mẹ mình cần chữ to.','Chữ to'),
 ('doi',6,'Người thứ hai trả lời một câu.','Loa phải to, mẹ hay để máy xa.','Loa to'),
-('mat',6,'Bạn trả lời câu của mình.','Còn mình thì coi mẹ cầm có vừa tay không.','Vừa tay')],
+('mat',6,'Bạn trả lời câu của mình.','Còn mình thì xem mẹ cầm có vừa tay không.','Vừa tay')],
 'Mẹ bạn đang dùng máy gì?','Lời ở đây là ví dụ. Để mỗi người nói đúng chuyện nhà mình.')
 y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 ('mat',4,'Nhìn ống kính.','Tả nghề bán điện thoại bằng đúng một từ.','Một từ thôi'),
-('doi',4,'Người thứ nhất nghĩ rồi nói.','Một từ thôi nha.','Người 1'),
+('doi',4,'Người thứ nhất nghĩ rồi nói.','Một từ thôi nhé.','Người 1'),
 ('doi',4,'Người thứ hai nói ngay, không nghĩ.','Nhanh lên, không được nghĩ!','Người 2'),
 ('mat',6,'Bạn nói từ của mình và vì sao.','Từ của mình là "chờ", vì ngày nào cũng có người mình chờ quay lại.','')],
 'Nghề của bạn là từ gì?','Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn.')
+from y_moi import them
+them(y)
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Không lộ mặt khách, số điện thoại, giấy tờ. Không quay trẻ em.','Không dùng hình của người khác, không chê hãng khác.']
 for v in Y:
     assert v['kieu'] in {k[0] for k in K} and all(c['goc'] in GOC for c in v['canh']),v['ma']
-    v['mat']=int(any(c['goc'] in('mat','doi','khach') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
+    v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
 D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],truoc_dang=TRUOC_DANG,y=Y)
@@ -201,3 +207,4 @@ for v in Y:
     for c in v['canh']:
         n=len(c['noi'].split())
         if n/c['giay']>4.2: print('nói quá nhanh:',v['ma'],n,'chữ trong',c['giay'],'giây')
+print({n:sum(v['nhom']==n for v in Y) for n in dict.fromkeys(v['nhom'] for v in Y)})

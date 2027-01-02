@@ -4,12 +4,13 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 
 ## Các file
 - `tao_du_lieu.py`: nơi sửa và thêm ý tưởng. Chạy `python tao_du_lieu.py`, file tự kiểm rồi ghi ra `data/y-tuong.json`.
+- `y_moi.py`: các ý thêm sau, chia 4 nhóm: giới thiệu kênh, đời sống kể chuyện, bình phẩm, nói về sản phẩm. Ý theo dịp có ngày hết hạn `den`, quá ngày tự ẩn.
 - `data/y-tuong.json`: toàn bộ nội dung.
 - `kho.js`, `kho.css`: phần hiển thị, đóng gói riêng trong lớp `.kyt`.
 - `index.html`: trang chạy độc lập.
 
 ## Các màn
-Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
+Màn đầu chọn sẵn 2 ý cho hôm nay: một ý dễ (một mình, không lộ mặt), một ý có mặt hoặc quay cùng đồng nghiệp, hai ý luôn khác nhóm. Mỗi ngày tự đổi, mỗi người một cặp khác nhau.
 Sau đó: xem qua, xem từng cảnh (nếu cần), quay. Link: `#mã-ý`, `#mã-ý/canh`, `#mã-ý/quay`. Không thêm lựa chọn vào màn đầu.
 
 ## Gắn vào app khác

@@ -21,6 +21,7 @@ hai:function(){return nen+quay+may(8,48,34)+'<circle cx="25" cy="74" r="8" fill=
 di:function(){return'<g class="lia"><rect x="-12" width="120" height="160" fill="var(--tuong)"/><rect x="-12" y="120" width="120" height="40" fill="var(--san)"/><rect x="4" y="34" width="34" height="86" fill="#fff"/><rect x="8" y="39" width="26" height="81" fill="#bcd8e4"/><circle cx="30" cy="84" r="1.8" fill="var(--may)"/><rect x="48" y="88" width="52" height="36" rx="3" fill="var(--x)"/>'+lung(54,66,10)+lung(70,66,10)+lung(86,66,10)+'<rect x="48" y="36" width="44" height="12" rx="2" fill="var(--vang)"/></g>'},
 doi:function(){return nen+nguoi(21,62,.92,'var(--x)','#2b211c')+nguoi(69,68,.92,'#c77b4a','#4a3224')+'<rect y="124" width="90" height="36" fill="var(--san)"/>'+may(39,106,11)},
 khach:function(){return nen+nguoi(45,48,.95,'var(--x)','#2b211c')+'<rect y="104" width="90" height="56" fill="var(--xd)"/><rect y="100" width="90" height="7" fill="#fff"/>'+lung(12,82,9)+lung(70,82,9)+'<path d="M6 160c0-14 6-22 13-22s11 8 11 22zM60 160c0-14 4-22 11-22s13 8 13 22z" fill="var(--da)"/>'},
+ghep:function(){return nen+'<rect width="90" height="72" fill="#16211b"/><path d="M38 24v24l20-12z" fill="#fff"/><rect y="70" width="90" height="4" fill="#fff"/>'+nguoi(45,98,1.05,'var(--x)','#2b211c')},
 anh:function(){return'<rect width="90" height="160" fill="#16211b"/><rect x="9" y="30" width="72" height="96" fill="#fff"/><rect x="13" y="34" width="64" height="76" fill="#a9d3e6"/><circle cx="62" cy="50" r="7" fill="var(--vang)"/><path d="M13 110V88l18-18 16 17 11-9 19 19v13z" fill="#4f9a70"/>'}};
 var hinh=function(g,chu){return'<svg viewBox="0 0 90 160" aria-hidden="true">'+V[g]()+(chu?chuHinh(chu):'')+'</svg>'};
 /* chữ trên hình: xuống dòng theo bề rộng, đặt ở vùng TikTok không che */
@@ -32,9 +33,12 @@ var phim=function(y){return'<div class="phim">'+y.canh.slice(0,5).map(function(c
    Mỗi người bắt đầu ở một chỗ khác nhau để cả khu vực không đăng trùng ý; mỗi ngày sang ý kế tiếp. */
 var so=function(t){var n=7;String(t||'').split('').forEach(function(c){n=(n*31+c.charCodeAt(0))%99991});return n};
 var NHOM=[D.y.filter(function(y){return y.nguoi===1&&!y.mat}),D.y.filter(function(y){return y.nguoi!==1||y.mat})];
-/* xếp xen kẽ các kiểu, để hôm sau không gặp lại đúng kiểu hôm trước */
-NHOM=NHOM.map(function(L){var theo={},ra=[];L.forEach(function(y){(theo[y.kieu]=theo[y.kieu]||[]).push(y)});for(var i=0;ra.length<L.length;i++)for(var k in theo)if(theo[k][i])ra.push(theo[k][i]);return ra});
-var homNay=function(){var n=new Date(),d=Math.floor((n-n.getTimezoneOffset()*6e4)/864e5)+so(O.ai)+S.lan;return NHOM.map(function(L){return L[d%L.length]})};
+/* xếp xen kẽ 4 nhóm nội dung, trong nhóm lại xen kẽ kiểu, để hôm sau khác hôm trước */
+var xen=function(L,ma){var theo={},ra=[],i,m;L.forEach(function(y){(theo[y[ma]]=theo[y[ma]]||[]).push(y)});for(i=0;ra.length<L.length;i++)for(m in theo)if(theo[m][i])ra.push(theo[m][i]);return ra};
+var ngay=new Date(),homISO=new Date(ngay-ngay.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+NHOM=NHOM.map(function(L){return xen(xen(L.filter(function(y){return!y.den||y.den>=homISO}),'kieu'),'nhom')});
+/* hai ý luôn khác nhóm nội dung: ý 2 đi lần lượt, trùng nhóm thì ý 1 nhường sang ý dễ kế tiếp */
+var homNay=function(){var d=Math.floor(Date.parse(homISO)/864e5)+so(O.ai)+S.lan,L=NHOM[0],b=NHOM[1][d%NHOM[1].length],i=d;while(L[i%L.length].nhom===b.nhom&&i<d+L.length)i++;return[L[i%L.length],b]};
 /* ---- các màn: 2 ý hôm nay > xem qua > quay từng cảnh. Đường dẫn: '' | mã ý | mã ý/canh | mã ý/quay ---- */
 var ve1=function(t){return'<button class="ve" data-ve>‹ '+h(t)+'</button>'};
 function veDau(){return'<h1 tabindex="-1">Hôm nay quay gì?</h1><div class="hai">'+homNay().map(function(y){return'<button class="y" data-di="'+y.ma+'">'+hinh(y.canh[0].goc)+'<span><b>'+h(y.ten)+'</b><span class="mo">'+tt(y)+'</span><span class="di">Quay ý này</span></span></button>'}).join('')+'</div><button class="khac" data-khac>Đổi hai ý khác</button>'}
