@@ -19,7 +19,9 @@ Một video là một lần đóng máy: nhờ AI (nếu có), quay từng cản
 - **Mỗi loại video có bộ thẻ riêng** (`BO` trong `the.py`): 3 thẻ dựng, 3 thẻ AI, xếp từ dễ đến khó. Mỗi video chỉ tập 1 thẻ dựng và 1 thẻ AI, làm đủ 2 lần thì sang thẻ sau. Video không có lời thì bỏ các thẻ về lời.
 - **Mở dần ở trang Gợi ý:** video 1 chỉ quay, từ video 2 thêm bước dựng, từ video 4 thêm bước nhờ AI. Bước dựng và AI bỏ qua được.
 - **4 chặng năng lực, 20 video** (`chu_de.py`): Dám xuất hiện, Tạo giá trị, Xây niềm tin, Kết nối và mời ghé quầy. Mỗi chặng 5 video. Lời thoại là của kho này.
-- **Chủ đề kênh** (`#chu-de`, `chu_de.py`): PG chọn một trong 5 chủ đề. Từ chặng 2, cứ 5 nhiệm vụ thì 4 video đúng chủ đề, 1 video về con người mình.
+- **Chủ đề kênh** (`#chu-de`, `chu_de.py`): PG chọn một trong 5 chủ đề. Từ chặng 2, video mẹo và sản phẩm được chọn theo chủ đề; chủ đề nào ít mẹo thì chỉ tiêu mẹo chuyển sang sản phẩm.
+- **3 thể loại, mỗi tuần 3 video** (`NHOM`, `TUAN` trong `chu_de.py`): PG chỉ thấy Mẹo hay, Sản phẩm, Đời thường. 8 loại cũ vẫn nằm bên trong để chọn bộ thẻ. Chặng 1: 2 đời thường, 1 mẹo. Chặng 2: 2 mẹo, 1 sản phẩm. Chặng 3: 2 sản phẩm, 1 đời thường. Chặng 4: mỗi thứ 1. Tuần tính từ thứ Hai, giữa tuần không đổi chỉ tiêu. Nhiệm vụ mỗi ngày lấy theo thể loại còn thiếu.
+- **Tiến trình** (`#tien-trinh`): tuần này còn thiếu gì, từng video đang ở bước Chuẩn bị, Quay, Ghép hay Đăng.
 - Không khoá, không phạt, không xếp hạng.
 - Thẻ nào có video hướng dẫn thì điền link vào `video` trong `the.py`, nút "Xem video hướng dẫn" tự hiện.
 
@@ -38,7 +40,7 @@ Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*`
 Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất thành nhiệm vụ hôm đó.
 
 ## Các màn
-`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` nhiệm vụ hôm nay (mỗi ngày một video; 8 loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#muc-tieu`, `#chu-de`, `#ho/thu_hut|chu_de|giu_chan|doi_thoai|nhip`, `#the/mã-thẻ`.
+`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` nhiệm vụ hôm nay (mỗi ngày một video; 3 thể loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#tien-trinh` tiến trình tuần, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#muc-tieu`, `#chu-de`, `#ho/thu_hut|chu_de|giu_chan|doi_thoai|nhip`, `#the/mã-thẻ`.
 
 ## Nhớ trên máy
 Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.

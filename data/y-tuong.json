@@ -990,6 +990,83 @@
    "mo": "Canh nhịp, đối đáp tự nhiên"
   }
  ],
+ "nhom": [
+  {
+   "ma": "meo",
+   "ten": "Mẹo hay",
+   "mo": "Một mẹo dùng máy, xem xong làm được ngay",
+   "loai": [
+    "meo"
+   ]
+  },
+  {
+   "ma": "san_pham",
+   "ten": "Sản phẩm",
+   "mo": "Điện thoại, đồng hồ, tai nghe: thử thật, nói thật",
+   "loai": [
+    "san_pham",
+    "binh",
+    "iot"
+   ]
+  },
+  {
+   "ma": "doi",
+   "ten": "Đời thường",
+   "mo": "Bạn là ai, chuyện ở quầy, trend vui",
+   "loai": [
+    "quen",
+    "nghi",
+    "ke",
+    "trend"
+   ]
+  }
+ ],
+ "tuan": [
+  [
+   [
+    "doi",
+    2
+   ],
+   [
+    "meo",
+    1
+   ]
+  ],
+  [
+   [
+    "meo",
+    2
+   ],
+   [
+    "san_pham",
+    1
+   ]
+  ],
+  [
+   [
+    "san_pham",
+    2
+   ],
+   [
+    "doi",
+    1
+   ]
+  ],
+  [
+   [
+    "doi",
+    1
+   ],
+   [
+    "san_pham",
+    1
+   ],
+   [
+    "meo",
+    1
+   ]
+  ]
+ ],
  "chang": [
   {
    "ten": "Dám xuất hiện",

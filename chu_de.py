@@ -64,4 +64,11 @@ def gan(V):
         v['cd']=[m for m,*_ in CD if v['ma'] in Y[m] or m=='iot'==v['loai'] or m=='meo'==v['loai'] and v['ma'] not in Y['chup']]
 # tên ngắn cho màn chính, phải vừa nửa bề ngang điện thoại nhỏ
 NGAN=dict(chup='Chụp ảnh đẹp',bo_me='Máy cho bố mẹ',meo='Mẹo mỗi ngày',chon='Chọn đúng máy',iot='Đồ IoT')
-def du_lieu():return dict(chang=CHANG,chu_de=[dict(ma=a,ten=b,ngan=NGAN[a],cho=c,bio=d) for a,b,c,d in CD])
+# 3 thể loại PG nhìn thấy, gộp từ 8 loại bên trong. mã, tên, nói cho dễ hiểu, các loại bên trong
+NHOM=[('meo','Mẹo hay','Một mẹo dùng máy, xem xong làm được ngay',['meo']),
+('san_pham','Sản phẩm','Điện thoại, đồng hồ, tai nghe: thử thật, nói thật',['san_pham','binh','iot']),
+('doi','Đời thường','Bạn là ai, chuyện ở quầy, trend vui',['quen','nghi','ke','trend'])]
+# mỗi tuần 3 video, chia theo chặng; viết trước là quay trước. Chặng 2 đến 4 cộng lại khoảng 2 phần 10 là đời thường
+TUAN=[[('doi',2),('meo',1)],[('meo',2),('san_pham',1)],[('san_pham',2),('doi',1)],[('doi',1),('san_pham',1),('meo',1)]]
+assert all(sum(n for _,n in t)==3 for t in TUAN) and len(TUAN)==len(CHANG) and sorted(sum((n[3] for n in NHOM),[]))==sorted(THEO_LOAI)
+def du_lieu():return dict(nhom=[dict(ma=a,ten=b,mo=c,loai=d) for a,b,c,d in NHOM],tuan=TUAN,chang=CHANG,chu_de=[dict(ma=a,ten=b,ngan=NGAN[a],cho=c,bio=d) for a,b,c,d in CD])
