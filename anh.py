@@ -105,7 +105,8 @@ trang-tri-man-hinh: Ba màn hình thật sau khi đổi|Bạn cầm Reno17 với
 def anh(ma_co):
     ra={}
     from iot import ANH_IOT
-    for d in (A.strip()+ANH_IOT.rstrip()).split('\n'):
+    from chu_de import ANH as ANH_CD
+    for d in (A.strip()+ANH_IOT.rstrip()+ANH_CD.rstrip()).split('\n'):
         m,t=d.split(':',1);assert m not in ra,m;ra[m]=[dict(ten=x.strip().lstrip('*'),**({'xin':1} if x.strip()[0]=='*' else {})) for x in t.split('|')]
         assert 1<=len(ra[m])<=3,m
     assert set(ra)<=ma_co,set(ra)-ma_co

@@ -414,7 +414,7 @@
    "ten": "Thu hút",
    "mo": "Người lướt qua chịu dừng lại xem.",
    "do_": "lượt xem thường gặp của 10 video gần nhất",
-   "lam": "Câu đầu phải làm người ta tò mò. Hình đầu phải sáng, rõ mặt hoặc rõ máy.",
+   "lam": "Câu đầu dưới 15 chữ: gọi đúng người cần xem, nói đúng điều họ đang lo. Cảnh kết quả đẹp nhất thì đưa lên đầu.",
    "the": [
     "mo_dau",
     "anh_bia",
@@ -428,7 +428,8 @@
     "anh_bia",
     "chinh_sang",
     "gop_y"
-   ]
+   ],
+   "nen": "mat"
   },
   {
    "ma": "chu_de",
@@ -436,7 +437,7 @@
    "ten": "Đúng chủ đề",
    "mo": "Kênh nhìn vào là biết nói về gì.",
    "do_": "bao nhiêu phần video có nội dung OPPO, mốc đẹp là 8 trên 10",
-   "lam": "Ưu tiên video Sản phẩm, Mẹo, Đồ IoT. Đăng nhớ gắn hashtag khu vực.",
+   "lam": "Chọn một chủ đề rồi giữ. Cứ 10 video thì 8 video đúng chủ đề, 2 video về con người bạn. Nhớ gắn hashtag khu vực.",
    "the": [
     "chu_buoc",
     "truoc_sau",
@@ -445,7 +446,8 @@
    ],
    "chung": [
     "soat"
-   ]
+   ],
+   "nen": "noi"
   },
   {
    "ma": "giu_chan",
@@ -453,7 +455,7 @@
    "ten": "Giữ chân",
    "mo": "Người ta xem hết và bấm thích.",
    "do_": "lượt thích và bình luận so với lượt xem",
-   "lam": "Bỏ đoạn thừa, mỗi cảnh một ý, để dành cái hay ở cuối.",
+   "lam": "Mỗi video chỉ hứa một chuyện. Cắt chỗ im lặng, cứ 2 đến 4 giây đổi cảnh một lần.",
    "the": [
     "cat_thua",
     "phu_de",
@@ -468,7 +470,8 @@
     "phu_de",
     "cat_nhip",
     "rut_gon"
-   ]
+   ],
+   "nen": "dung"
   },
   {
    "ma": "doi_thoai",
@@ -476,7 +479,7 @@
    "ten": "Đối thoại",
    "mo": "Người xem bình luận, chia sẻ cho bạn bè.",
    "do_": "bình luận và chia sẻ trên mỗi 1.000 lượt xem",
-   "lam": "Cuối video hỏi một câu dễ trả lời. Có bình luận thì trả lời trong ngày.",
+   "lam": "Cuối video hỏi một câu dễ trả lời. Có bình luận thì trả lời sớm, trong 2 giờ càng tốt.",
    "the": [
     "chu_dang",
     "giong_minh",
@@ -488,7 +491,8 @@
    "chung": [
     "chu_dang",
     "giong_minh"
-   ]
+   ],
+   "nen": "ke"
   },
   {
    "ma": "nhip",
@@ -502,7 +506,8 @@
    ],
    "chung": [
     "them_y"
-   ]
+   ],
+   "nen": "may"
   }
  ],
  "ho_chu_de": [
@@ -987,24 +992,56 @@
  ],
  "chang": [
   {
-   "ten": "Quay tay và máy",
-   "mo": "Chưa cần lộ mặt",
-   "can": 3
-  },
-  {
-   "ten": "Lên hình",
-   "mo": "Nói vài câu trước ống kính",
+   "ten": "Dám xuất hiện",
+   "mo": "Cho người lạ biết bạn là ai, làm gì",
    "can": 5
   },
   {
-   "ten": "Kể chuyện, nói ý của mình",
-   "mo": "Video có câu chuyện và quan điểm",
+   "ten": "Tạo giá trị",
+   "mo": "Mỗi video giúp người xem làm được một việc",
    "can": 5
   },
   {
-   "ten": "Quay cùng đồng nghiệp",
-   "mo": "Hai người diễn, đối đáp",
+   "ten": "Xây niềm tin",
+   "mo": "Nói thật, thử thật, tư vấn đúng nhu cầu",
    "can": 5
+  },
+  {
+   "ten": "Kết nối và mời ghé quầy",
+   "mo": "Trò chuyện với người xem, mời họ ra thử máy",
+   "can": 5
+  }
+ ],
+ "chu_de": [
+  {
+   "ma": "chup",
+   "ten": "Chụp ảnh đẹp",
+   "cho": "Người thích chụp mà ảnh chưa ưng",
+   "bio": "Mình chỉ cách chụp đẹp bằng điện thoại, ai cũng làm được."
+  },
+  {
+   "ma": "bo_me",
+   "ten": "Máy cho bố mẹ, gia đình",
+   "cho": "Con cái đi xa, người lớn mới dùng điện thoại",
+   "bio": "Mình giúp bố mẹ và cả nhà dùng điện thoại dễ hơn."
+  },
+  {
+   "ma": "meo",
+   "ten": "Mẹo dùng máy mỗi ngày",
+   "cho": "Người dùng máy mà chưa biết hết tính năng",
+   "bio": "Mỗi video một mẹo nhỏ, xem xong làm được ngay."
+  },
+  {
+   "ma": "chon",
+   "ten": "Chọn máy đúng nhu cầu",
+   "cho": "Người sắp mua, sắp đổi máy",
+   "bio": "Mình giúp bạn chọn máy đúng việc cần, không mua thừa."
+  },
+  {
+   "ma": "iot",
+   "ten": "Đồng hồ, tai nghe, đồ IoT",
+   "cho": "Người thích đồ công nghệ nhỏ gọn",
+   "bio": "Mình dùng thử đồng hồ, tai nghe rồi kể thật cho bạn."
   }
  ],
  "y": [
@@ -1061,7 +1098,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup",
+    "bo_me"
+   ]
   },
   {
    "ma": "chep-chu",
@@ -1116,7 +1157,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "meo"
+   ]
   },
   {
    "ma": "don-man-hinh",
@@ -1171,7 +1216,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "mot-canh-ba-goc",
@@ -1233,7 +1281,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "may-cu-may-moi",
@@ -1288,7 +1339,10 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "hai-mau",
@@ -1343,7 +1397,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "hao-pin",
@@ -1405,7 +1462,10 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 2,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "bon-kieu-khach",
@@ -1467,7 +1527,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 3
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "goc-gan-shop",
@@ -1547,7 +1608,10 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "trua-va-toi",
@@ -1602,7 +1666,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "goi-giua-cho",
@@ -1658,7 +1725,11 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 3,
+   "cd": [
+    "bo_me",
+    "chon"
+   ]
   },
   {
    "ma": "mot-gio-phim",
@@ -1713,7 +1784,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "mo-hop-im-lang",
@@ -1774,7 +1848,8 @@
    "ky": [
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "trong-hop-co-gi",
@@ -1822,7 +1897,8 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "len-do-cho-may",
@@ -1877,7 +1953,8 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "ban-hang-online",
@@ -1940,7 +2017,11 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "chup",
+    "chon"
+   ]
   },
   {
    "ma": "di-hoc-xa",
@@ -1995,7 +2076,11 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 3,
+   "cd": [
+    "bo_me",
+    "chon"
+   ]
   },
   {
    "ma": "dung-voi-doi-may",
@@ -2057,7 +2142,11 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "meo",
+    "chon"
+   ]
   },
   {
    "ma": "truoc-gio-mo-cua",
@@ -2119,7 +2208,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "nghi-trua",
@@ -2174,7 +2264,8 @@
     "ke",
     "mat"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "ngay-mua",
@@ -2229,7 +2320,8 @@
     "phoi",
     "ke"
    ],
-   "chang": 4
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "biet-roi",
@@ -2281,7 +2373,8 @@
    "ky": [
     "phoi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "mot-tieng",
@@ -2335,7 +2428,8 @@
    "ky": [
     "phoi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "chi-xem-thoi",
@@ -2390,7 +2484,8 @@
    "ky": [
     "phoi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "bao-nhieu-anh",
@@ -2446,7 +2541,10 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "may-cho-me",
@@ -2503,7 +2601,11 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": [
+    "bo_me",
+    "chon"
+   ]
   },
   {
    "ma": "mot-tu",
@@ -2559,7 +2661,8 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "minh-la-ai",
@@ -2606,7 +2709,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "kenh-co-gi",
@@ -2661,7 +2765,8 @@
     "mat",
     "may"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "vi-sao-lam-kenh",
@@ -2709,7 +2814,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "duong-toi-shop",
@@ -2769,7 +2875,8 @@
    "ky": [
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "hai-that-mot-dua",
@@ -2827,7 +2934,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 3
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "goc-quay-cua-minh",
@@ -2884,7 +2992,8 @@
    "ky": [
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "ngay-dau-va-nay",
@@ -2932,7 +3041,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "bay-ngay-bay-meo",
@@ -2976,7 +3086,10 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "hoi-gi-cung-duoc",
@@ -3023,7 +3136,10 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "dong-nghiep-ke",
@@ -3076,7 +3192,8 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "canh-hong",
@@ -3131,7 +3248,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "cam-on-moc-nho",
@@ -3178,7 +3296,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "khach-nho-nhat",
@@ -3237,7 +3356,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "may-dau-tien-ban",
@@ -3289,7 +3409,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "may-dau-tien-dung",
@@ -3337,7 +3458,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "muoi-nam-truoc",
@@ -3392,7 +3514,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "goi-ve-cho-me",
@@ -3448,7 +3571,10 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "bo_me"
+   ]
   },
   {
    "ma": "bua-com-nha",
@@ -3505,7 +3631,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "mot-vong-cho",
@@ -3566,7 +3693,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "tu-que-minh",
@@ -3621,7 +3749,8 @@
     "ke",
     "mat"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "ngay-nghi",
@@ -3678,7 +3807,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "dong-cua",
@@ -3733,7 +3863,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "ba-dieu-hoc-duoc",
@@ -3789,7 +3920,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "chuan-bi-tet",
@@ -3850,7 +3982,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "clip-cong-ty-loi-minh",
@@ -3905,7 +4038,8 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "meo-tren-mang-that-khong",
@@ -3957,7 +4091,10 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "may-uot-bo-gao",
@@ -4012,7 +4149,10 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "tra-loi-binh-luan",
@@ -4060,7 +4200,10 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 4,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "xem-lai-video-dau",
@@ -4108,7 +4251,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "khen-video-dong-nghiep",
@@ -4154,7 +4298,8 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "kieu-chup-dang-hot",
@@ -4210,7 +4355,10 @@
     "mat",
     "may"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "cham-anh-dong-nghiep",
@@ -4265,7 +4413,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 3,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "phim-va-doi-that",
@@ -4309,7 +4460,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "quay-lai-trend",
@@ -4357,7 +4509,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "khong-ai-cung-can",
@@ -4405,7 +4558,10 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "doan-anh-may-nao",
@@ -4460,7 +4616,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "danh-gia-cu-va-moi",
@@ -4508,7 +4667,10 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "chup-dem-truoc-cua",
@@ -4563,7 +4725,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "nguoc-sang",
@@ -4620,7 +4785,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "chu-to-cho-ba-me",
@@ -4672,7 +4840,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "meo"
+   ]
   },
   {
    "ma": "chuyen-du-lieu",
@@ -4727,7 +4899,12 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "meo",
+    "chon"
+   ]
   },
   {
    "ma": "mau-nao-hop-do",
@@ -4785,7 +4962,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "chia-doi-man-hinh",
@@ -4833,7 +5013,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "chup-nhom-hen-gio",
@@ -4886,7 +5069,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "chup-thu-cung",
@@ -4934,7 +5120,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "khong-hop-voi-ai",
@@ -4989,7 +5178,10 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 3,
+   "cd": [
+    "chon"
+   ]
   },
   {
    "ma": "thu-tieng-loa",
@@ -5037,7 +5229,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 3,
+   "cd": [
+    "bo_me",
+    "chon"
+   ]
   },
   {
    "ma": "ba-tam-anh-tet",
@@ -5095,7 +5291,11 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup",
+    "bo_me"
+   ]
   },
   {
    "ma": "may-cho-ba-me-tet",
@@ -5152,7 +5352,10 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 3,
+   "cd": [
+    "bo_me"
+   ]
   },
   {
    "ma": "tam-anh-xau-nhat",
@@ -5200,7 +5403,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "cam-bang-mot-tay",
@@ -5245,7 +5451,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "chao-nguoi-la",
@@ -5292,7 +5501,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "ngay-mot",
@@ -5339,7 +5549,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "het-ngai",
@@ -5393,7 +5604,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "quen-kich-ban",
@@ -5449,7 +5661,8 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "phoi-hop-nhip",
@@ -5501,7 +5714,8 @@
    "ky": [
     "phoi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "ban-du-trend",
@@ -5553,7 +5767,8 @@
    "ky": [
     "phoi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "khach-quen-dan-ban",
@@ -5602,7 +5817,8 @@
     "ke",
     "mat"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": []
   },
   {
    "ma": "muoi-hai-dieu",
@@ -5652,7 +5868,8 @@
    "ky": [
     "may"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "don-quay-don-tet",
@@ -5711,7 +5928,8 @@
     "ke",
     "may"
    ],
-   "chang": 1
+   "chang": 1,
+   "cd": []
   },
   {
    "ma": "bao-nhieu-gb",
@@ -5756,7 +5974,11 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "meo",
+    "chon"
+   ]
   },
   {
    "ma": "pin-con-bao-nhieu",
@@ -5807,7 +6029,8 @@
    "ky": [
     "mat"
    ],
-   "chang": 2
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "lam-tuong",
@@ -5852,7 +6075,10 @@
     "noi",
     "may"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "tin-nhan-la",
@@ -5897,7 +6123,11 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "bo_me",
+    "meo"
+   ]
   },
   {
    "ma": "khach-hoi-kho",
@@ -5952,7 +6182,8 @@
    "ky": [
     "phoi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": []
   },
   {
    "ma": "ba-loi-bo-cuc",
@@ -6012,7 +6243,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "lat-nguoc-may",
@@ -6058,7 +6292,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "hoa-thap",
@@ -6106,7 +6343,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "ao-dai-tet",
@@ -6163,7 +6403,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "chup-phao-hoa",
@@ -6220,7 +6463,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "chup"
+   ]
   },
   {
    "ma": "cho-muon-may",
@@ -6269,7 +6515,11 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "meo"
+   ]
   },
   {
    "ma": "don-dung-luong",
@@ -6324,7 +6574,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "trang-tri-man-hinh",
@@ -6379,7 +6632,10 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo"
+   ]
   },
   {
    "ma": "dh-nghe-goi",
@@ -6435,7 +6691,11 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "iot"
+   ]
   },
   {
    "ma": "dh-chup-tu-xa",
@@ -6492,7 +6752,11 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 2,
+   "cd": [
+    "chup",
+    "iot"
+   ]
   },
   {
    "ma": "dh-mat-anh",
@@ -6550,7 +6814,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo",
+    "iot"
+   ]
   },
   {
    "ma": "dh-ba-bo-do",
@@ -6603,7 +6871,10 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 2,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "dh-buoc-chan",
@@ -6670,7 +6941,10 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 1,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "dh-dem-qua-ngu",
@@ -6723,7 +6997,10 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 2,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "dh-chi-xem-gio",
@@ -6780,7 +7057,11 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 3,
+   "cd": [
+    "chon",
+    "iot"
+   ]
   },
   {
    "ma": "dh-hop-voi-ai",
@@ -6842,7 +7123,12 @@
     "mat",
     "noi"
    ],
-   "chang": 3
+   "chang": 3,
+   "cd": [
+    "bo_me",
+    "chon",
+    "iot"
+   ]
   },
   {
    "ma": "tn-ba-kieu-cham",
@@ -6908,7 +7194,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo",
+    "iot"
+   ]
   },
   {
    "ma": "tn-chup-anh",
@@ -6963,7 +7253,11 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 2,
+   "cd": [
+    "chup",
+    "iot"
+   ]
   },
   {
    "ma": "tn-hai-may",
@@ -7019,7 +7313,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo",
+    "iot"
+   ]
   },
   {
    "ma": "tn-cho-on",
@@ -7075,7 +7373,10 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 3,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "tn-ket-noi-lan-dau",
@@ -7129,7 +7430,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo",
+    "iot"
+   ]
   },
   {
    "ma": "tn-goi-khong-nghe",
@@ -7182,7 +7487,10 @@
     "phoi",
     "mat"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "pad-ba-viec",
@@ -7241,7 +7549,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "iot"
+   ]
   },
   {
    "ma": "pad-cho-con",
@@ -7298,7 +7610,11 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 2,
+   "cd": [
+    "bo_me",
+    "iot"
+   ]
   },
   {
    "ma": "sac-nguoc",
@@ -7356,7 +7672,11 @@
     "noi",
     "may"
    ],
-   "chang": 1
+   "chang": 2,
+   "cd": [
+    "meo",
+    "iot"
+   ]
   },
   {
    "ma": "iot-trong-tui",
@@ -7414,7 +7734,10 @@
     "noi",
     "may"
    ],
-   "chang": 2
+   "chang": 1,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "iot-doan-do",
@@ -7467,7 +7790,10 @@
     "phoi",
     "noi"
    ],
-   "chang": 4
+   "chang": 4,
+   "cd": [
+    "iot"
+   ]
   },
   {
    "ma": "iot-khach-hay-hoi",
@@ -7525,7 +7851,301 @@
     "mat",
     "noi"
    ],
-   "chang": 2
+   "chang": 3,
+   "cd": [
+    "chon",
+    "iot"
+   ]
+  },
+  {
+   "ma": "ghe-thu-may",
+   "kieu": "kenh",
+   "ten": "Ghé quầy mình năm phút thử được gì?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Đứng trước cửa shop.",
+     "noi": "Chưa mua cũng cứ ghé. Năm phút ở quầy mình là bạn thử được ba thứ.",
+     "chu": "5 phút thử 3 thứ"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Đưa máy chụp thử một tấm.",
+     "noi": "Một, chụp thử đúng thứ bạn hay chụp, rồi phóng to ra xem.",
+     "chu": "1. Chụp thử"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Cầm máy một tay, nhét thử túi.",
+     "noi": "Hai, cầm một tay, bỏ thử vào túi xem có vừa không.",
+     "chu": "2. Cầm thử"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Chỉnh cỡ chữ, mở loa.",
+     "noi": "Ba, chỉnh chữ, nghe loa, xem mắt với tai mình có chịu không.",
+     "chu": "3. Nhìn, nghe thử"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Cười, chỉ tay vào trong.",
+     "noi": "Mình ở [tên shop], [giờ làm của bạn]. Nhắn trước một câu, mình để sẵn máy cho.",
+     "chu": "Nhắn mình nhé"
+    }
+   ],
+   "hoi": "Bạn muốn thử điều gì đầu tiên?",
+   "nho": "Chỉ nói shop và ca làm của bạn. Không nói giá, khuyến mãi khi chưa hỏi Sale.",
+   "nhom": "kenh",
+   "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn đứng trước cửa shop"
+    },
+    {
+     "ten": "Góc quầy để khách thử máy"
+    },
+    {
+     "ten": "Bạn cầm Reno17 đưa về phía ống kính"
+    }
+   ],
+   "ky": [
+    "mat",
+    "may"
+   ],
+   "chang": 4,
+   "cd": [
+    "chon"
+   ]
+  },
+  {
+   "ma": "ba-cau-tra-loi-nhanh",
+   "kieu": "kenh",
+   "ten": "Ba câu hỏi, mỗi câu trả lời năm giây",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Giơ ba ngón tay.",
+     "noi": "Ba câu mình được hỏi nhiều nhất tuần này. Mỗi câu trả lời năm giây thôi.",
+     "chu": "3 câu, 15 giây"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Giơ một ngón.",
+     "noi": "Câu một: [câu khách hỏi]. Trả lời: [một câu ngắn].",
+     "chu": "Câu 1"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Giơ hai ngón.",
+     "noi": "Câu hai: [câu khách hỏi]. Trả lời: [một câu ngắn].",
+     "chu": "Câu 2"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Giơ ba ngón.",
+     "noi": "Câu ba: [câu khách hỏi]. Trả lời: [một câu ngắn].",
+     "chu": "Câu 3"
+    }
+   ],
+   "hoi": "Câu thứ tư là của bạn, bạn hỏi gì?",
+   "nho": "Chỉ chọn câu bạn trả lời chắc. Câu về giá thì mời nhắn tin.",
+   "nhom": "kenh",
+   "loai": "quen",
+   "anh": [
+    {
+     "ten": "Ba mẩu giấy ghi câu hỏi, do bạn tự viết"
+    },
+    {
+     "ten": "Bạn ở quầy"
+    }
+   ],
+   "ky": [
+    "mat"
+   ],
+   "chang": 4,
+   "cd": [
+    "meo"
+   ]
+  },
+  {
+   "ma": "ban-chon-minh-quay",
+   "kieu": "kenh",
+   "ten": "Bạn chọn đi, mai mình quay",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Giơ hai tờ giấy úp.",
+     "noi": "Mai quay gì mình để bạn chọn. Có hai ý ở đây.",
+     "chu": "Bạn chọn"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Lật tờ thứ nhất.",
+     "noi": "Số một: [ý thứ nhất].",
+     "chu": "Số 1"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Lật tờ thứ hai.",
+     "noi": "Số hai: [ý thứ hai].",
+     "chu": "Số 2"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Chỉ xuống dưới.",
+     "noi": "Bình luận số một hay số hai. Bên nào đông hơn thì mai mình quay bên đó.",
+     "chu": "1 hay 2?"
+    }
+   ],
+   "hoi": "Bạn chọn số một hay số hai?",
+   "nho": "Hỏi rồi thì quay thật, đăng đúng hẹn. Lấy hai ý trong kho này cũng được.",
+   "nhom": "kenh",
+   "loai": "quen",
+   "anh": [
+    {
+     "ten": "Hai tờ giấy ghi hai ý"
+    },
+    {
+     "ten": "Bạn cầm hai tờ giấy"
+    }
+   ],
+   "ky": [
+    "mat"
+   ],
+   "chang": 4,
+   "cd": []
+  },
+  {
+   "ma": "nhin-lai-hai-muoi",
+   "kieu": "kenh",
+   "ten": "Quay nhiều rồi, mình học được gì?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Mở kênh của bạn trên điện thoại.",
+     "noi": "Mình vừa xem lại tất cả video đã quay. Có ba điều muốn kể.",
+     "chu": "Nhìn lại"
+    },
+    {
+     "goc": "ghep",
+     "giay": 6,
+     "lam": "Ghép video đầu tiên của bạn, bạn nói phía dưới.",
+     "noi": "Đây là video đầu tiên. Nói như đọc bài, mắt thì nhìn đi đâu.",
+     "chu": "Video đầu tiên"
+    },
+    {
+     "goc": "ghep",
+     "giay": 7,
+     "lam": "Ghép video bạn thích nhất.",
+     "noi": "Còn đây là video được nhiều bạn xem nhất. Hoá ra mọi người thích nhất lúc mình [điều bạn rút ra].",
+     "chu": "Video được thích nhất"
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Nhìn ống kính.",
+     "noi": "Cảm ơn bạn đã xem từ lúc mình còn run. Chặng tới, bạn muốn mình làm gì nữa?",
+     "chu": "Cảm ơn bạn"
+    }
+   ],
+   "hoi": "Bạn biết mình từ video nào?",
+   "nho": "Chỉ dùng video của chính bạn. Nói đúng số liệu đang có trên kênh.",
+   "nhom": "kenh",
+   "loai": "quen",
+   "anh": [
+    {
+     "ten": "Ảnh chụp từ video đầu tiên của bạn"
+    },
+    {
+     "ten": "Màn hình trang kênh của bạn"
+    }
+   ],
+   "ky": [
+    "mat"
+   ],
+   "chang": 4,
+   "cd": []
+  },
+  {
+   "ma": "minh-giup-duoc-gi",
+   "kieu": "kenh",
+   "ten": "Theo dõi mình thì được giúp việc gì?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Đứng ở quầy, vẫy tay.",
+     "noi": "Mình bán điện thoại, nhưng kênh này không phải để bán.",
+     "chu": "Không phải để bán"
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Nói chủ đề kênh của bạn.",
+     "noi": "Mình làm kênh này để nói về [chủ đề kênh của bạn], cho [nhóm người bạn muốn giúp].",
+     "chu": "Kênh này nói về…"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Cho xem một việc bạn hay chỉ khách.",
+     "noi": "Ví dụ như cái này, ngày nào cũng có người hỏi mình.",
+     "chu": "Ví dụ"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Cười.",
+     "noi": "Bạn vướng gì cứ hỏi, mình quay video trả lời.",
+     "chu": "Cứ hỏi mình"
+    }
+   ],
+   "hoi": "Bạn đang vướng gì với chiếc điện thoại?",
+   "nho": "Chọn chủ đề kênh trước rồi hãy quay video này. Quay xong thì ghim lên đầu trang.",
+   "nhom": "kenh",
+   "loai": "quen",
+   "anh": [
+    {
+     "ten": "Bạn ở quầy, tay cầm Reno17"
+    },
+    {
+     "ten": "Một việc bạn hay chỉ cho khách trên máy mẫu"
+    }
+   ],
+   "ky": [
+    "mat"
+   ],
+   "chang": 1,
+   "cd": []
   }
  ]
-}
+}

@@ -14,20 +14,22 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 ## Trò chơi "Xưởng phim"
 Một video là một lần đóng máy: nhờ AI (nếu có), quay từng cảnh, xem lại, dựng trong CapCut, đăng. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
 
-- **5 kỹ năng theo cách chấm của HO** (`ho.py`): Nhịp đăng, Đúng chủ đề, Thu hút, Giữ chân, Đối thoại. Mỗi mẹo quay (`KY`), dựng và AI (`the.py`) thuộc đúng một kỹ năng. Game đếm số lần tập, không hiện cấp hay số liệu kênh của HO.
+- **7 kỹ năng** quanh nhân vật: 5 kỹ năng quay (`KY`), Dựng phim (10 thẻ) và Khả năng sử dụng AI (9 thẻ) ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.
+- **5 mục tiêu theo cách chấm của HO** (`ho.py`): Nhịp đăng, Đúng chủ đề, Thu hút, Giữ chân, Đối thoại. Mỗi thẻ giúp đúng một mục tiêu. Game đếm số lần tập, không hiện cấp hay số liệu kênh của HO.
 - **Mỗi loại video có bộ thẻ riêng** (`BO` trong `the.py`): 3 thẻ dựng, 3 thẻ AI, xếp từ dễ đến khó. Mỗi video chỉ tập 1 thẻ dựng và 1 thẻ AI, làm đủ 2 lần thì sang thẻ sau. Video không có lời thì bỏ các thẻ về lời.
 - **Mở dần ở trang Gợi ý:** video 1 chỉ quay, từ video 2 thêm bước dựng, từ video 4 thêm bước nhờ AI. Bước dựng và AI bỏ qua được.
-- **4 chặng**, chặng đầu cần 3 video, các chặng sau 5 video. Quay video khó hơn cũng tính cho chặng dễ.
+- **4 chặng năng lực, 20 video** (`chu_de.py`): Dám xuất hiện, Tạo giá trị, Xây niềm tin, Kết nối và mời ghé quầy. Mỗi chặng 5 video. Lời thoại là của kho này.
+- **Chủ đề kênh** (`#chu-de`, `chu_de.py`): PG chọn một trong 5 chủ đề. Từ chặng 2, cứ 5 nhiệm vụ thì 4 video đúng chủ đề, 1 video về con người mình.
 - Không khoá, không phạt, không xếp hạng.
 - Thẻ nào có video hướng dẫn thì điền link vào `video` trong `the.py`, nút "Xem video hướng dẫn" tự hiện.
 
 ## Nhân vật
-Màn đầu là nhân vật pixel tự vẽ, nền trời xanh bãi cỏ, 5 kỹ năng tỏa ra xung quanh, kỹ năng đã tập thì sáng lên. Mỗi chặng xong nhân vật có thêm một món đồ: tai nghe, áo choàng, vương miện.
+Màn đầu là nhân vật pixel tự vẽ, nền trời xanh bãi cỏ, 7 kỹ năng tỏa ra xung quanh, kỹ năng đã tập thì sáng lên. Mỗi chặng xong nhân vật có thêm một món đồ: tai nghe, áo choàng, vương miện.
 Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk_elmt` là tóc dài, có mái, màu đen, đeo kính, áo đen, mi dài, cười mỉm, bông tai. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk_elmt` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
 Biểu tượng kỹ năng ở `bieu_tuong.py`.
 
 ## Lộ trình riêng
-Link `?lo=21mkt` mở game theo lộ trình riêng: số 1 là chặng bắt đầu (1-3), số 2 là mức dựng (0 chưa, 1 đang học, 2 tự làm được), chữ 1 là kiểu bài hợp, chữ 2 là kiểu nên thử (m mẹo, s sản phẩm, t trend, n nghỉ ngơi, k kể chuyện, b bình phẩm, q làm quen, i đồ IoT). Chữ cuối là kỹ năng mục tiêu (t thu hút, c đúng chủ đề, g giữ chân, d đối thoại, n nhịp đăng). Trang chỉ biết 5 ký tự này, không biết người dùng là ai.
+Link `?lo=21mkt` mở game theo lộ trình riêng: số 1 là chặng bắt đầu (1-3), số 2 là mức dựng (0 chưa, 1 đang học, 2 tự làm được), chữ 1 là kiểu bài hợp, chữ 2 là kiểu nên thử (m mẹo, s sản phẩm, t trend, n nghỉ ngơi, k kể chuyện, b bình phẩm, q làm quen, i đồ IoT). Chữ cuối là mục tiêu (t thu hút, c đúng chủ đề, g giữ chân, d đối thoại, n nhịp đăng). Trang chỉ biết 5 ký tự này, không biết người dùng là ai.
 
 ## Ảnh thật
 Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*` là có người khác trong hình, trang tự nhắc xin phép. Không hướng dẫn tạo ảnh bằng AI.
@@ -36,7 +38,7 @@ Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*`
 Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất thành nhiệm vụ hôm đó.
 
 ## Các màn
-`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` nhiệm vụ hôm nay (mỗi ngày một video; 8 loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#xuong` hành trình 4 chặng, `#ho/thu_hut|chu_de|giu_chan|doi_thoai|nhip`, `#the/mã-thẻ`.
+`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` nhiệm vụ hôm nay (mỗi ngày một video; 8 loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#muc-tieu`, `#chu-de`, `#ho/thu_hut|chu_de|giu_chan|doi_thoai|nhip`, `#the/mã-thẻ`.
 
 ## Nhớ trên máy
 Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.

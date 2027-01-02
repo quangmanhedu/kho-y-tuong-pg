@@ -5,7 +5,7 @@
 window.NhanVatPG={
 mau:{k:'#101426',w:'#ffffff',s:'#f6c9a0',d:'#dd9c72',b:'#f5a3a8',x:'#1f9a5b',v:'#12683c',l:'#5fd394',n:'#2b3560',m:'#1b2244',g:'#ffd84d',o:'#e09a1f',r:'#e2483d',q:'#a82a2c',t:'#3b2a2a',u:'#6b4a3a',y:'#c9d4ee',c:'#8fe3ff',p:'#232a3d',A:'#2c2430',B:'#55434f',C:'#6a4029',E:'#9c6640',F:'#8f3f22',G:'#cb6c3f',H:'#bfc3d2',I:'#f1f2f8',K:'#ecd9a0',L:'#c9ab62',M:'#4f6bd6','1':'#343a4d','2':'#1f2433','3':'#525a72','4':'#f3f5fb','5':'#c5cee2','6':'#ffffff','7':'#ff9fb6','8':'#d9718d','9':'#ffc4d2','a':'#6fb4f2','e':'#3f83c4','f':'#a5d4ff','h':'#96644a','i':'#6b4331','j':'#b98566','D':'#f3dfb8','J':'#cdb283','N':'#fff1d4','O':'#d9473d','P':'#a12d2b','Q':'#f27a6b','R':'#9aa3b5','S':'#6c7589','T':'#c3cad8'},
 ao:{x:'xvl',e:'123',w:'456',p:'789',b:'aef',n:'hij',c:'DJN',r:'OPQ',g:'RST'},
-danh:['Tập sự','Diễn viên','Kể chuyện','Đạo diễn'],doMoi:['','tai nghe thu âm','áo choàng đỏ','vương miện vàng'],
+danh:['Tập sự','Người chỉ mẹo','Tư vấn viên','Chuyên gia'],doMoi:['','tai nghe thu âm','áo choàng đỏ','vương miện vàng'],
 chon:[['Tóc',{D:'Dài',B:'Ngang vai',P:'Đuôi ngựa',U:'Búi',T:'Tết',N:'Ngắn',V:'Vuốt dựng'}],['Mái',{m:'Có mái',0:'Rẽ mái'}],['Màu tóc',{d:'Đen',n:'Nâu',o:'Nâu đỏ',b:'Bạch kim'}],['Áo',{x:'Xanh lá',e:'Đen',w:'Trắng',p:'Hồng',b:'Xanh dương',n:'Nâu',c:'Kem',r:'Đỏ',g:'Xám'}],['Mắt',{o:'Tròn',c:'Cười híp',l:'Mi dài'}],['Miệng',{m:'Mỉm',h:'Cười tươi',u:'Chúm'}],['Thêm',{k:'Kính',r:'Kính râm',h:'Mũ nồi',j:'Mũ lưỡi trai',l:'Nón lá',w:'Nơ',f:'Hoa cài',q:'Tóc xoăn',a:'Rẽ lệch',t:'Bông tai',z:'Dây chuyền'}]],
 /* dáng hợp lệ viết đủ hai phần, sai thì trả chuỗi rỗng */
 dung:function(s){var m=/^([DBPUTNV][m0][dnob][krhjlw]*)(_[xewpbncrg][ocl][mhu][qatzf]*)?$/.exec(s||'');return m?m[1]+(m[2]||'_xom'):''},

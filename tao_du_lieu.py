@@ -194,6 +194,7 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 from y_moi import them
 them(y)
 import iot;NHOM['iot']='san_pham';K.append(('iot','Đồ IoT','Đồng hồ, tai nghe, máy tính bảng, sạc'));iot.them(y)
+import chu_de;chu_de.them(y)
 import trend_ngay;trend_ngay.them(y)
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Khách có trong ảnh, video thì phải đồng ý trước. Không lộ số điện thoại, giấy tờ, không quay trẻ em.','Dùng ảnh thật bạn tự chụp, không dùng ảnh AI hay ảnh trên mạng. Không chê hãng khác.']
 # 7 loại hiện ở trang đầu. Loại mặc định theo kiểu, ý nào khác thì ghi ở RIENG
@@ -207,7 +208,6 @@ assert set(RIENG)<={v['ma'] for v in Y},set(RIENG)-{v['ma'] for v in Y}
 for v in Y:v['loai']=RIENG.get(v['ma']) or THEO_KIEU[v['kieu']]
 # 5 kỹ năng và 4 chặng từ dễ đến khó; tự tính theo cảnh quay, mỗi ý tập tối đa 2 kỹ năng
 KY=[('phoi','Quay cùng người khác','Canh nhịp, đối đáp tự nhiên'),('ke','Kể chuyện','Có mở đầu, có đoạn đáng nhớ'),('mat','Lên hình','Nhìn ống kính, nói tự nhiên'),('noi','Nói rõ ý','Lời ngắn, tiếng nghe rõ'),('may','Cầm máy','Hình rõ, không rung, đúng góc')]
-CHANG=[dict(ten='Quay tay và máy',mo='Chưa cần lộ mặt',can=3),dict(ten='Lên hình',mo='Nói vài câu trước ống kính',can=5),dict(ten='Kể chuyện, nói ý của mình',mo='Video có câu chuyện và quan điểm',can=5),dict(ten='Quay cùng đồng nghiệp',mo='Hai người diễn, đối đáp',can=5)]
 def ky_nang(v):
     C=v['canh'];co=any(c['noi'] for c in C) ;k=[]
     if v['nguoi']==2:k.append('phoi')
@@ -217,10 +217,6 @@ def ky_nang(v):
     if sum(c['goc'] not in('mat','ghep','doi','khach') for c in C)*2>=len(C):k.append('may')
     return (k or ['mat'])[:2]
 KE_THEM='vi-sao-lam-kenh ngay-dau-va-nay muoi-nam-truoc xem-lai-video-dau canh-hong danh-gia-cu-va-moi'.split()
-def chang(v):
-    if v['nguoi']==2:return 4
-    if not v['mat']:return 1
-    return 3 if v['loai'] in('ke','binh') or v['ma'] in KE_THEM or len(v['canh'])>4 else 2
 # hình vẽ riêng cho cảnh không ở quầy: ý -> {góc: hình}
 VE={'bua-com-nha':{'ban':'mam'},'muoi-hai-dieu':{'ban':'giay'},'mau-nao-hop-do':{'ban':'ao'},'goc-gan-shop':{'di':'duong'},'mot-vong-cho':{'di':'duong'},'duong-toi-shop':{'di':'duong'},'chuan-bi-tet':{'di':'nha'},'ngay-nghi':{'di':'nha'},'chup-phao-hoa':{'di':'dem'}}
 VE.update(iot.VE)
@@ -237,19 +233,20 @@ ANH=anh({v['ma'] for v in Y});CHUA=[v['ma'] for v in Y if v['ma'] not in ANH and
 for v in Y:v['anh']=ANH.get(v['ma'],[dict(ten='Bạn đứng ở quầy, tay cầm Reno17')])
 for v in Y:
     if v['ma'] in trend_ngay.NGAY:v['ngay']=trend_ngay.NGAY[v['ma']]
-LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v or v['ma'] in iot.MA});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
+LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v or v['ma'] in iot.MA+chu_de.MA});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
 for v in Y:
     assert len(LOI[v['ma']])==len(v['canh']),(v['ma'],len(LOI[v['ma']]),len(v['canh']))
     for c,t in zip(v['canh'],LOI[v['ma']]):
         if t!='=':c['noi']=t
         c['giay']=max(c['giay'],math.ceil(len(c['noi'].split())/3.5)+1)
-for v in Y:v['ky'],v['chang']=ky_nang(v),chang(v)
+for v in Y:v['ky']=ky_nang(v)
+chu_de.gan(Y)
 for v in Y:
     assert v['kieu'] in {k[0] for k in K} and all(c['goc'] in GOC for c in v['canh']),v['ma']
     v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),**ho.du_lieu([x[0] for x in KY]+[x[0] for x in the.DUNG+the.AI]),bt=bieu_tuong.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],chang=CHANG,y=Y)
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),**ho.du_lieu([x[0] for x in KY]+[x[0] for x in the.DUNG+the.AI]),bt=bieu_tuong.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],**chu_de.du_lieu(),y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
 print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:
