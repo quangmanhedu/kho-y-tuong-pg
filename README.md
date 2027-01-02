@@ -73,5 +73,5 @@ Phần này không đọc thông tin của app và không gửi gì đi đâu.
 - Kịch bản, Quay, Gửi, Đăng bấm được ở trang lời và trên đầu màn quay. Bấm bước chưa tới là xem trước, không tính là đã làm.
 - Hàng số trong bước Quay: quay cảnh nào trước cũng được. Cảnh đã quay nhớ ở `x.q`, bước đang đứng ở `x.b`.
 - Lời: sửa ở `loi.py`; việc phải làm khác đi thì ghi ở `LAM` cùng file; hình đúng với thứ đang nói ở `HINH` trong `tao_du_lieu.py`. Chuyện riêng, con số, lời khách luôn nằm trong `[ngoặc vuông]`, không viết sẵn như chuyện thật.
-- Nền quầy là ảnh thật đã chuyển pixel (`anh/quay`, trainer cho phép 02/01/2027): không có người, không có tên shop hay địa chỉ. Thêm ảnh phải soi lại các điểm này.
+- Nền quầy là hình vẽ theo từng chuỗi (`canhNen` trong `kho.js`). Trainer đã xem ảnh quầy thật dạng pixel và bỏ ngày 02/01/2027 vì không đẹp; đừng thêm lại `anh/quay`.
 - `kiem-canh.js`: PG chọn các đoạn vừa quay, trang báo tối, quay ngang, tiếng nhỏ, lệch giữa các đoạn. Chạy trên máy PG, video không rời máy.
