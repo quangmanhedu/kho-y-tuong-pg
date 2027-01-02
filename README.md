@@ -25,6 +25,9 @@ Màn đầu là nhân vật pixel tự vẽ, nền trời xanh bãi cỏ, 7 kỹ
 Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk_elmt` là tóc dài, có mái, màu đen, đeo kính, áo đen, mi dài, cười mỉm, bông tai. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk_elmt` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
 Biểu tượng kỹ năng ở `bieu_tuong.py`.
 
+## Lộ trình riêng
+Link `?lo=21mk` mở game theo lộ trình riêng: số 1 là chặng bắt đầu (1-3), số 2 là mức dựng (0 chưa, 1 đang học, 2 tự làm được), chữ 1 là kiểu bài hợp, chữ 2 là kiểu nên thử (m mẹo, s sản phẩm, t trend, n nghỉ ngơi, k kể chuyện, b bình phẩm, q làm quen). Trang chỉ biết 4 ký tự này, không biết người dùng là ai.
+
 ## Ảnh thật
 Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*` là có người khác trong hình, trang tự nhắc xin phép. Không hướng dẫn tạo ảnh bằng AI.
 
