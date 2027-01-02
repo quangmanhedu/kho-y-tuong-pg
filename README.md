@@ -6,6 +6,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `tao_du_lieu.py`: nơi sửa và thêm ý tưởng. Chạy `python tao_du_lieu.py`, file tự kiểm rồi ghi ra `data/y-tuong.json`.
 - `loi.py`: lời thoại đầy đủ từng cảnh. Sửa lời ở đây. `[ngoặc vuông]` là chỗ PG thay bằng chuyện của mình, trang tô vàng.
 - `y_moi.py`: các ý thêm sau, chia 4 nhóm: giới thiệu kênh, đời sống kể chuyện, bình phẩm, nói về sản phẩm. Ý theo dịp có ngày hết hạn `den`, quá ngày tự ẩn.
+- `iot.py`: 20 ý về đồng hồ, tai nghe, máy tính bảng, sạc, kèm ảnh thật nên chụp. Tính năng đã đối chiếu trang OPPO Việt Nam, không ghi thông số và giá.
 - `data/y-tuong.json`: toàn bộ nội dung.
 - `kho.js`, `kho.css`: phần hiển thị, đóng gói riêng trong lớp `.kyt`.
 - `index.html`: trang chạy độc lập.
@@ -26,16 +27,16 @@ Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk_elmt` là t
 Biểu tượng kỹ năng ở `bieu_tuong.py`.
 
 ## Lộ trình riêng
-Link `?lo=21mk` mở game theo lộ trình riêng: số 1 là chặng bắt đầu (1-3), số 2 là mức dựng (0 chưa, 1 đang học, 2 tự làm được), chữ 1 là kiểu bài hợp, chữ 2 là kiểu nên thử (m mẹo, s sản phẩm, t trend, n nghỉ ngơi, k kể chuyện, b bình phẩm, q làm quen). Trang chỉ biết 4 ký tự này, không biết người dùng là ai.
+Link `?lo=21mk` mở game theo lộ trình riêng: số 1 là chặng bắt đầu (1-3), số 2 là mức dựng (0 chưa, 1 đang học, 2 tự làm được), chữ 1 là kiểu bài hợp, chữ 2 là kiểu nên thử (m mẹo, s sản phẩm, t trend, n nghỉ ngơi, k kể chuyện, b bình phẩm, q làm quen, i đồ IoT). Trang chỉ biết 4 ký tự này, không biết người dùng là ai.
 
 ## Ảnh thật
 Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*` là có người khác trong hình, trang tự nhắc xin phép. Không hướng dẫn tạo ảnh bằng AI.
 
 ## Trend theo ngày
-Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất vào luôn 2 ý gợi ý.
+Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất thành nhiệm vụ hôm đó.
 
 ## Các màn
-`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` chọn nhiệm vụ (7 loại, 2 ý), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#the/mã-thẻ`.
+`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` nhiệm vụ hôm nay (mỗi ngày một video; 8 loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#the/mã-thẻ`.
 
 ## Nhớ trên máy
 Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.

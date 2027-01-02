@@ -26,6 +26,7 @@ AI=[
 BO=dict(
 meo=(['cat_thua','chu_buoc','phong_to'],['rut_gon','mo_dau','gop_y']),
 san_pham=(['chinh_sang','truoc_sau','phong_to'],['soat','dong_khach','gop_y']),
+iot=(['chinh_sang','chu_buoc','truoc_sau'],['rut_gon','soat','dong_khach']),
 trend=(['cat_thua','cat_nhip','tieng_dong'],['mo_dau','giong_minh','gop_y']),
 nghi=(['chinh_sang','cat_nhip','anh_bia'],['chu_dang','giong_minh','them_y']),
 ke=(['phu_de','cat_thua','anh_bia'],['hoi_nguoc','rut_gon','chu_dang']),

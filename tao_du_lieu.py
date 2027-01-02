@@ -193,11 +193,12 @@ y('mot-tu','hoi','Tả nghề này bằng một từ',2,1,10,[
 'Nghề của bạn là từ gì?','Giữ lại tiếng cười và lúc ngập ngừng, xem vui hơn.')
 from y_moi import them
 them(y)
+import iot;NHOM['iot']='san_pham';K.append(('iot','Đồ IoT','Đồng hồ, tai nghe, máy tính bảng, sạc'));iot.them(y)
 import trend_ngay;trend_ngay.them(y)
 TRUOC_DANG=['Nói đúng những gì máy làm được. Chưa chắc thì thử lại.','Không nói giá, quà, khuyến mãi khi chưa hỏi Sale.','Khách có trong ảnh, video thì phải đồng ý trước. Không lộ số điện thoại, giấy tờ, không quay trẻ em.','Dùng ảnh thật bạn tự chụp, không dùng ảnh AI hay ảnh trên mạng. Không chê hãng khác.']
 # 7 loại hiện ở trang đầu. Loại mặc định theo kiểu, ý nào khác thì ghi ở RIENG
-LOAI=[('meo','Mẹo'),('san_pham','Sản phẩm'),('trend','Trend vui'),('nghi','Nghỉ ngơi'),('ke','Kể chuyện'),('binh','Bình phẩm'),('quen','Làm quen')]
-THEO_KIEU=dict(meo='meo',so_sanh='san_pham',top='meo',thu='san_pham',mo_hop='san_pham',tu_van='san_pham',ngay='nghi',chuyen='trend',hoi='trend',kenh='quen',ke='ke',binh='binh',sp='meo')
+LOAI=[('meo','Mẹo'),('san_pham','Sản phẩm'),('iot','Đồ IoT'),('trend','Trend vui'),('nghi','Nghỉ ngơi'),('ke','Kể chuyện'),('binh','Bình phẩm'),('quen','Làm quen')]
+THEO_KIEU=dict(iot='iot',meo='meo',so_sanh='san_pham',top='meo',thu='san_pham',mo_hop='san_pham',tu_van='san_pham',ngay='nghi',chuyen='trend',hoi='trend',kenh='quen',ke='ke',binh='binh',sp='meo')
 RIENG=dict({m:'san_pham' for m in 'mau-nao-hop-do khong-hop-voi-ai thu-tieng-loa may-cho-ba-me-tet may-cho-me'.split()},
  **{m:'meo' for m in 'mot-canh-ba-goc trua-va-toi'.split()},
  **{m:'trend' for m in 'bon-kieu-khach quay-lai-trend kieu-chup-dang-hot phim-va-doi-that pin-con-bao-nhieu muoi-nam-truoc muoi-hai-dieu'.split()},
@@ -212,7 +213,7 @@ def ky_nang(v):
     if v['nguoi']==2:k.append('phoi')
     if co and (v['loai']=='ke' or v['loai']=='nghi' and len(C)>3 or v['ma'] in KE_THEM):k.append('ke')
     if sum(c['goc'] in('mat','ghep') for c in C)>=2:k.append('mat')
-    if co and v['loai'] in('meo','san_pham','binh'):k.append('noi')
+    if co and v['loai'] in('meo','san_pham','binh','iot'):k.append('noi')
     if sum(c['goc'] not in('mat','ghep','doi','khach') for c in C)*2>=len(C):k.append('may')
     return (k or ['mat'])[:2]
 KE_THEM='vi-sao-lam-kenh ngay-dau-va-nay muoi-nam-truoc xem-lai-video-dau canh-hong danh-gia-cu-va-moi'.split()
@@ -222,6 +223,7 @@ def chang(v):
     return 3 if v['loai'] in('ke','binh') or v['ma'] in KE_THEM or len(v['canh'])>4 else 2
 # hình vẽ riêng cho cảnh không ở quầy: ý -> {góc: hình}
 VE={'bua-com-nha':{'ban':'mam'},'muoi-hai-dieu':{'ban':'giay'},'mau-nao-hop-do':{'ban':'ao'},'goc-gan-shop':{'di':'duong'},'mot-vong-cho':{'di':'duong'},'duong-toi-shop':{'di':'duong'},'chuan-bi-tet':{'di':'nha'},'ngay-nghi':{'di':'nha'},'chup-phao-hoa':{'di':'dem'}}
+VE.update(iot.VE)
 for v in Y:
     for c in v['canh']:
         h=VE.get(v['ma'],{}).get(c['goc'])
@@ -235,7 +237,7 @@ ANH=anh({v['ma'] for v in Y});CHUA=[v['ma'] for v in Y if v['ma'] not in ANH and
 for v in Y:v['anh']=ANH.get(v['ma'],[dict(ten='Bạn đứng ở quầy, tay cầm Reno17')])
 for v in Y:
     if v['ma'] in trend_ngay.NGAY:v['ngay']=trend_ngay.NGAY[v['ma']]
-LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
+LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v or v['ma'] in iot.MA});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
 for v in Y:
     assert len(LOI[v['ma']])==len(v['canh']),(v['ma'],len(LOI[v['ma']]),len(v['canh']))
     for c,t in zip(v['canh'],LOI[v['ma']]):

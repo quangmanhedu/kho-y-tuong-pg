@@ -115,6 +115,11 @@
    "ma": "sp",
    "ten": "Nói về sản phẩm",
    "mo": "Cho xem máy làm được gì"
+  },
+  {
+   "ma": "iot",
+   "ten": "Đồ IoT",
+   "mo": "Đồng hồ, tai nghe, máy tính bảng, sạc"
   }
  ],
  "dung": [
@@ -326,6 +331,18 @@
     "soat",
     "dong_khach",
     "gop_y"
+   ]
+  },
+  "iot": {
+   "dung": [
+    "chinh_sang",
+    "chu_buoc",
+    "truoc_sau"
+   ],
+   "ai": [
+    "rut_gon",
+    "soat",
+    "dong_khach"
    ]
   },
   "trend": {
@@ -747,6 +764,10 @@
   {
    "ma": "san_pham",
    "ten": "Sản phẩm"
+  },
+  {
+   "ma": "iot",
+   "ten": "Đồ IoT"
   },
   {
    "ma": "trend",
@@ -6191,6 +6212,1152 @@
     "may"
    ],
    "chang": 1
+  },
+  {
+   "ma": "dh-nghe-goi",
+   "kieu": "iot",
+   "ten": "Tay bận, nghe điện thoại trên cổ tay",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Hai tay ôm hộp máy, điện thoại reo ở xa.",
+     "noi": "Hai tay đang bận mà điện thoại lại reo. Trước đây là mình bỏ lỡ luôn.",
+     "chu": "Hai tay đang bận"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Quay gần đồng hồ hiện cuộc gọi, chạm nghe.",
+     "noi": "Giờ nó hiện ngay trên cổ tay. Mình chạm một cái là nghe.",
+     "chu": "Chạm là nghe",
+     "ve": "dongho"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Nói vào đồng hồ một câu thật.",
+     "noi": "Alo, em nghe đây. Dạ, chiều em rảnh, chị cứ ghé nhé.",
+     "chu": ""
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Nhìn ống kính.",
+     "noi": "Nói thật là chỗ đông người thì hơi ngại, vì ai cũng nghe thấy. Còn lúc bận tay thì tiện lắm.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn hay lỡ cuộc gọi lúc nào nhất?",
+   "nho": "Kết nối đồng hồ với điện thoại trước. Nhờ đồng nghiệp gọi, không để lộ số.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn đeo OPPO Watch 5 lúc đang bận tay ở quầy"
+    },
+    {
+     "ten": "Màn hình đồng hồ hiện cuộc gọi, che số"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "dh-chup-tu-xa",
+   "kieu": "iot",
+   "ten": "Chụp cả nhóm, bấm bằng đồng hồ",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "hai",
+     "giay": 4,
+     "lam": "Dựng điện thoại lên kệ, hai người đứng xa.",
+     "noi": "Chụp cả nhóm mà không ai phải chạy. Xem nhé.",
+     "chu": "Không ai phải chạy"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Quay gần đồng hồ đang hiện hình từ camera.",
+     "noi": "Trên đồng hồ thấy luôn khung hình của điện thoại. Ai bị cắt đầu là biết ngay.",
+     "chu": "",
+     "ve": "dongho"
+    },
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Tạo dáng, một người chạm đồng hồ.",
+     "noi": "Xích vào một chút. Rồi, cười lên. Một, hai, ba.",
+     "chu": ""
+    },
+    {
+     "goc": "anh",
+     "giay": 4,
+     "lam": "Hiện tấm ảnh vừa chụp.",
+     "noi": "Đây, đủ người, không ai phải đứng ngoài.",
+     "chu": "Đủ người"
+    }
+   ],
+   "hoi": "Nhóm bạn có ai toàn phải cầm máy chụp không?",
+   "nho": "Điện thoại và đồng hồ phải lên ColorOS 17, có máy chưa hỗ trợ. Thử trước rồi mới quay.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Tấm ảnh nhóm chụp bằng đồng hồ",
+     "xin": 1
+    },
+    {
+     "ten": "Màn hình đồng hồ lúc đang canh khung hình"
+    }
+   ],
+   "ky": [
+    "phoi",
+    "noi"
+   ],
+   "chang": 4
+  },
+  {
+   "ma": "dh-mat-anh",
+   "kieu": "iot",
+   "ten": "Đưa ảnh của mình lên mặt đồng hồ",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Quay gần mặt đồng hồ đang để mặc định.",
+     "noi": "Mặt đồng hồ này đẹp, nhưng mà giống của mọi người.",
+     "chu": "Giống mọi người",
+     "ve": "dongho"
+    },
+    {
+     "goc": "tay",
+     "giay": 7,
+     "lam": "Mở ứng dụng trên điện thoại, chọn mặt đồng hồ sáng tạo.",
+     "noi": "Mình mở ứng dụng trên điện thoại, vào phần mặt đồng hồ, rồi chọn một tấm ảnh mình tự chụp.",
+     "chu": "Chọn ảnh của mình"
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Đồng hồ đổi sang ảnh mới.",
+     "noi": "Chờ một chút là nó hiện lên cổ tay.",
+     "chu": "",
+     "ve": "dongho"
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Xoay cổ tay cho bắt sáng.",
+     "noi": "Giờ thì không cái nào giống cái này nữa.",
+     "chu": "Của riêng mình",
+     "ve": "dongho"
+    }
+   ],
+   "hoi": "Bạn sẽ để ảnh gì lên đồng hồ?",
+   "nho": "Dùng ảnh bạn tự chụp: hoa, trời, con vật. Tên mục có thể khác tuỳ bản ứng dụng.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Tấm ảnh bạn tự chụp để đưa lên đồng hồ"
+    },
+    {
+     "ten": "Cổ tay bạn đeo đồng hồ với ảnh đó"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 1
+  },
+  {
+   "ma": "dh-ba-bo-do",
+   "kieu": "iot",
+   "ten": "Một đồng hồ, ba kiểu mặc",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 20,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Mặc áo đi làm, giơ cổ tay.",
+     "noi": "Một chiếc đồng hồ, mình thử với ba bộ đồ xem bộ nào hợp.",
+     "chu": "3 bộ đồ"
+    },
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Đổi sang áo đi chơi.",
+     "noi": "Bộ thứ hai, đi chơi cuối tuần.",
+     "chu": "Đi chơi"
+    },
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Đổi sang đồ thể thao.",
+     "noi": "Bộ thứ ba, đồ thể thao.",
+     "chu": "Thể thao"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Quay gần đồng hồ, đổi mặt cho hợp màu áo.",
+     "noi": "Mẹo là đổi mặt đồng hồ cho cùng tông với áo. Nhìn khác hẳn.",
+     "chu": "Đổi mặt cho hợp",
+     "ve": "dongho"
+    }
+   ],
+   "hoi": "Bạn chọn bộ số mấy?",
+   "nho": "Đứng cùng một chỗ ở cả ba bộ thì ghép lại mới đẹp.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn đeo OPPO Watch 5 với ba bộ đồ thật của mình"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "dh-buoc-chan",
+   "kieu": "iot",
+   "ten": "Bán điện thoại một ngày đi bao nhiêu bước?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Đầu ca, giơ cổ tay.",
+     "noi": "Ai cũng bảo bán điện thoại là đứng một chỗ. Hôm nay mình đeo đồng hồ đếm thử.",
+     "chu": "Đếm thử một ngày"
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Quay số bước lúc đầu ca.",
+     "noi": "Đầu ca, số bước của mình là từng này.",
+     "chu": "Đầu ca",
+     "ve": "dongho"
+    },
+    {
+     "goc": "di",
+     "giay": 5,
+     "lam": "Đi lại quanh quầy, lấy máy, lau kệ.",
+     "noi": "Lấy máy, cất máy, ra cửa, vào kho. Cứ thế cả ngày.",
+     "chu": ""
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Quay số bước lúc cuối ca.",
+     "noi": "Cuối ca, [đọc số bước thật].",
+     "chu": "Cuối ca",
+     "ve": "dongho"
+    },
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Nhìn ống kính, đấm đấm vào chân.",
+     "noi": "Bảo sao tối về cái chân nó biểu tình.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Đoán xem nghề của bạn một ngày đi bao nhiêu bước?",
+   "nho": "Đọc đúng số trên đồng hồ, không làm tròn cho đẹp.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Màn hình số bước đầu ca"
+    },
+    {
+     "ten": "Màn hình số bước cuối ca"
+    },
+    {
+     "ten": "Bạn đeo đồng hồ ở quầy"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 3
+  },
+  {
+   "ma": "dh-dem-qua-ngu",
+   "kieu": "iot",
+   "ten": "Đêm qua mình ngủ thế nào?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Ngáp, cầm ly nước.",
+     "noi": "Mình cứ tưởng đêm qua ngủ ngon lắm.",
+     "chu": "Tưởng ngủ ngon"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Quay gần báo cáo giấc ngủ.",
+     "noi": "Mở đồng hồ ra xem thì ngủ được [số giờ thật], mà thức giấc tận [số lần].",
+     "chu": "Báo cáo giấc ngủ",
+     "ve": "dongho"
+    },
+    {
+     "goc": "mat",
+     "giay": 7,
+     "lam": "Nghĩ một chút rồi nói.",
+     "noi": "Nghĩ lại thì đúng, tối qua mình lướt điện thoại tới khuya. Tối nay cất máy sớm, mai khoe lại.",
+     "chu": ""
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nhìn ống kính.",
+     "noi": "Xem để biết thôi nhé, thấy mệt lâu ngày thì nên đi khám.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Đêm qua bạn ngủ được mấy tiếng?",
+   "nho": "Đồng hồ không phải thiết bị y tế. Không nói nó chữa hay phát hiện bệnh.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Màn hình báo cáo giấc ngủ thật của bạn"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "dh-chi-xem-gio",
+   "kieu": "iot",
+   "ten": "Đồng hồ thông minh chỉ để xem giờ?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nhún vai.",
+     "noi": "Nhiều bạn bảo mình: điện thoại có giờ rồi, đeo đồng hồ làm gì?",
+     "chu": "Đeo làm gì?"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Cho xem đồng hồ báo cuộc gọi.",
+     "noi": "Mình dùng nhiều nhất là xem ai gọi mà không phải móc điện thoại ra.",
+     "chu": "1. Xem ai gọi",
+     "ve": "dongho"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Cho xem số bước hoặc giấc ngủ.",
+     "noi": "Thứ hai là xem hôm nay mình đi được bao nhiêu, ngủ được mấy tiếng.",
+     "chu": "2. Xem mình đi, ngủ",
+     "ve": "dongho"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nhìn ống kính.",
+     "noi": "Còn nếu bạn chỉ cần xem giờ thật, thì chưa cần mua đâu.",
+     "chu": "Nói thật"
+    }
+   ],
+   "hoi": "Bạn đeo đồng hồ để làm gì?",
+   "nho": "Nói đúng việc bạn dùng hằng ngày. Không chê đồng hồ thường.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn đeo OPPO Watch 5 ở quầy"
+    },
+    {
+     "ten": "Màn hình bạn hay mở nhất trên đồng hồ"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "dh-hop-voi-ai",
+   "kieu": "iot",
+   "ten": "Ai nên đeo đồng hồ thông minh?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Cầm đồng hồ lên.",
+     "noi": "Ba kiểu người này mình thấy đeo là hợp.",
+     "chu": "3 kiểu người"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Giơ một ngón.",
+     "noi": "Một là hay bận tay: nấu ăn, bế con, khuân đồ.",
+     "chu": "1. Hay bận tay"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Giơ hai ngón.",
+     "noi": "Hai là hay quên: quên đi lại, quên đi ngủ, cần có cái nhắc.",
+     "chu": "2. Hay quên"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Giơ ba ngón.",
+     "noi": "Ba là đang tập đi bộ, chạy bộ, muốn biết mình đi tới đâu.",
+     "chu": "3. Đang tập"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Cười.",
+     "noi": "Còn bạn nào ngại đeo đồ trên tay thì thôi, đừng cố.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn thuộc kiểu số mấy?",
+   "nho": "Nói về thói quen dùng, chưa cần nói giá.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn đeo đồng hồ lúc nấu ăn hoặc khuân đồ"
+    },
+    {
+     "ten": "Bạn đeo đồng hồ lúc đi bộ"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 3
+  },
+  {
+   "ma": "tn-ba-kieu-cham",
+   "kieu": "iot",
+   "ten": "Tai nghe: chạm mấy lần thì làm gì?",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Quay gần tai nghe đang đeo hoặc trên tay.",
+     "noi": "Có tai nghe rồi mà cứ phải rút điện thoại ra để chuyển bài?",
+     "chu": "Khỏi rút điện thoại",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Chạm hai lần.",
+     "noi": "Chạm hai lần là sang bài. Có người gọi thì chạm hai lần là nghe.",
+     "chu": "2 lần: sang bài, nghe máy",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Chạm ba lần.",
+     "noi": "Chạm ba lần là quay lại bài trước.",
+     "chu": "3 lần: bài trước",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Giữ lâu.",
+     "noi": "Còn giữ lâu là chỉnh to nhỏ.",
+     "chu": "Giữ: to nhỏ",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở phần cài đặt tai nghe trên điện thoại.",
+     "noi": "Không quen thì vào phần chức năng tai nghe mà đổi lại theo ý mình.",
+     "chu": "Đổi theo ý mình"
+    }
+   ],
+   "hoi": "Bạn hay chạm nhầm kiểu nào?",
+   "nho": "Cách chạm này của Enco Buds3 Pro. Tai nghe khác thì thử trước rồi sửa lời.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn đeo tai nghe Enco Buds3 Pro"
+    },
+    {
+     "ten": "Tai nghe và hộp trên bàn"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 1
+  },
+  {
+   "ma": "tn-chup-anh",
+   "kieu": "iot",
+   "ten": "Chạm tai nghe để chụp ảnh",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Dựng điện thoại, đứng ra xa.",
+     "noi": "Đi một mình mà muốn có ảnh đẹp thì làm sao?",
+     "chu": "Đi một mình"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Mở máy ảnh, dựng điện thoại chắc chắn.",
+     "noi": "Dựng điện thoại lên, mở máy ảnh, rồi đeo tai nghe vào.",
+     "chu": "Dựng máy, đeo tai nghe"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Tạo dáng, chạm tai nghe hai lần.",
+     "noi": "Đứng vào chỗ đẹp, tạo dáng, chạm tai nghe hai lần.",
+     "chu": "Chạm 2 lần"
+    },
+    {
+     "goc": "anh",
+     "giay": 4,
+     "lam": "Hiện tấm vừa chụp.",
+     "noi": "Xong rồi. Không cần nhờ ai, cũng không phải chạy.",
+     "chu": "Khỏi nhờ ai"
+    }
+   ],
+   "hoi": "Bạn hay nhờ ai chụp ảnh cho mình?",
+   "nho": "Dùng Enco Buds3 Pro với điện thoại OPPO, tính năng nằm trong phần chức năng tai nghe. Thử trước.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Tấm ảnh bạn tự chụp bằng cách chạm tai nghe"
+    },
+    {
+     "ten": "Chỗ bạn dựng điện thoại"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "tn-hai-may",
+   "kieu": "iot",
+   "ten": "Một tai nghe, hai máy cùng lúc",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "hai",
+     "giay": 7,
+     "lam": "Để hai máy cạnh nhau, một máy phát phim.",
+     "noi": "Đang xem phim trên máy này mà máy kia có người gọi. Đổi tai nghe kiểu gì cho kịp?",
+     "chu": "Đổi sao kịp?"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở chức năng tai nghe, bật kết nối hai thiết bị.",
+     "noi": "Mình vào phần chức năng tai nghe, bật kết nối hai thiết bị lên.",
+     "chu": "Bật kết nối kép"
+    },
+    {
+     "goc": "hai",
+     "giay": 5,
+     "lam": "Máy kia đổ chuông, chạm tai nghe để nghe.",
+     "noi": "Giờ máy kia reo, mình chạm tai nghe là nghe được luôn.",
+     "chu": ""
+    },
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Quay gần tai nghe.",
+     "noi": "Xong cuộc gọi lại quay về xem phim tiếp.",
+     "chu": "Xem tiếp",
+     "ve": "tainghe"
+    }
+   ],
+   "hoi": "Bạn đang dùng mấy máy một lúc?",
+   "nho": "Thử trước bằng hai máy mẫu. Có cặp máy chuyển chậm hơn, cứ nói đúng như vậy.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Tai nghe đặt giữa hai máy"
+    },
+    {
+     "ten": "Bạn đeo tai nghe, tay cầm Reno17"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 1
+  },
+  {
+   "ma": "tn-cho-on",
+   "kieu": "iot",
+   "ten": "Đeo tai nghe gọi giữa chỗ ồn",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "di",
+     "giay": 6,
+     "lam": "Lia một vòng chỗ ồn.",
+     "noi": "Chỗ này ồn thế này, gọi bằng tai nghe thì bên kia có nghe không?",
+     "chu": "Ồn thật"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Đeo tai nghe, gọi cho đồng nghiệp.",
+     "noi": "Alo, nghe mình nói gì không? Mình đang đứng ngoài đường.",
+     "chu": ""
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Đồng nghiệp kể lại đúng những gì nghe được.",
+     "noi": "[Nói đúng những gì đồng nghiệp nghe được, rõ hay không rõ.]",
+     "chu": "Bên kia nghe được gì?"
+    },
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Nhìn ống kính.",
+     "noi": "Kết quả thật đấy, mình không cắt gì hết.",
+     "chu": "Không cắt"
+    }
+   ],
+   "hoi": "Bạn hay gọi điện ở chỗ nào ồn nhất?",
+   "nho": "Nghe sao nói vậy. Đứng trên vỉa hè, không đứng dưới lòng đường.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Chỗ ồn thật bạn đang đứng"
+    },
+    {
+     "ten": "Đồng nghiệp đang nghe máy",
+     "xin": 1
+    }
+   ],
+   "ky": [
+    "phoi",
+    "mat"
+   ],
+   "chang": 4
+  },
+  {
+   "ma": "tn-ket-noi-lan-dau",
+   "kieu": "iot",
+   "ten": "Kết nối tai nghe lần đầu",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Quay hộp tai nghe trên tay.",
+     "noi": "Tai nghe mới mua về, kết nối lần đầu thế này.",
+     "chu": "Lần đầu",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Mở nắp hộp, để cạnh điện thoại.",
+     "noi": "Bật Bluetooth trên điện thoại, rồi mở nắp hộp để sát bên.",
+     "chu": "Mở nắp, để sát bên",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "tay",
+     "giay": 4,
+     "lam": "Chạm kết nối khi bảng hiện lên.",
+     "noi": "Máy hỏi có kết nối không, mình chạm vào.",
+     "chu": "Chạm kết nối"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Chỉ vào số pin của tai nghe và hộp.",
+     "noi": "Xong. Ở đây xem được tai nghe với hộp còn bao nhiêu pin.",
+     "chu": "Xem pin ở đây"
+    }
+   ],
+   "hoi": "Lần đầu kết nối bạn có bị kẹt không?",
+   "nho": "Xoá tai nghe khỏi máy mẫu trước khi quay thì mới hiện như lần đầu.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Hộp tai nghe mở nắp cạnh Reno17"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 1
+  },
+  {
+   "ma": "tn-goi-khong-nghe",
+   "kieu": "iot",
+   "ten": "Đeo tai nghe ở quầy, ai gọi cũng không nghe",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Đeo tai nghe, lắc lư lau máy.",
+     "noi": "Đang vắng khách, bật bài mình thích đã.",
+     "chu": "Vắng khách"
+    },
+    {
+     "goc": "doi",
+     "giay": 4,
+     "lam": "Khách đứng sau gọi mấy lần.",
+     "noi": "Em ơi. Em gì ơi. Em ơi!",
+     "chu": ""
+    },
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Quay lại, giật mình.",
+     "noi": "Ôi, em xin lỗi! Anh chị đứng đây lâu chưa ạ?",
+     "chu": "Giật mình"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Cất tai nghe vào hộp, nói nhỏ.",
+     "noi": "Bài học hôm nay: tai nghe hay quá cũng khổ. Đi làm thì cất vào hộp.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Bạn đã bao giờ đeo tai nghe mà lỡ chuyện gì chưa?",
+   "nho": "Khách do đồng nghiệp đóng. Chỉ quay lúc vắng.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn và đồng nghiệp đóng vai khách",
+     "xin": 1
+    }
+   ],
+   "ky": [
+    "phoi",
+    "mat"
+   ],
+   "chang": 4
+  },
+  {
+   "ma": "pad-ba-viec",
+   "kieu": "iot",
+   "ten": "Máy tính bảng ở nhà dùng vào ba việc gì?",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "ban",
+     "giay": 5,
+     "lam": "Máy tính bảng trên bàn ăn.",
+     "noi": "Nhà mình có một cái máy tính bảng, mà cả nhà ai cũng dùng.",
+     "chu": "Cả nhà dùng",
+     "ve": "bang"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Mở công thức nấu ăn, dựng trong bếp.",
+     "noi": "Sáng thì để trong bếp, mở công thức nấu ăn. Chữ to, đứng xa vẫn đọc được.",
+     "chu": "1. Nấu ăn",
+     "ve": "bang"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Mở phim hoặc gọi video.",
+     "noi": "Tối thì gọi video cho người ở xa, cả nhà ngồi chung một khung hình.",
+     "chu": "2. Gọi về nhà",
+     "ve": "bang"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Chia đôi màn hình, vừa đọc vừa ghi.",
+     "noi": "Lúc rảnh thì chia đôi màn hình, một bên xem, một bên ghi chép.",
+     "chu": "3. Vừa xem vừa ghi",
+     "ve": "bang"
+    }
+   ],
+   "hoi": "Nhà bạn dùng máy tính bảng làm gì nhiều nhất?",
+   "nho": "Dùng máy mẫu cũng được. Không để lộ mặt người đang gọi nếu chưa hỏi.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Máy tính bảng dựng trong bếp nhà bạn"
+    },
+    {
+     "ten": "Bàn học hoặc bàn làm việc có máy tính bảng"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 1
+  },
+  {
+   "ma": "pad-cho-con",
+   "kieu": "iot",
+   "ten": "Cho con mượn máy tính bảng, bật gì trước?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Cầm máy tính bảng, làm mặt lo.",
+     "noi": "Đưa máy cho con mượn mười phút, mà quay lại đã hai tiếng rồi.",
+     "chu": "10 phút thành 2 tiếng"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Mở phần dành cho trẻ em trong cài đặt.",
+     "noi": "Trước khi đưa, mình vào cài đặt, tìm phần dành cho trẻ em.",
+     "chu": "Tìm phần trẻ em",
+     "ve": "bang"
+    },
+    {
+     "goc": "tay",
+     "giay": 6,
+     "lam": "Chọn app được mở và thời gian dùng.",
+     "noi": "Chọn app nào con được mở, và dùng trong bao lâu.",
+     "chu": "Chọn app, chọn giờ",
+     "ve": "bang"
+    },
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Nhìn ống kính.",
+     "noi": "Xong thì đưa máy, rồi vẫn ngồi cạnh con nhé. Máy không trông con thay mình được.",
+     "chu": ""
+    }
+   ],
+   "hoi": "Nhà bạn cho con dùng máy bao lâu một ngày?",
+   "nho": "Không quay trẻ em. Tên mục mỗi máy có thể khác, thử trước.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Màn hình phần dành cho trẻ em"
+    },
+    {
+     "ten": "Bạn cầm máy tính bảng"
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "sac-nguoc",
+   "kieu": "iot",
+   "ten": "Điện thoại sạc được cho tai nghe?",
+   "nguoi": 1,
+   "mat": 0,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "can",
+     "giay": 4,
+     "lam": "Quay tai nghe báo hết pin.",
+     "noi": "Đang ở ngoài đường mà tai nghe hết pin.",
+     "chu": "Tai nghe hết pin",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Nối dây từ điện thoại sang hộp tai nghe.",
+     "noi": "Mình lấy dây sạc nối từ điện thoại sang hộp tai nghe.",
+     "chu": "Nối dây",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "tay",
+     "giay": 5,
+     "lam": "Cho thấy máy báo đang sạc ra ngoài.",
+     "noi": "Điện thoại nhường pin cho tai nghe. Nhìn đây, nó báo đang sạc.",
+     "chu": "Đang sạc"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Để hai món cạnh nhau.",
+     "noi": "Chữa cháy thôi nhé, xong rồi nhớ sạc lại cho điện thoại.",
+     "chu": "Chữa cháy thôi",
+     "ve": "tainghe"
+    }
+   ],
+   "hoi": "Bạn hay quên sạc món nào nhất?",
+   "nho": "Chỉ máy có sạc ngược mới làm được. Thử đúng máy mẫu đó trước khi quay.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Điện thoại đang nối dây sạc cho tai nghe"
+    },
+    {
+     "ten": "Màn hình báo đang sạc ra ngoài"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 1
+  },
+  {
+   "ma": "iot-trong-tui",
+   "kieu": "iot",
+   "ten": "Ba món công nghệ trong túi mình đi làm",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 4,
+     "lam": "Giơ chiếc túi lên.",
+     "noi": "Mở túi đi làm của mình xem có gì nhé.",
+     "chu": "Trong túi có gì?"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Lấy tai nghe ra.",
+     "noi": "Món một, tai nghe. Trên đường đi làm mà không có là buồn lắm.",
+     "chu": "1. Tai nghe",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 5,
+     "lam": "Giơ đồng hồ trên tay hoặc lấy ra.",
+     "noi": "Món hai, đồng hồ. Đeo để biết ai gọi lúc đang bận tay.",
+     "chu": "2. Đồng hồ",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Lấy dây sạc ra.",
+     "noi": "Món ba là cái này, dây sạc. Quên gì thì quên, không quên được nó.",
+     "chu": "3. Dây sạc",
+     "ve": "tainghe"
+    }
+   ],
+   "hoi": "Trong túi bạn có món gì không thể thiếu?",
+   "nho": "Lấy đồ bạn dùng thật. Cất giấy tờ, thẻ trước khi quay.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Ba món thật trong túi bạn, xếp ra bàn"
+    },
+    {
+     "ten": "Bạn đeo túi đi làm"
+    }
+   ],
+   "ky": [
+    "noi",
+    "may"
+   ],
+   "chang": 2
+  },
+  {
+   "ma": "iot-doan-do",
+   "kieu": "iot",
+   "ten": "Nhắm mắt sờ, đoán món gì",
+   "nguoi": 2,
+   "mat": 1,
+   "phut": 15,
+   "canh": [
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Một người bịt mắt, một người đưa đồ.",
+     "noi": "Luật chơi: nhắm mắt, sờ, đoán. Sai thì mua nước cho cả quầy.",
+     "chu": "Sai là mua nước"
+    },
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Đưa hộp tai nghe.",
+     "noi": "Tròn tròn, trơn trơn... Hộp tai nghe!",
+     "chu": "Món 1"
+    },
+    {
+     "goc": "doi",
+     "giay": 5,
+     "lam": "Đưa đồng hồ.",
+     "noi": "Có dây, có mặt vuông vuông. Đồng hồ!",
+     "chu": "Món 2"
+    },
+    {
+     "goc": "doi",
+     "giay": 6,
+     "lam": "Đưa củ sạc hoặc món khó.",
+     "noi": "Cái gì nặng nặng thế này? Thôi, mình chịu. Mở mắt được chưa?",
+     "chu": "Món 3: khó"
+    }
+   ],
+   "hoi": "Bạn đoán được mấy món?",
+   "nho": "Ngồi vững rồi chơi. Đặt khăn bên dưới để đồ không rơi.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Hai bạn đang chơi đoán đồ ở quầy",
+     "xin": 1
+    }
+   ],
+   "ky": [
+    "phoi",
+    "noi"
+   ],
+   "chang": 4
+  },
+  {
+   "ma": "iot-khach-hay-hoi",
+   "kieu": "iot",
+   "ten": "Mua tai nghe hay đồng hồ trước?",
+   "nguoi": 1,
+   "mat": 1,
+   "phut": 10,
+   "canh": [
+    {
+     "goc": "mat",
+     "giay": 6,
+     "lam": "Hai tay cầm hai món.",
+     "noi": "Khách hay hỏi mình: chỉ mua được một món thì mua tai nghe hay đồng hồ?",
+     "chu": "Chọn một thôi"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Giơ tai nghe.",
+     "noi": "Hay nghe nhạc, hay gọi điện, đi xe buýt đi học thì lấy tai nghe trước.",
+     "chu": "Hay nghe, hay gọi",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "can",
+     "giay": 6,
+     "lam": "Giơ đồng hồ.",
+     "noi": "Còn hay bận tay, hay đi bộ, hay quên giờ giấc thì lấy đồng hồ.",
+     "chu": "Hay bận tay",
+     "ve": "tainghe"
+    },
+    {
+     "goc": "mat",
+     "giay": 5,
+     "lam": "Nhìn ống kính.",
+     "noi": "Chưa biết chọn thì ra quầy đeo thử cả hai. Thử không mất gì.",
+     "chu": "Thử trước đã"
+    }
+   ],
+   "hoi": "Là bạn thì bạn chọn món nào?",
+   "nho": "Hỏi thói quen của khách trước, đừng nói giá trong video.",
+   "nhom": "san_pham",
+   "loai": "iot",
+   "anh": [
+    {
+     "ten": "Bạn một tay cầm tai nghe, một tay cầm đồng hồ"
+    },
+    {
+     "ten": "Khách đang đeo thử ở quầy",
+     "xin": 1
+    }
+   ],
+   "ky": [
+    "mat",
+    "noi"
+   ],
+   "chang": 2
   }
  ]
 }
