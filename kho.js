@@ -49,7 +49,7 @@ var CON=D.y.filter(function(y){return!y.den||y.den>=homISO}),NV=window.NhanVatPG
 /* trend trainer vừa quét (trend_ngay.py): mới trong 3 ngày, mới nhất đứng đầu */
 var MOI=CON.filter(function(y){return y.ngay&&Date.parse(homISO)-Date.parse(y.ngay)<3*864e5}).sort(function(a,b){return a.ngay<b.ngay?1:-1}),laMoi=function(y){return MOI.indexOf(y)>=0};
 var lay=function(A,m){return A.filter(function(x){return x.ma===m})[0]},tenLoai=function(m){return lay(D.loai,m)};
-var NHOM=[{ma:'quay',ten:'Quay',the:D.ky},{ma:'dung',ten:'Dựng',the:D.dung},{ma:'ai',ten:'Nhờ AI',the:D.ai}];
+var NHOM=[{ma:'quay',ten:'Quay',the:D.ky},{ma:'dung',ten:'Dựng',the:D.dung},{ma:'ai',ten:'Khả năng sử dụng AI',the:D.ai}];
 var timThe=function(m){for(var i=0;i<3;i++){var t=lay(NHOM[i].the,m);if(t)return{t:t,n:NHOM[i]}}};
 var coNoi=function(y){return y.canh.some(function(c){return c.noi})};
 /* thẻ hợp với ý này: video không lời thì không có phụ đề và không nhờ AI viết lời */
@@ -111,10 +111,19 @@ var cuon=function(i,moi){i=i||changNay();var c=D.chang[i-1],A=L.phim.filter(func
 var dongChang=function(){var x=cuon();return'<button class="chang" data-di="xuong"><span><b>Chặng '+x.i+': '+h(x.c.ten)+'</b><span class="mo">'+(x.n>=x.c.can?'Đủ '+x.c.can+' video':x.n+' trên '+x.c.can)+'</span></span>'+x.html+'</button>'};
 var theNho=function(m,mo){var t=timThe(m);return'<button class="tn" data-di="the/'+m+'">'+bt(m)+'<span><b>'+h(t.t.ten)+'</b><span class="mo">'+(mo||muc(soThe(m)))+'</span></span>'+cham(soThe(m))+'</button>'};
 /* ---- màn chính: nhân vật ở giữa, kỹ năng tỏa ra xung quanh. Vị trí tính theo phần trăm sân ---- */
-var NUT=[['ke','Kể chuyện',50,9],['mat','Lên hình',14,25],['phoi','Quay chung',86,25],['noi','Nói rõ ý',14,54],['may','Cầm máy',86,54],['dung','Dựng phim',17,83],['ai','Nhờ AI',83,83]];
+var NUT=[['ke','Kể chuyện',50,9],['mat','Lên hình',14,25],['phoi','Quay chung',86,25],['noi','Nói rõ ý',14,54],['may','Cầm máy',86,54],['dung','Dựng phim',17,80],['ai','Khả năng<br>sử dụng AI',83,80]];
 var coThe=function(n){return n.the.filter(function(t){return soThe(t.ma)}).length};
+/* nền pixel: trời, mây, cửa hàng, bãi cỏ, hoa. Tọa độ ô vuông 90x100, neo ở đáy */
+var canhNen=function(){var o=function(x,y,w,c,g){return'<path fill="'+g+'" d="M'+x+' '+y+'h'+w+'v'+c+'h-'+w+'z"/>'},may=function(x,y){return o(x+3,y,7,2,'#fff')+o(x,y+2,14,3,'#fff')+o(x+1,y+5,12,1,'#d9f1ff')},r='',i;
+ r+=o(0,0,90,100,'#bdeaff')+'<g class="may">'+may(4,36)+may(70,34)+may(30,3)+'</g>';
+ for(i=0;i<9;i++)r+=o(i*10,62-[3,5,6,4,2,3,5,6,4][i],10,20,'#a6e3b4');
+ r+=o(8,52,20,16,'#fff3d6')+o(8,49,20,4,'#ff8fa8');for(i=0;i<5;i++)r+=o(8+i*4,49,2,4,'#fff');r+=o(11,56,6,6,'#8fe3ff')+o(20,56,5,12,'#b9774f');
+ r+=o(66,50,16,18,'#ffe0c2')+o(64,47,20,4,'#1f9a5b')+o(69,54,4,4,'#8fe3ff')+o(76,54,4,4,'#8fe3ff')+o(72,60,5,8,'#b9774f');
+ r+=o(0,67,90,33,'#9adf7f')+o(0,67,90,1,'#c4f2a6')+o(30,74,30,3,'#7fc968')+o(26,76,38,3,'#7fc968');
+ [[5,74,'#ff9fb6'],[22,93,'#fff'],[80,73,'#ffd84d'],[36,96,'#ff9fb6'],[56,90,'#ffd84d'],[68,97,'#fff'],[4,95,'#ffd84d'],[86,92,'#ff9fb6']].forEach(function(a){r+=o(a[0],a[1]-1,1,3,a[2])+o(a[0]-1,a[1],3,1,a[2])+o(a[0],a[1],1,1,'#f0a21e')+o(a[0],a[1]+2,1,2,'#4f9a50')});
+ return'<svg class="canh-nen" viewBox="0 0 90 100" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges" aria-hidden="true">'+r+'</svg>'};
 function veNha(){var x=L.do[0],moi=!L.phim.length,N=NUT.map(function(n){var g=lay(NHOM,n[0]),k=g?coThe(g):soThe(n[0]);return{ma:n[0],ten:n[1],x:n[2],y:n[3],k:k,di:(g?'nhom/':'the/')+n[0],mo:g?k+' trên '+g.the.length:''}});
- return'<h1 tabindex="-1">Xưởng phim của bạn</h1>'+dongChang()+'<div class="san"><i class="hao"></i><svg class="day-noi" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+N.map(function(n){return'<path class="'+(n.k?'r':'')+'" vector-effect="non-scaling-stroke" d="M50 56L'+n.x+' '+n.y+'"/>'}).join('')+'</svg>'
+ return'<h1 tabindex="-1">Xưởng phim của bạn</h1>'+dongChang()+'<div class="san">'+canhNen()+'<svg class="day-noi" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+N.map(function(n){return'<path class="'+(n.k?'r':'')+'" vector-effect="non-scaling-stroke" d="M50 56L'+n.x+' '+n.y+'"/>'}).join('')+'</svg>'
  +'<button class="nv" data-di="nhan-vat" aria-label="Chỉnh nhân vật">'+nhanVat()+'<b>'+h(NV.danh[changNay()-1])+'</b>'+(moi?'<span>Chạm để chỉnh</span>':'')+'</button>'
  +N.map(function(n){return'<button class="kn'+(n.k?' r':'')+'" style="left:'+n.x+'%;top:'+n.y+'%" data-di="'+n.di+'"><i>'+bt(n.ma)+'</i><b>'+n.ten+'</b>'+(n.mo?'<span>'+n.mo+'</span>':cham(n.k))+'</button>'}).join('')+'</div>'
  +'<div class="day">'+(x?'<p>Đang quay dở: '+h(tim(x.ma).ten)+'</p><div class="doi">'+nut('data-di="chon"','Ý khác','phu')+nut('data-di="'+x.ma+'/quay"',toiDau(x))+'</div>':nut('data-di="chon"','Nhận nhiệm vụ hôm nay'))+'</div>'}
@@ -125,7 +134,7 @@ var doiNv=function(x){var i=+x[0],k=x[1],a=L.nv.slice(0,3).split(''),p=L.nv.slic
 var the=function(y,mo,n,d,lop){return'<button class="y'+(lop||'')+'" data-di="'+d+'">'+hinh(y.canh[0].ve||y.canh[0].goc)+'<span><b>'+h(y.ten)+'</b><span class="mo">'+mo+'</span><span class="di">'+n+'</span></span></button>'};
 var veLoai=function(){return'<div class="loai" role="group" aria-label="Loại video">'+[{ma:'',ten:'Gợi ý'}].concat(D.loai).map(function(l){return'<button data-loai="'+l.ma+'" aria-pressed="'+((S.loai||'')===l.ma)+'">'+net(ICON[l.ma])+'<span>'+h(l.ten)+'</span>'+(l.ma==='trend'&&MOI.length?'<u>Mới</u>':'')+'</button>'}).join('')+'</div>'
  /* chỉ nói thẻ kế tiếp của loại này, đủ danh sách thì xem ở Xưởng phim */
- +(D.bo[S.loai]?'<p class="bo">Tập dựng: <b>'+h(thuong(lay(D.dung,chonThe(D.bo[S.loai].dung)).ten))+'</b><br>Nhờ AI: <b>'+h(thuong(lay(D.ai,chonThe(D.bo[S.loai].ai)).ten))+'</b></p>':'')};
+ +(D.bo[S.loai]?'<p class="bo">Tập dựng: <b>'+h(thuong(lay(D.dung,chonThe(D.bo[S.loai].dung)).ten))+'</b><br>Sử dụng AI: <b>'+h(thuong(lay(D.ai,chonThe(D.bo[S.loai].ai)).ten))+'</b></p>':'')};
 function veDau(){var t=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4)),c=changNay();
  return ve1('Nhân vật')+'<h1 tabindex="-1">'+(t?'Tập: '+h(t.t.ten):'Nhiệm vụ hôm nay')+'</h1><p class="mo duoi">'+(t?'Hai video này đều tập được kỹ năng đó.':'Chọn một trong hai video.')+'</p>'+veLoai()+'<div class="hai">'+homNay().map(function(y,i){var z=dangDo(y.ma);
   return the(y,z?xongMay(z):(laMoi(y)?'<em>Trend mới</em>':S.loai?'':'<em>'+(y.chang>c?'Khó hơn một chút':i&&y.chang<c?'Nhẹ nhàng hơn':'Vừa sức')+'</em>')+gon(y),z?toiDau(z):'Quay ý này',y.ma+(z?'/quay':''))}).join('')+'</div><button class="khac" data-khac>Đổi hai ý khác</button>'
@@ -134,7 +143,7 @@ function veDau(){var t=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4))
 function veY(){var y=S.y,c=y.canh[0].noi,z=dangDo(y.ma),x=z||taoDo(y);return ve1('Nhiệm vụ')+'<h1 tabindex="-1">'+h(y.ten)+'</h1><p class="mo duoi">'+(z?xongMay(z):tt(y))+'</p>'+phim(y)
  +(c?'<p class="mo cach">Câu mở đầu</p><p class="mo-dau">'+noiHtml(c)+'</p>':'<p class="mo-dau cach">Video này không cần nói</p>')
  +'<button class="xem" data-di="'+y.ma+'/canh">Đọc kịch bản đầy đủ</button>'+(z?'<button class="xem" data-tudau>Quay lại từ đầu</button>':'')
- +'<h2>Phần thưởng kỹ năng</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,{quay:'Quay',dung:'Dựng',ai:'Nhờ AI'}[timThe(m).n.ma])}).join('')+nutQuay(y)}
+ +'<h2>Phần thưởng kỹ năng</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,{quay:'Quay',dung:'Dựng',ai:'Sử dụng AI'}[timThe(m).n.ma])}).join('')+nutQuay(y)}
 var nutQuay=function(y){var z=dangDo(y.ma);return'<div class="day">'+nut('data-di="'+y.ma+'/quay"',z?toiDau(z):'Bắt đầu quay')+'</div>'};
 /* kịch bản đầy đủ: từng cảnh ghi rõ làm gì, đặt máy sao, nói gì; lời liền mạch và chữ đăng bài nằm trong mục mở ra */
 var lienMach=function(y){return y.canh.map(function(c){return c.noi}).filter(Boolean).concat(y.hoi).join('\n\n')};
@@ -164,7 +173,7 @@ function veDong(){var T=S.them,i=T.chang,c=D.chang[i-1],ke=D.chang[i],tinh=tim(T
 function veXuong(){var i=changNay();return ve1('Nhân vật')+'<h1 tabindex="-1">Hành trình</h1><p class="mo duoi">'+(L.phim.length?'Đã đóng máy '+L.phim.length+' video.':'Quay video đầu tiên để nhận kỹ năng.')+'</p>'
  +NHOM.map(function(n){var co=coThe(n);return'<button class="nhom" data-di="nhom/'+n.ma+'">'+bt(n.ma==='quay'?'may':n.ma)+'<span><span class="dk"><b>'+n.ten+'</b><span>'+co+' trên '+n.the.length+' kỹ năng</span></span>'+thanh(co,n.the.length)+'</span></button>'}).join('')
  +'<h2>Đi từ dễ đến khó</h2><ol class="ch">'+D.chang.map(function(c,j){var n=Math.min(soChang(j+1),c.can);return'<li class="'+(j+1===i?'nay':'')+'"><b>'+h(c.ten)+'</b><span class="mo">'+h(c.mo)+'</span><span class="sl">'+(n>=c.can?'Xong':n+' trên '+c.can)+'</span></li>'}).join('')+'</ol>'}
-function veNhom(){var n=S.n;return ve1('Quay lại')+'<h1 tabindex="-1">'+({quay:'Kỹ năng quay',dung:'Dựng phim',ai:'Nhờ AI'}[n.ma])+'</h1><p class="mo duoi">Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.</p>'+'<div class="luoi">'+n.the.map(function(t){return theNho(t.ma)}).join('')+'</div>'
+function veNhom(){var n=S.n;return ve1('Quay lại')+'<h1 tabindex="-1">'+({quay:'Kỹ năng quay',dung:'Dựng phim',ai:'Khả năng sử dụng AI'}[n.ma])+'</h1><p class="mo duoi">Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.</p>'+'<div class="luoi">'+n.the.map(function(t){return theNho(t.ma)}).join('')+'</div>'
  +(n.ma==='ai'?'<p class="nho cach">Nhờ AI viết chữ thì thường không cần gắn nhãn. Hình hoặc giọng do AI tạo mà trông như thật thì phải bật "Nội dung do AI tạo" khi đăng TikTok.</p>':'')}
 var loaiCua=function(m,n){return D.loai.filter(function(l){return n==='quay'?CON.filter(function(y){return y.loai===l.ma&&y.ky.indexOf(m)>=0}).length>2:D.bo[l.ma][n].indexOf(m)>=0}).map(function(l){return l.ten})};
 function veThe(){var t=S.t.t,n=S.t.n,k=soThe(t.ma);return ve1('Quay lại')+'<div class="huy">'+bt(t.ma)+'</div><h1 tabindex="-1">'+h(t.ten)+'</h1><p class="mo duoi">'+h(t.mo)+'</p><p class="dk md">'+cham(k)+'<span>'+muc(k)+(k?', đã làm '+k+' lần':'')+'</span></p>'

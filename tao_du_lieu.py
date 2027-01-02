@@ -254,3 +254,7 @@ for v in Y:
 print({b:(sum(v['loai']==a for v in Y),'dễ',sum(v['loai']==a and v['nguoi']==1 and not v['mat'] for v in Y)) for a,b in LOAI})
 G=sorted(sum(c['giay'] for c in v['canh']) for v in Y);print('dài video: ngắn nhất',G[0],'giữa',G[len(G)//2],'dài nhất',G[-1],'giây')
 print('chặng',[sum(v['chang']==i for v in Y) for i in(1,2,3,4)],'kỹ năng',{b:sum(a in v['ky'] for v in Y) for a,b,_ in KY})
+# đổi số bản sau mỗi lần sửa css/js để điện thoại không giữ bản cũ
+import re,hashlib
+G=pathlib.Path(__file__).parent;ban=hashlib.md5(b''.join((G/x).read_bytes() for x in('kho.css','kho.js','nhan-vat.js'))).hexdigest()[:8]
+I=G/'index.html';I.write_text(re.sub(r'\?v=\w+','?v='+ban,I.read_text(encoding='utf8')),encoding='utf8')
