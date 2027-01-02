@@ -169,8 +169,8 @@ var muc=function(n){return n>=6?'Vững':n>=3?'Đã quen':n>=1?'Mới biết':'C
 var cuon=function(i,moi){i=i||changNay();var c=D.chang[i-1],A=L.phim.filter(function(m){return tim(m).chang>=i});A=A.slice(-c.can);
  for(var r='',k=0;k<c.can;k++){var y=A[k]&&tim(A[k]);r+=y?'<span class="kh'+(moi&&k===A.length-1?' moi':'')+' co">'+hinh(y.canh[0].ve||y.canh[0].goc).replace('<svg ','<svg preserveAspectRatio="xMidYMid slice" ')+'</span>':'<span class="kh '+(k===A.length?'toi':'')+'"></span>'}
  return{i:i,c:c,n:A.length,html:'<span class="cuon" aria-hidden="true">'+r+'</span>'}};
-/* ba ô của tuần: mỗi ô là một video, ghi sẵn thể loại, quay xong thì sáng */
-var oTuan=function(){var T=tuanNay(),n=T.reduce(function(a,t){return a+Math.min(t.co,t.can)},0);return{T:T,n:n,du:duTuan(T),html:'<span class="ot" aria-hidden="true">'+T.map(function(t){for(var r='',i=0;i<t.can;i++)r+='<i class="'+(i<t.co?'co':'')+'">'+h(t.g.ten)+'</i>';return r}).join('')+'</span>'}};
+/* mỗi thể loại của tuần một ô, mỗi chấm vuông là một video, quay xong thì chấm sáng */
+var oTuan=function(){var T=tuanNay(),n=T.reduce(function(a,t){return a+Math.min(t.co,t.can)},0);return{T:T,n:n,du:duTuan(T),html:'<span class="ot" aria-hidden="true">'+T.map(function(t){for(var r='',i=0;i<t.can;i++)r+='<u class="'+(i<t.co?'co':'')+'"></u>';return'<i class="'+(t.co>=t.can?'du':'')+'" style="flex-grow:'+t.can+'">'+h(t.g.ten)+r+'</i>'}).join('')+'</span>'}};
 var dongTuan=function(){var x=oTuan();return'<button class="chang" data-di="tien-trinh"><span><b>'+(x.du?'Đủ video tuần này rồi':'Tuần này quay 3 video')+'</b><span class="mo">'+x.n+' trên 3 ›</span></span>'+x.html+'</button>'};
 /* kỹ năng này thuộc nhóm nào và giúp mục tiêu nào */
 var viSao=function(m){return{quay:'Quay',dung:'Dựng phim',ai:'Sử dụng AI'}[timThe(m).n.ma]+', giúp '+hoCua(m).ten};
