@@ -22,7 +22,7 @@ Một video là một lần đóng máy: nhờ AI (nếu có), quay từng cản
 
 ## Nhân vật
 Màn đầu là nhân vật pixel tự vẽ, nền trời xanh bãi cỏ, 7 kỹ năng tỏa ra xung quanh, kỹ năng đã tập thì sáng lên. Mỗi chặng xong nhân vật có thêm một món đồ: tai nghe, áo choàng, vương miện.
-Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk` là tóc dài, có mái, màu đen, đeo kính. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
+Vẽ trong `nhan-vat.js` theo một mã dáng ngắn, ví dụ `Dmdk_elmt` là tóc dài, có mái, màu đen, đeo kính, áo đen, mi dài, cười mỉm, bông tai. Người dùng tự chỉnh ở `#nhan-vat`. Link `?nv=Dmdk_elmt` mở sẵn dáng đó. Mã dáng chỉ tả nhân vật, không ghi tên hay mã nhân viên vào kho này.
 Biểu tượng kỹ năng ở `bieu_tuong.py`.
 
 ## Trend theo ngày

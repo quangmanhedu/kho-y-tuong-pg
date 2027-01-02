@@ -56,7 +56,7 @@ var coNoi=function(y){return y.canh.some(function(c){return c.noi})};
 var theHop=function(y,n){return D.bo[y.loai][n].filter(function(m){return coNoi(y)||!(m==='phu_de'||n==='ai'&&lay(D.ai,m).luc==='truoc')})};
 /* ---- sổ nhớ: phim = các ý đã đóng máy theo thứ tự; the = số lần đã làm thẻ dựng, thẻ AI; do = ý đang dở ---- */
 var L=(function(){var d=null,r,k,i;try{d=O.luu&&O.luu.doc()}catch(e){}d=d&&typeof d==='object'?d:{};
- r={ngay:d.ngay,lan:+d.lan||0,loai:typeof d.loai==='string'?d.loai:'',phim:[],the:{},do:[],nv:NV.dung(d.nv)||NV.dung(O.nv)||'D0d'};
+ r={ngay:d.ngay,lan:+d.lan||0,loai:typeof d.loai==='string'?d.loai:'',phim:[],the:{},do:[],nv:NV.dung(d.nv)||NV.dung(O.nv)||NV.dung('D0d')};
  if(Array.isArray(d.phim))r.phim=d.phim.filter(tim).slice(-300);else if(d.xong&&typeof d.xong==='object')for(k in d.xong)if(tim(k))for(i=0;i<Math.min(20,+d.xong[k]||0);i++)r.phim.push(k);
  if(d.the&&typeof d.the==='object')for(k in d.the)if(timThe(k)&&d.the[k]>0)r.the[k]=Math.floor(d.the[k]);
  /* bản cũ ghi i = cảnh đang quay, chưa có bước dựng và nhờ AI */
@@ -128,8 +128,7 @@ function veNha(){var x=L.do[0],moi=!L.phim.length,N=NUT.map(function(n){var g=la
  +N.map(function(n){return'<button class="kn'+(n.k?' r':'')+'" style="left:'+n.x+'%;top:'+n.y+'%" data-di="'+n.di+'"><i>'+bt(n.ma)+'</i><b>'+n.ten+'</b>'+(n.mo?'<span>'+n.mo+'</span>':cham(n.k))+'</button>'}).join('')+'</div>'
  +'<div class="day">'+(x?'<p>Đang quay dở: '+h(tim(x.ma).ten)+'</p><div class="doi">'+nut('data-di="chon"','Ý khác','phu')+nut('data-di="'+x.ma+'/quay"',toiDau(x))+'</div>':nut('data-di="chon"','Nhận nhiệm vụ hôm nay'))+'</div>'}
 /* ---- chỉnh nhân vật: bấm là thấy đổi ngay ---- */
-function veTao(){return ve1('Nhân vật')+'<h1 tabindex="-1">Nhân vật của bạn</h1><div class="mung"><i class="hao"></i>'+nhanVat()+'</div>'+NV.chon.map(function(c,i){return'<h2>'+c[0]+'</h2><div class="nvc" role="group" aria-label="'+c[0]+'">'+Object.keys(c[1]).map(function(k){return'<button data-nv="'+i+k+'" aria-pressed="'+(i<3?L.nv[i]===k:L.nv.indexOf(k,3)>0)+'">'+c[1][k]+'</button>'}).join('')+'</div>'}).join('')+'<div class="day">'+nut('data-dau','Xong')+'</div>'}
-var doiNv=function(x){var i=+x[0],k=x[1],a=L.nv.slice(0,3).split(''),p=L.nv.slice(3);if(i<3)a[i]=k;else if(p.indexOf(k)>=0)p=p.replace(k,'');else{['kr','hjl'].forEach(function(n){if(n.indexOf(k)>=0)p=p.replace(new RegExp('['+n+']','g'),'')});p+=k}L.nv=a.join('')+p};
+function veTao(){var x=NV.tach(L.nv);return ve1('Nhân vật')+'<h1 tabindex="-1">Nhân vật của bạn</h1><div class="mung dinh"><i class="hao"></i>'+nhanVat()+'</div>'+NV.chon.map(function(c,i){return'<h2>'+c[0]+'</h2><div class="nvc" role="group" aria-label="'+c[0]+'">'+Object.keys(c[1]).map(function(k){return'<button data-nv="'+i+k+'" aria-pressed="'+(i<6?x.mot[i]===k:x.them.indexOf(k)>=0)+'">'+c[1][k]+'</button>'}).join('')+'</div>'}).join('')+'<div class="day">'+nut('data-dau','Xong')+'</div>'}
 /* ---- chọn nhiệm vụ: loại video và 2 ý ---- */
 var the=function(y,mo,n,d,lop){return'<button class="y'+(lop||'')+'" data-di="'+d+'">'+hinh(y.canh[0].ve||y.canh[0].goc)+'<span><b>'+h(y.ten)+'</b><span class="mo">'+mo+'</span><span class="di">'+n+'</span></span></button>'};
 var veLoai=function(){return'<div class="loai" role="group" aria-label="Loại video">'+[{ma:'',ten:'Gợi ý'}].concat(D.loai).map(function(l){return'<button data-loai="'+l.ma+'" aria-pressed="'+((S.loai||'')===l.ma)+'">'+net(ICON[l.ma])+'<span>'+h(l.ten)+'</span>'+(l.ma==='trend'&&MOI.length?'<u>Mới</u>':'')+'</button>'}).join('')+'</div>'
@@ -197,7 +196,7 @@ function len(){var t=O.bam&&history.state;if(t&&typeof t.kyt==='string'&&(S.man=
 function dongMay(){var x=S.x,y=tim(x.ma),c=changNay();boDo(x.ma);L.phim.push(x.ma);if(x.kd)L.the[x.d]=(L.the[x.d]||0)+1;if(x.ka)L.the[x.a]=(L.the[x.a]||0)+1;S.lan=0;if((S.loai||'').slice(0,4)==='the:')S.loai='';ghi();S.them={ma:x.ma,chang:c,the:y.ky.concat(x.kd?x.d:[],x.ka?x.a:[])};thay('dong-may')}
 function buocToi(bo){var k=buoc(S.x)[S.x.b].k;if(k==='dung')S.x.kd=bo?0:1;if(k==='ai')S.x.ka=bo?0:1;S.x.b++;nhoBuoc();ve();q('.quay').focus({preventScroll:true})}
 E.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!E.contains(b))return;var d=b.dataset;
- if('di'in d)toi(d.di);else if('nv'in d){doiNv(d.nv);ghi();ve();q('[data-nv="'+d.nv+'"]').focus({preventScroll:true})}
+ if('di'in d)toi(d.di);else if('nv'in d){L.nv=NV.doi(L.nv,+d.nv[0],d.nv[1]);ghi();ve();q('[data-nv="'+d.nv+'"]').focus({preventScroll:true})}
  else if('tudau'in d){boDo(S.y.ma);ghi();toi(S.y.ma+'/quay')}else if('xong'in d)dongMay();else if('dau'in d)thay('');
  else if('tap'in d){S.loai='the:'+d.tap;S.lan=0;ghi();toi('chon')}
  else if('loai'in d){S.loai=d.loai;S.lan=0;ghi();ve();q('[data-loai="'+d.loai+'"]').focus({preventScroll:true})}
