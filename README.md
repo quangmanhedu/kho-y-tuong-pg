@@ -57,3 +57,7 @@ Phần này không đọc thông tin của app và không gửi gì đi đâu.
 - Kho này công khai: không tên PG, mã nhân viên, số điện thoại, mặt người thật.
 - Không lặp kịch bản công ty giao. Không nói giá, quà, thông số.
 - Hình minh hoạ tự vẽ, không chép video của người khác.
+
+## Kỹ năng và kết quả
+
+7 ô quanh nhân vật là kỹ năng PG tập. 5 mục phía trên là kết quả của kênh theo cách HO chấm (`ho.py`). Chạm một kết quả thì các kỹ năng tạo ra nó sáng lên (`nutCua`); mở một kỹ năng thì thấy nó giúp kết quả nào (`giupHo`).

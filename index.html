@@ -5,8 +5,8 @@
 <title>Kho ý tưởng quay video</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312683c'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23ffd84d'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=VT323&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="kho.css?v=ea58875a"><style>body{margin:0;background:#bdeaff;color:#43304f}</style></head>
+<link rel="stylesheet" href="kho.css?v=afccfe9b"><style>body{margin:0;background:#bdeaff;color:#43304f}</style></head>
 <body><main id="kho"><p style="padding:24px">Đang mở kho ý tưởng…</p></main>
-<script src="nhan-vat.js?v=ea58875a"></script><script src="kho.js?v=ea58875a"></script><script>
+<script src="nhan-vat.js?v=afccfe9b"></script><script src="kho.js?v=afccfe9b"></script><script>
 fetch('data/y-tuong.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){var ai='';try{ai=localStorage.kyt_ai||(localStorage.kyt_ai=String(Math.random()).slice(2,8))}catch(e){}KhoYTuong(document.getElementById('kho'),d,{bam:true,ai:ai,nv:(location.search.match(/[?&]nv=(\w+)/)||[])[1],lo:(location.search.match(/[?&]lo=(\w+)/)||[])[1],luu:{doc:function(){return JSON.parse(localStorage.kyt_luu||'null')},ghi:function(x){localStorage.kyt_luu=JSON.stringify(x)}}})}).catch(function(){document.getElementById('kho').innerHTML='<p style="padding:24px">Chưa tải được. Kiểm tra mạng rồi mở lại trang.</p>'});
 </script></body></html>
