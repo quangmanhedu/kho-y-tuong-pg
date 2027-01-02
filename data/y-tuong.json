@@ -124,112 +124,90 @@
  ],
  "dung": [
   {
-   "ma": "cat_thua",
-   "ten": "Cắt đoạn thừa",
-   "mo": "Người xem lướt đi ngay trong lúc chờ bạn nói.",
+   "ma": "mot_cho_sang",
+   "ten": "Cảnh nào cũng sáng như nhau",
+   "mo": "Cảnh sáng cảnh tối, ghép lại nhìn như hai video khác nhau.",
    "buoc": [
-    "Mở CapCut, chọn các cảnh theo đúng thứ tự quay.",
-    "Kéo tới chỗ bạn bắt đầu nói, bấm Tách, rồi xoá phần phía trước.",
-    "Cuối mỗi cảnh cũng làm vậy. Bấm phát lại, nghe không bị mất chữ nào là được."
+    "Chọn một chỗ sáng, đứng quay mặt về phía đèn hoặc cửa.",
+    "Cảnh nào có mặt bạn thì quay hết ở chỗ đó, đừng để cửa sáng ở sau lưng.",
+    "Mở cảnh đầu và cảnh cuối xem liền nhau. Mặt sáng như nhau là được."
    ],
    "video": ""
   },
   {
-   "ma": "chinh_sang",
-   "ten": "Chỉnh sáng cho rõ",
-   "mo": "Hình tối thì máy đẹp mấy cũng không ai nhìn ra.",
+   "ma": "tieng_deu",
+   "ten": "Tiếng cảnh nào cũng to đều",
+   "mo": "Cảnh to cảnh nhỏ thì người xem phải vặn loa, rồi lướt đi.",
    "buoc": [
-    "Chạm vào cảnh bị tối, chọn Điều chỉnh.",
-    "Kéo Độ sáng lên từng chút, dừng khi thấy rõ mặt hoặc rõ máy.",
-    "So với ngoài đời: màu máy phải đúng màu thật, đừng kéo quá."
+    "Để máy cách miệng một cánh tay, cảnh nào cũng vậy.",
+    "Nói to như nhau. Chọn lúc shop vắng, nhạc đã vặn nhỏ.",
+    "Nghe lại hai cảnh liền nhau. Không phải vặn loa là được."
    ],
    "video": ""
   },
   {
-   "ma": "phu_de",
-   "ten": "Phụ đề tự động",
-   "mo": "Nhiều người xem không bật tiếng.",
+   "ma": "noi_cau",
+   "ten": "Câu sau nối câu trước",
+   "mo": "Cảnh nào cũng mở lại từ đầu thì nghe rời rạc.",
    "buoc": [
-    "Chọn Văn bản hoặc Phụ đề, bấm Phụ đề tự động, chọn tiếng Việt.",
-    "Đọc lại từng dòng, sửa chữ sai, nhất là tên máy và tên riêng.",
-    "Kéo chữ lên khỏi mép dưới để không bị nút của TikTok che."
+    "Đọc lại câu cuối của cảnh trước, rồi mới nói câu đầu cảnh này.",
+    "Chỉ chào ở cảnh 1. Từ cảnh 2 vào thẳng chuyện.",
+    "Nghe còn rời thì thêm chữ nối: nhưng, vậy nên, còn đây là."
    ],
    "video": ""
   },
   {
-   "ma": "anh_bia",
-   "ten": "Ảnh bìa dễ bấm",
-   "mo": "Người vào kênh chọn xem video nào là nhờ ảnh bìa.",
+   "ma": "giu_do",
+   "ten": "Cùng áo, cùng tóc, cùng đồ trên tay",
+   "mo": "Đổi áo giữa chừng thì người xem tưởng là chuyện khác.",
    "buoc": [
-    "Bấm Bìa ở đầu dải phim, chọn khung hình rõ mặt hoặc rõ máy nhất.",
-    "Thêm một dòng chữ to, tối đa 5 chữ, lấy từ câu mở đầu.",
-    "Thu nhỏ màn hình lại nhìn thử, vẫn đọc được chữ là đạt."
+    "Quay hết các cảnh trong một buổi.",
+    "Đang cầm máy màu nào thì cảnh sau vẫn cầm máy đó.",
+    "Trước mỗi cảnh, nhìn lại áo, tóc, bảng tên của cảnh trước."
    ],
    "video": ""
   },
   {
-   "ma": "chu_buoc",
-   "ten": "Chữ theo từng bước",
-   "mo": "Người xem vừa nhìn vừa làm theo được.",
+   "ma": "mot_khoang",
+   "ten": "Mặt to bằng nhau ở mọi cảnh",
+   "mo": "Lúc xa lúc gần thì hình cứ nhảy.",
    "buoc": [
-    "Chọn Văn bản, Thêm văn bản, gõ thật ngắn: 1. Mở cài đặt.",
-    "Kéo thanh chữ cho khớp đúng lúc tay bạn làm bước đó.",
-    "Nhân đôi dòng chữ cho bước 2, bước 3 để cùng cỡ, cùng chỗ."
+    "Dựng máy một chỗ, nhìn xem mặt mình to cỡ nào trong khung.",
+    "Cảnh sau đứng đúng khoảng đó, mắt ngang với ống kính.",
+    "Muốn gần hơn thì bước hẳn lại gần, để người xem thấy là có chủ ý."
    ],
    "video": ""
   },
   {
-   "ma": "cat_nhip",
-   "ten": "Cắt nhanh, mỗi cảnh 2 giây",
-   "mo": "Cảnh đổi đều tay thì người xem ở lại lâu hơn.",
+   "ma": "noi_tay",
+   "ten": "Tay làm tiếp việc đang làm",
+   "mo": "Cảnh trước đặt máy xuống, cảnh sau máy lại ở trên tay là thấy sai ngay.",
    "buoc": [
-    "Xếp các cảnh ngắn, mỗi cảnh chọn đoạn đẹp nhất.",
-    "Kéo mỗi cảnh còn khoảng 1 đến 2 giây.",
-    "Cảnh quan trọng nhất để dài gấp đôi cho người ta kịp nhìn."
+    "Cuối cảnh trước tay đang ở đâu, đầu cảnh sau bắt đầu từ đó.",
+    "Việc nào có nhiều bước thì quay đúng thứ tự làm thật.",
+    "Xem hai cảnh liền nhau, tay và máy không nhảy chỗ là được."
    ],
    "video": ""
   },
   {
-   "ma": "phong_to",
-   "ten": "Phóng to chỗ cần xem",
-   "mo": "Nút trên màn hình nhỏ quá, người xem không thấy.",
+   "ma": "dung_y",
+   "ten": "Nói tới đâu, cho thấy tới đó",
+   "mo": "Lời một đằng, hình một nẻo thì người xem không hiểu.",
    "buoc": [
-    "Tách riêng đoạn tay bạn bấm vào nút.",
-    "Chạm vào đoạn đó, dùng hai ngón tay kéo cho to ra, đưa nút vào giữa.",
-    "Muốn phóng từ từ thì bấm hình thoi ở đầu đoạn, kéo tới cuối đoạn rồi mới phóng."
+    "Đọc lời của cảnh, tìm món đồ hoặc cái nút được nhắc tới.",
+    "Cho món đó vào giữa khung trước khi nói tới nó.",
+    "Món không nhắc tới thì cất ra ngoài khung."
    ],
    "video": ""
   },
   {
-   "ma": "truoc_sau",
-   "ten": "Trước và sau cạnh nhau",
-   "mo": "Nhìn hai hình cạnh nhau là hiểu, khỏi giải thích.",
+   "ma": "chua_dau",
+   "ten": "Chừa một giây đầu và cuối",
+   "mo": "Bấm quay xong nói ngay thì mất chữ đầu, trainer khó ghép.",
    "buoc": [
-    "Để hình trước ở dải chính. Bấm Lớp phủ, thêm hình sau.",
-    "Thu nhỏ hai hình, đặt một trên một dưới hoặc trái phải.",
-    "Ghi chữ Trước và Sau thật rõ ở mỗi hình."
-   ],
-   "video": ""
-  },
-  {
-   "ma": "hai_khung",
-   "ten": "Mặt mình và clip cùng khung",
-   "mo": "Có mặt và lời của bạn thì mới không phải reup.",
-   "buoc": [
-    "Đặt clip muốn nói tới ở dải chính, tắt tiếng hoặc vặn nhỏ.",
-    "Bấm Lớp phủ, thêm đoạn bạn nói, đặt ở nửa dưới.",
-    "Mặt bạn phải đủ to để thấy rõ, và nói gần như suốt video."
-   ],
-   "video": ""
-  },
-  {
-   "ma": "tieng_dong",
-   "ten": "Tiếng động đúng lúc",
-   "mo": "Một tiếng nhỏ đúng chỗ làm người ta để ý.",
-   "buoc": [
-    "Chọn Âm thanh, Hiệu ứng âm thanh, tìm tiếng ngắn như \"pop\" hoặc \"click\".",
-    "Kéo cho trùng đúng lúc chữ hiện ra hoặc tay bấm.",
-    "Cả video chỉ 2 đến 3 tiếng, và nhỏ hơn giọng nói."
+    "Bấm quay, đếm thầm một giây rồi mới nói.",
+    "Nói xong, giữ yên một giây rồi mới bấm dừng.",
+    "Nói vấp thì nói lại cả câu, đừng nói lại nửa câu."
    ],
    "video": ""
   }
@@ -311,9 +289,9 @@
  "bo": {
   "meo": {
    "dung": [
-    "cat_thua",
-    "chu_buoc",
-    "phong_to"
+    "dung_y",
+    "tieng_deu",
+    "noi_tay"
    ],
    "ai": [
     "rut_gon",
@@ -323,9 +301,9 @@
   },
   "san_pham": {
    "dung": [
-    "chinh_sang",
-    "truoc_sau",
-    "phong_to"
+    "mot_cho_sang",
+    "dung_y",
+    "noi_cau"
    ],
    "ai": [
     "soat",
@@ -335,9 +313,9 @@
   },
   "iot": {
    "dung": [
-    "chinh_sang",
-    "chu_buoc",
-    "truoc_sau"
+    "mot_cho_sang",
+    "noi_tay",
+    "dung_y"
    ],
    "ai": [
     "rut_gon",
@@ -347,9 +325,9 @@
   },
   "trend": {
    "dung": [
-    "cat_thua",
-    "cat_nhip",
-    "tieng_dong"
+    "chua_dau",
+    "noi_tay",
+    "giu_do"
    ],
    "ai": [
     "mo_dau",
@@ -359,9 +337,9 @@
   },
   "nghi": {
    "dung": [
-    "chinh_sang",
-    "cat_nhip",
-    "anh_bia"
+    "mot_cho_sang",
+    "chua_dau",
+    "noi_cau"
    ],
    "ai": [
     "chu_dang",
@@ -371,9 +349,9 @@
   },
   "ke": {
    "dung": [
-    "phu_de",
-    "cat_thua",
-    "anh_bia"
+    "noi_cau",
+    "tieng_deu",
+    "mot_khoang"
    ],
    "ai": [
     "hoi_nguoc",
@@ -383,9 +361,9 @@
   },
   "binh": {
    "dung": [
-    "phu_de",
-    "hai_khung",
-    "tieng_dong"
+    "tieng_deu",
+    "mot_khoang",
+    "noi_cau"
    ],
    "ai": [
     "soat",
@@ -395,9 +373,9 @@
   },
   "quen": {
    "dung": [
-    "phu_de",
-    "anh_bia",
-    "cat_thua"
+    "tieng_deu",
+    "mot_khoang",
+    "giu_do"
    ],
    "ai": [
     "giong_minh",
@@ -417,16 +395,16 @@
    "lam": "Câu đầu dưới 15 chữ: gọi đúng người cần xem, nói đúng điều họ đang lo. Cảnh kết quả đẹp nhất thì đưa lên đầu.",
    "the": [
     "mo_dau",
-    "anh_bia",
-    "chinh_sang",
+    "mot_cho_sang",
+    "mot_khoang",
     "mat",
     "may",
     "gop_y"
    ],
    "chung": [
     "mo_dau",
-    "anh_bia",
-    "chinh_sang",
+    "mot_cho_sang",
+    "mot_khoang",
     "gop_y"
    ],
    "nen": "mat"
@@ -439,12 +417,11 @@
    "do_": "bao nhiêu phần video có nội dung OPPO, mốc đẹp là 8 trên 10",
    "lam": "Chọn một chủ đề rồi giữ. Cứ 10 video thì 8 video đúng chủ đề, 2 video về con người bạn. Nhớ gắn hashtag khu vực.",
    "the": [
-    "chu_buoc",
-    "truoc_sau",
-    "phong_to",
+    "dung_y",
     "soat"
    ],
    "chung": [
+    "dung_y",
     "soat"
    ],
    "nen": "noi"
@@ -455,20 +432,21 @@
    "ten": "Giữ chân",
    "mo": "Người ta xem hết và bấm thích.",
    "do_": "lượt thích và bình luận so với lượt xem",
-   "lam": "Mỗi video chỉ hứa một chuyện. Cắt chỗ im lặng, cứ 2 đến 4 giây đổi cảnh một lần.",
+   "lam": "Mỗi video chỉ hứa một chuyện. Các cảnh ăn khớp nhau: sáng đều, tiếng đều, câu sau nối câu trước.",
    "the": [
-    "cat_thua",
-    "phu_de",
-    "cat_nhip",
-    "tieng_dong",
+    "noi_cau",
+    "tieng_deu",
+    "noi_tay",
+    "chua_dau",
+    "giu_do",
     "rut_gon",
     "noi",
     "ke"
    ],
    "chung": [
-    "cat_thua",
-    "phu_de",
-    "cat_nhip",
+    "tieng_deu",
+    "noi_cau",
+    "chua_dau",
     "rut_gon"
    ],
    "nen": "dung"
@@ -485,7 +463,6 @@
     "giong_minh",
     "hoi_nguoc",
     "dong_khach",
-    "hai_khung",
     "phoi"
    ],
    "chung": [
@@ -672,7 +649,7 @@
    "..kykkkyk..",
    "...k...k..."
   ],
-  "cat_thua": [
+  "chua_dau": [
    ".k.......k.",
    "kyk.....kyk",
    ".kyk...kyk.",
@@ -685,7 +662,7 @@
    ".krrk.krrk.",
    "..kk...kk.."
   ],
-  "chinh_sang": [
+  "mot_cho_sang": [
    ".....k.....",
    "..k.kgk.k..",
    ".kgkkkkkgk.",
@@ -698,20 +675,7 @@
    "..k.kgk.k..",
    ".....k....."
   ],
-  "phu_de": [
-   "...........",
-   ".kkkkkkkkk.",
-   "kyyyyyyyyyk",
-   "kycccccccyk",
-   "kycccccccyk",
-   "kycccccccyk",
-   "kykkkkkkkyk",
-   "kykwwwwwkyk",
-   "kyyyyyyyyyk",
-   ".kkkkkkkkk.",
-   "..........."
-  ],
-  "anh_bia": [
+  "giu_do": [
    ".kkkkkkkkk.",
    "kwwwwwwwwwk",
    "kwccccccgwk",
@@ -724,7 +688,7 @@
    "kwwwwwwwwwk",
    ".kkkkkkkkk."
   ],
-  "chu_buoc": [
+  "noi_cau": [
    ".kk.kkkkkk.",
    "kggkwwwwwwk",
    "kggkwwwwwwk",
@@ -737,7 +701,7 @@
    ".kk.kkkk...",
    "..........."
   ],
-  "cat_nhip": [
+  "noi_tay": [
    "......kkk..",
    ".....kgggk.",
    "....kgggk..",
@@ -750,7 +714,7 @@
    "..kgk......",
    "...k......."
   ],
-  "phong_to": [
+  "mot_khoang": [
    "...kkk.....",
    "..kyyyk....",
    ".kycccyk...",
@@ -763,7 +727,7 @@
    ".......kuuk",
    "........kk."
   ],
-  "truoc_sau": [
+  "dung_y": [
    "...........",
    ".kkkkkkkkk.",
    "kyyyygyyyyk",
@@ -776,20 +740,7 @@
    ".kkkkkkkkk.",
    "..........."
   ],
-  "hai_khung": [
-   ".kkkkkkkkk.",
-   "kyyyyyyyyyk",
-   "kycccrcccyk",
-   "kycccrrccyk",
-   "kycccrcccyk",
-   "kyyyyyyyyyk",
-   "kygggttggyk",
-   "kygggssggyk",
-   "kyggxxxxgyk",
-   "kyyyyyyyyyk",
-   ".kkkkkkkkk."
-  ],
-  "tieng_dong": [
+  "tieng_deu": [
    ".....k..k..",
    "....kykkgk.",
    ".kkkyykkkgk",
@@ -1131,7 +1082,7 @@
   "man": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAJ4SURBVGiB7ZrvedowEId/uYfvvg3qDaIN7A3KCGwQj8AI3qAewRtUI6gbaIRjgvaRgDQ4FARIdi7N+4V/QnqRTidL5mm0428og6AQgkIICiEohKAQgkIICiEohKAQgkIICiEohKCQ1dUSzJgdkfulx3GEcw5ypZKcMDOMMViv1/8s83Tuejoo9tvtmx88nzTArwPcbbeHV9d6mhnDG+Gu26BtW/DZr+dFILCjRT8Msf2h76P4NFzeSXvn4L2Pz4d+gGkM5oLB2LxsYnhsug28l+hT1/Xl7LEXZpjaoGkaLEHTNLH94HHswIvSx4GY/rq5qQ/ti8Y8zRqlz/El/XGW8QkV8rMrJr0DrIQ8L0WW7pbTeyRZOgiHlanIuigCC0ZbZZyIoa7SF00ikhx6X9ljLggKISiEoBCCQgj/pzRDlbSEHbvrZ932PiQdNqF74ePjB5f2UXQ4ee+6OGMxaS8ediJ8WZzh5e+ozCwdGvewfrxY6lSc4byF9cMhjIZYx6O9niztY+OXhafiQdKJPfks1OFiPVxaukoWPhV/f2YRcOIw+vMhlj08ciLi40iIthVRDukyZCN1y7iNE9Tpkg5YF+ZMlfsIQSCywF2Be6V32OHnyw+UZpd4ArLKXeEcEBRC+OxneVWRk7zbwy/9WOyXg/PpufRWTG3QPpt80qGH98LlUp7zDt+fm6QeT4/p0ndumfPn6c6s49VZkX0VA4ZN/jwd5qCpDPANi0NQyCq55KMLYoX5pR8NZcYi4fGItiAnq1tutt97BMCZ8/tN2WOOv0982uxBUAhBIQSFEBRCUAhBIQSFEBRCUAhBIQSFEBRCUAgtLXAPfwDMKuh2pvpCCAAAAABJRU5ErkJggg==",
   "vat": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAALsSURBVGiB5ZnhcSIxDIVfNPff6oDtADq4dHApIaWkhCvhSsh1wHUAHZgO5AruRsIbSAJewxozunwzsJAR+K2QZUl5iHH9F84gOITgEIJDCA4hOITgEIJDCA4hOITgEIJDCA4hOITgEIJDCA4hOITgEIJDCF9StAAMtussm56imRlhsQTzMMumq2gRdV9CWJz3pFTY9A0PBlJSJWGeTe+YDqpqrk3fmFYHBqS0M49ea9M5PPabSyTOs+kmWn/2sEBK6fwGq7G5z+FiibiBTS/RKZknZ9t0E62pTDYmapbNhTw0mU9rrHIDm64xXSOG0YwvWuXdAYJDvl3/0RykesrZoaFPcvoA4fGJ82UsUeXWorWsjEBUkfpQgfJuaasxppAjY3sMwDDkG5GGKW+zAeJmL/KjMGbwKtcWm3wzlyL5JoYVsFrNFK0C1r+Ki/HT+0XkdfPpxqLeNxgrCKp6l8fn4s9W2IhcFlyJCn7hAWtmu1bVebbuVaIVng5zDYmMvf7wEfUwH32bvp+mbHNetAgWzz+nhYtYSFhYnIhnDQkZTfP7KcG2bmFvnI9pARbL7/YybX9D1q9WxGtnfSlxIqa18dVOnR+fEJY/7G+77Z+z/iqL1t0cjprRlJDiGqKZJMa3TsQCoDLdSfa0jROGATysEIbHT+vsdI2LRecvrqmV05i3D8oOZd3bwQLLCEHFHgs8+ZW7YmtWPlxUyJToEBDCEmhX42Mq1xezx2EL9UUm1i2nPBsMtes4qqhogMuirVVq0/bXYuvxzNLU5nC9vJ1SnvvNrac7ejtVeLm6CdCNYSOtG5I0zVVu/OrORWK8mfCkgrVOb95u8W2Ep1Ew36pHHIXvtmhB2m0vFjxvWKMNwFBxzDfybtsJk4rP/Z4Nzk/VFSkhWU0i+5TGd+vGM/ZvlFFQ2a7VpGm+6BuNvv67YQ3BIQSHEBxCcAjBIQSHEBxCcAjBIQSHEBxCcAjBIQSHEBxCcAjBIXRvAdfwD4ZGR4Dxd98xAAAAAElFTkSuQmCC",
   "ban": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAL+SURBVGiB7ZvdlaMwDIVvdHhHHeAOQgebEqbUKWGmg0wHpgNRwe6xcQgDBMxPHHSyHy8JGLgolmQL52Tt118og6AQgkIICiEohKAQgkIICiEoJBvdKztcmSe/RiNRogVgY5DnBdZS1xXE2lYpA/iygqvYRdcp2eBieCB81NJbBN/OF9wFXuUueMxy/OB3cOewGBjmiO4RqOt6heB8sE+8UoYNwu3V+p3mUjaivaYx4dyc2zs0KXpXuDGz6zb269rudsJHdB0senBQv4F0lg4wM8qPDy/cOfybx+knIi6SfH76XmzKuzMe29Ky1O2O0KeNgbk04tdYOa1oaZzQdQ9T3h2QJ5LLISzNbutlt7eJHgSFEBRCUAhBIQSFEBRCUAhBIQSFEBRCUAhBIQSFEBRCUAhBIZTiJmZ1gUYGdbxk0y3DwMUYWJFo6U6qYVd8HD5utrSYuAYJ1i4Xzg8luj4d6stb69OPROzBULT7Oaz9VV9exfZJ90Oy1Dfcg/8hLxWEtxEtO4aCFWRLC4j+9UMbb91LFPFFxZTOm8UWDvOzq3T2k00O5AXyokZduTAZaX6ZveE20e78vDg3X+oade8FZs7Gpc6mTfUdoYeRn8P1HlBXP5MGmO7Tvmhftlmusld/se7m9rUZ0LWdUi0dA0zg28gGR7yNP7qvjccyaLfts8nmGqx5a/ta0eyseJ11jlt1P9UDZrMtOMKxbv3UOWmC0JetPrO3xGLO418rOiSZbtxOKXiVaDZlGyX6i1EOJ5q7ffdm3cTpe3kaD4J/WfdFkwVaksYb627oDtxcYw7fhjeFvHK5s92ajdxY3PbzPXPP6cPTov1YIaTx2P7rQ2HzoD4xPUj9x5m5tLE7Hwxi94Rm+2AYwXnrjc1Ywj7nrMW5bJNNJQ+svAOnmOX1RfGn/dyML+7Kc6esM7pzx8UJfiKnqP8ERKyK9L9IoqnXadEfGcJKnu6iEh9Rtq/weWIaD8IGoS9xkiEohKAQgkIICiEohKAQgkIICqFXC1jDPzwdE/XzzSi6AAAAAElFTkSuQmCC",
-  "hai": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAANMSURBVGiB5Zn9caMwEMWfd/hfSgUhHdDBuYNLCS7B6YB0oBIoIdeB0wGu4JQKIlXgGwnjABYfcsTl9vKbcQbr47FZw9MiNuVLdQIzCAwhMITAEAJDMsCAG5uT0ezcI7PgB4EhBIYQGEJgSLZ0oOgc24i+NTSzJeJ1raGq6vI9z3OU+91s31qa2ZKgtdHY7/Z+skMp5TNhz327tk8CqvzoW0szu6iYkZVRyo/jdkinybe1301/+Cqa6GU6dILB6GjW0ARP9yAwhPA/+7Snc3MEL1E5fu+l1FwUdOF8UjnfbGa3NjXXt5bmpj4sfRofetLSvvSamZSBzEh5kzF56dD1IT+r15+dyUHqjdbY7feo6zr6JEVRoCpLdDVT63mM0af24x69to/bk1LqZE5xuPFunpt/WknPnD8b96cJHxBC4u4hx/vvd9ioeu08HwJ3D3d4rzUsTHK9K/doKquXJMtsy/FYJ9W7Wlx8ZbV/jLz7p9Ha8FkRbeK9lDeYnimtEnTq/GpjXNjfqfZIjugc2xWCtu3P3qxQcnjOKARgXwFzaFY892git4D4sSj4LC5gXCzMh25vCVwAb78AU3fKOCd4AKQB7n/OBk7dyqpSAZ/2AYdvLd8+oZ/nAY+2b02AQcFD0z9DpusPAbXfoji4wIeMLRChdglT1+d/NNSvZ/Rcf9Fry7X2ejpU5Un/2PtZwzK+/jXGJNOTrmDqGHWvyhOjGRjLWrhduERIM6KXz+jlo3rLfVpcvOIK3x57I4r7ximCgs5B7iPdQ0wE3nOQc57mAg7228Yh3KXjHMRowGeyGLe8wZbV8irPZzxVlWcBcQ7yklgXVciKJJ6eVW8v74urPDsRbBfZ+9FY1h4EhhAYQmAIgSEEhtBslXcLYqLKuwE53BZbVuXFneL4epioL+LZPRY4duLkUeXJtsiKqvLimK7y4omv8v5BCAwhfPegbUoxjOtlwz247XaLp+cn/wo4FlWVfn67l5dar6W3P+0xQKlK/1AQS1G4F+/l1euSMqWeC7o6vFy9KPJjhi+kl+A3Cq+RifWyUanoF4INf0OPwBACQwgMITCEwBACQwgMITCEwBACQwgMITCEwBACQwgMITCEwBACQ+irA7iFP1o+D6LiTtPtAAAAAElFTkSuQmCC",
+  "hai": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAMkSURBVGiB7ZnhcZtAEIWfdvjPpQKjDkgFUQehBErAFUTpgBKuBNIBqSB0YFxB7iogsyAwZ0AS0mHPxv5mpLFZ9Hha3e3twe5Y6AbCIAiEIBCCQAgCIQgkKIsC0tgB+Cx5bwFBIASBEARCEEhwzUlRFOGQJMP/xhgUWl+MbaUZXGNaKYU0SVsxRmuNYhRL+pgCdH7Z8L2ag+ljlvF3coJlWaGsqpcDfVg5pzlxNYptoemY/nFMYY17AUC7F1jJFppiJyJBIASBBKvO7ieEWY5PhvAGmsE5vf7cuq6R6/zl+EiFY3ohtpXmrq6KZvliaig3r8PjMrQU20KT2aVp0vwXm4Ao7lapW6irGlvr4WR6eEVx1OR53phmHXw+f44/v6UegGaSac7K058nWFisJUSI/de9kx3fek6d5uYkzbL1JesMbcPjUW9iuu2sUm4H/V1FRdEWnuF9ReRfKj7EXvXSLEMcx1su4wZxfPCql2apk4gP0Ht4Jxz9bTcwbfspyu+q63PG11xFCNjfgCm7QctrtDoA4berzAfrDDPqxbq9xXgIPP8CTDVq41iwBJQBHr5fNE5OZ5Xz1lLNGJ4vXO3xM/q8KEy2fva5MzgrWHbxuZCZ6fJ64iTD36fRCuZkecp4mPAK9mW/R1XkZ/QqoF4wzUQ8TGJXT+fdL3vKQHAcbc+XNsRryXN9Gvme9HSn1xNoXVzRkS1ZmB7nbOQjzaledEEvOqt3XZ0Oh1oxoT2+diKGD12lmBXkofHgqXqw8Vdj+/aSZ7sKwSnkCmJqblIAFa8vef39s2LpcUabcV9dnu0mG5scEmtnDXPVSNLUuZf3zl2eXTQ75nUvI7L3IAiEIBCCQAgCIYjArOzy7mC2y7sBfnowJqgrdzGJy/uelfNiUFflkB3u8u5FHxOAX9i0yzu1kt70tDNAZN9hkgRBIISPbtr6FMOy3nQTYIDHn4/I0vWlKtfHaWfrWw8LTwK4t76pXpn55yzKs15QtAuBLAKvd9HfCIJACAIhCIQgEIJACAIhCIQgEIJACAIhCIQgEIJACAIhCIQgEIJACAKh9zZwC/8AnHP2Qs9NzIcAAAAASUVORK5CYII=",
   "mam": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAWpSURBVGiB5Vk7lts2FL1GUrgjyunI0t2wTGemSzfaQZQVWDuIZgeaHSg70OyA7lJyOpdQNyXYqUvOfQBIij9J9PjYSO4ZjSjgEbx4eHgf8J0x5T+IDAoRQiFCKEQIhQihECEUIoRChFCIEAoRQiFCKEQIhQihECEUIoRChFCIEAoRQiFC/PzWA2roQZuF/cFIW8BaAxjjvqVB/hx9+ZdBaw1k/M5823K8W1LYUpvWVDCmgjXmJg6W92cZsiyHzvJFq3ATaZIjSVOVVO95RzCMsRlYR7Zz4e/TyPJCJmG/CWkLmOpwrlmt+XczLBn6STeaz1dXm811pK2FKfetlhaSnSNPwlmxlrG/njTNoTw0A8uGemNYEvfcs2IlG3a5nzZ2mrDtfb4CmuP6oeV5xi7UNG34sBsStoDm5skLJEkqTXV9hK1K+Vy0S9tlO6Px1WZyrEnS5kAbtj0Na9yvtkCSjI9W13g5bCdUr8Vmk/S+FT++uL3SkW+I07Os1teTtlXltCY7u9Xw/XonhOu6xq48oLKVdOVZjk2+QsLJkPi+oyW/MunH38cnCuD4+a+zVbLePNyK5lfYNCcaCHdsmAMEwuvDtiFMVKaSNvZRRmSb+/KGcP3yjOPTH3h5/FW++Ztgf5dceK7wGFm0AelAWGbd0xZBDU8h9Ims36Dpx09Om89PsN4UHCkrv9nuiH/quNT22Q2fOdIMzd3ZBoRN19VwH6EvyDJMC2pu1PHJSnt9PJfvatvzmSRNgclQvATe39Ycd8K/s539Xfm2s+U1Q5pZ2gRrr41cDzdGQOijC3wb6B6vHmlJd3znQCkaOHrb2jBiTSD0NZ7Aj5cwm+smWB2wnf2CHrmGh+Q7ekiaufBcHBIidS1ubb/aipsL4DXbgssLm6dZ1iR1CdEIpN3vgTH7lXbPb+inQ44xm1/cHly4uVLvQejibHkQAiwGdLFCcv8gfcfPT6OkQ7Dp5iQN6SagXEqK5sK4GbonR7y4HFwm7g2ku4FmpNy64Do0l9HnGVfeZilvjZjCIIzT5XWWfpyPfaMacaJCaetAzs429SNA89vNJkzXYoR0U5LeBBJNmZn17F0MqK5xLHduAjcPPXQPrcv7iuRebPbhz5Yw/XT4EEki/ZRb/IwOv1bTWjsd36ho0XDYZPURdT/M2woJg06SOjm61lkb7iGk2B3SHU1ni1YuLTbThD1qtnuti/xMQDDVsFPyJ+6TPmk5f/B+cCJ4DUF5bxJThM+IE5Tv5Rji1fwzKzn0adsFcsRgx3MPlvJeHNegmf21uUbts7mO1hw5i6pyJpPnWXMdeHSzvxHSPPG5oVBdunn1+X1ZpoU4Nctrw8qlUzC3yhwh7QZws5pKcM5wtR1dvi/LMhifMOW5FjMZ0/Io6aZUuuJooPECPpxfROIToxHvkWcald+EbgJtnXiRtOQeXvCitqkN1oXkM5Nnn/VTvpeCCnTHNJpzhHzU/Y4e1khiEsqdOeLMsxmahVU6STzxfpoQ+Ymt4LTtJpT5a33LCZOcqwnreeJcamZpDfH0QUg2n/ShJcxsbi6wNIoCivUWhpnnNdV4O8ANxE2J4/NjYypCMnxC7vH8OJl+OqLOWYsnkUN4oCgKVCPV/9seQM5leXrmts5xGAuD/XaHzZ4ZocV+u8Vmtz8LLj9tNmuWGtPgsW72Afa1koFP9oQT3uP9+xFZtp0sTtbg9PpFvvkbY7LeDE6v/OdX9rc17u7uYM2r3Jd9+AVf/q6csu7ubny7xXM15gzhxJ4aNC4YLIGlYiWAeP3xUJ3j+6QtXxUoD86UivVqsLo/5OsLDY2yPIhN2//li6JRSCwwQt55GDPySk671Jc5xPd6JRf/y89vTPA/825cIUIoRAiFCKEQIRQihEKEUIgQChFCIUIoRAiFCKEQIRQihEKEUIgQChFCfW8CS/AvKycZuAIgkEIAAAAASUVORK5CYII=",
   "giay": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAI4SURBVGiB7ZrhjdpAEIVfRvz3dODtgBJMB+cOcAdxB0cHgQpiOjg6gA64DtYdzFaQaE2CTtHFwjbH3uP4JMACbD+Pnt6OvfvN+/0vkCEgRECIgBABIQJCBIQICBEQIiBEQIiAkFnvr4Z06BjRBqhzyLIctyaEFub9f4X32iOF4EvOS+lpASECQgSECO4up//h0L7Cxyi6Ms45FPn84v/ff6WLfD6oIh+FgBABIQJCBITMUkWeGxhzX6vSxSPyxkNpDwEhAkJmqbs8NyL67r/SxSPyxkNpDwEhAkJmt4g8N6Gj+5qVLiZEXgih+8yyDBSVDiFA60X3akPLZQ9VRbmuOURnWYZVWXcP6r03bA5bjko/Py3hVLun+6tmffb4p7dHU68Bi/Mi02xyU9HzPEe1qDqbHL3H9rDjyOkfy++x0J1N6mgTBI7BpTnbBKg2Kw7RRT5HuSi77f1xj93rgWMY/7l8Pm2oompWPL1HU61gZnBQbHcboG2BC0bMQb3HtXlyDr6supEyRko4vpx/i9/Fy3lv1jZdpUNA2L+ckuTvJPyfVDkJNag/Qt9phZOJDnbsnbTveCP+7eKCdJX2w24mTsItsWgbuC4jti3xQs36RcclDB9CGNksReHme9JD0a25MFx/shPRpxP27o+8KUfuO6xNOzblja2AEAEhkuKkdn6jqrRO2vthj4tRkFZaldEeyifaTn3/KB6VHoSO93XiyFM+0RYrbWyV1nHF/gQjohu8R3LRYyzyG5Z+ox7PsTdZAAAAAElFTkSuQmCC",
   "ao": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAALISURBVGiB5ZoLkeMwDIb/1RSAIRiCIQSCIQRCIARCIARCGKwhGIIh6BDcjZz0pq+kSZtHNf1mup1pV9JvR1Lktj8phb9QBkEhBIUQFEJQCEEhBIUQFEJQCEEhBIUQFEJQCEEhBIUQvkm0GR57274sWgKWXYs2xsXBDZDtxN7sIVqCJGa4pkZICXXXDcLnhTcwaEPMdmIvfsTfUvE/c49bfcAOdegAcxGGAWsNKlfAOzcsjW+WyuhiRBMDUuLr3GBGXXiUhQdf2b0rmvt0iCmNJ2OOx7DWwhpZoskiZCeT2InhhK2zFq0vZyX7pGixl8sogvei9SUKayf3fDSnZafqEFC2DfakbJscd6pOHu4053Ro7vNvL7ivk9ZXV+XzULS8LwVTdVJsOB4GGu9zgfN4ehg0IXyGYMGg13Mj6Eq0VHtuW/M6z/Ywhl3m6UIsXTG7X24Ng7OeW+5ES+IXVm4Sx1NY97AQ70TLHpefkCLc6+C5fbq/HR+PH9ExenM5WrifiP9QtFySQ7sIn7sGlu30wyKQsdTY9RbDGPzxomYwMU9Lzy6uxHZlhd+yWq0lMjj7E7+X4vu44zFO4w776g0povElnO2b/J8pg2eLMff9S/zJOCvCY4qoQjfaNZ6K7mMYhLLOYid3l4HCObip4mVGG8KoH3ldxJ/j4VXRZ2fP4SxYhn0eBn5jDaxc8v+YPOjLlXs33uofIcQuIOUh580j9zs7vRTn/eZTIq3tkGMER0mR7Tit7ZB3OO2c1nboKp+fs25WINpedYvtICiEoBCCQggKISiEoBCCQggKISiE8NWi+dlRC+Bn/7Pr7GH672NsPkGPCGNMf/1xxMAkUuVgOolZJ9aX5/SOEBRCUAhBIQSFEBRyWm7CqAq/Ssvli7+b/ArhkyAohKAQgkIICiEohKAQgkIICiEohKAQgkIICiEohI4W8Ar/AOa6D1a+KLw6AAAAAElFTkSuQmCC",
@@ -1142,9 +1093,24 @@
   "tainghe": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAALBSURBVGiB5Zn9kZswEMXfvcn/3g6sDtxCSkpKSgcp4dyB6QA6WFeQzC5gYx/GfEjO7eU348NYYvUQT1qJe6vr9z8IBhEQIiBEQIiAEAEhAkIEhAgIERAiIERAiIAQASECQgSECAgRECIgRECIgBABIQJCBIQICBGQbyWCyuC7fkbRYsJUoKZOWrk6JlvVi0V0841stIfgvRbU9i0lmJza1V8/dq52Gyl5Pat/+yyW87buBaT1rH0UKQn2+/2lpKoal+tPoDseDtfypmlQ19br4r2+xkBcK9gw0UPB6ARq7X3vx6Fgw+rbdUYbR8qL7gV7Y52HP+DmxXQ5+hsvLFo1Dc98cD2o2Fl6ohz6IG72nn7eK+ZpG3Q+h6Tk58+RQqL9MT4eNM35jGNV+WwxMJCfH6vKyyeCd/Ezi76de3uuv53eTxAI0p2P7VwgXj523XT8EvO0AOe+BweDa7SitGVeX16QEVtj3Lc0ZpVH9tGJyPftZBJtgZKcLgPfEgMkeUGbKNp6NiePOXdn3j4qmuZ8SUhuI639vL9eS2RE8ybkMPilFXEpFZM3jqrdTlvXb9pvpS+sPNUjt+iPgjOj84XPHIiFBRseXzKJdg8vy1hrkW6cbBft9nvs1azsdrM6m7O8PJXMcnLu2tvu6Y2ZYDHyNTe2LGXNWptiQ4Elgv48/sL33z/8WAIWiVrkxcGCjChIgNzu855htqiaBof9HpPL6DHUNsa2x3xxT5vQJCsEz+Srzh76Ch2L2nsq2ldeL8ri2HXt5VgwFTPnPdZOrgWT6vRozoVaOzkWTF04X6QXRS1+1k1A57VSwnXZdmvR+2kPXB/bxXq/z1szSM/dH3sNPNMS216qm8ctY+Wwuaxb+a7/T8Crl9n/QUb8fBABIQJCBIQICBEQIiBEQIiAEAEhAkIEhAgIERAiIERA+K8FrOEvZ6gAao0iEpkAAAAASUVORK5CYII=",
   "bang": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAJYSURBVGiB7ZntsaIwFIbf+w7/TQdiBUsHSwmUYAmWcEuwBEugBEpICdkOYgW7E0VGvaAB4se74zOjIx/Gh+Mhnhy/nGv+QgxCEEIQQhBCEEIQQhBCEEIQQhBCEEIQQhBCEEIQQhBCEEIQQhBCEEKQ7HqHOXt+Dzz8Lemg+r2tUTfN4eTXY1CVJb431YVN1i+ciNnX7Tufc/GvU9/DwKCo1oed1XqNsn09lcIssFzMlQZWqxVgDGy96xLlKqePOw/Cfl6YwrvNTOkFTgP4/3D2eASLLmJx7LF/rbT94+CcG/WePM9RLPPB45/06CNE7PfyF1KmxyfSfXxyWjmnM7wB+zuSM6RP5apPntP5nXl54uxh0Lj68IirtU1PFZyOqEjXNlRYx2jV1qEqhivAINvYHcqiQLEso3J6nzI9fCt8nhJBame3qIrNVcwNrGtgfTNbanJ6OO9R2+1gDodjzrsuFcJ2n/AjyPp2Omfb/L1NOCc3tpV/Hhy66WJ5trBs7UEIQghCCEIIkl1umtPif3anJfRRxi5ohzFD0v7QggodHbvdze7nbVBjk6L8MMfW2HkQO2nftp4C8b28Wxdm7ly3n9zL69pilxoRUfYOzk7/2c6LEjAx5ejPevGHdCy+if/VHMKUx2/2ObPHyOZL6nEmSXtnJ31YqnFGS3ubRnjOeOOkwx3h00ojjDdyahy1GveuacdPvP5zDUyYTR4hnRfT7vYYxiyEx0X6Lf48gmbBRAhCCEIIQghCCEIIQghCCEIIQghCCEIIQghCCEIIQghCCEIIwlcLTOEfHfHSiaFVAmUAAAAASUVORK5CYII=",
   "anh": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAH8SURBVGiB7drhbdpAAIbhN5/yH4/gDcgG6QbNBh2BjMAIsEFGcDcgG1w3uBGOCVqdg5MgAsQ2xfe1eSQiOCPy5nTmLMJNVde/MSMMCUPCkDAkDAlDwpAwJAwJQ8KQMCQM3R4OJVKiGFXV/jwdvXxcslgsKMV6vWa5Wv2Ty+PFr+2WEKdbJ3d1xXw26xd9uJLKIQwJQ5rqF9eE9jbEyTX9N1RE7mnY7s6YORueeSBRlzvT9++Cs3w/j/Vx1eiasBfcyWN9lsqVZ7oaeGzC6EjNjMMNK4/lY8Wu6Wce9sLz/TxW9LtHouYnj9TE9nGfGZ4sujMktvO1I16LMCT+v+gKq+gENGH1wVZRaHR6DU5swhPFR6dd8NvjRHPlcI0JPgz/zBqvRp8LGhv8djzRxHPhFZvYEOJmVLguEfz6vBTZnAhvwoqYAiFtRoXrUsGd2IY3e0EJeNqduJ0x4bpkcCfPZhee/4jmyGsMDT9+lZeGBb8Pb2L+MPPlEvSYHJ6vUu/qb7tpGjHT7YuNdC546IyrlC069Agv6oIpfDK8qOj9cKPoLjzG4BXNmfeRYqNP+Yq+FmHo9vihvAVP+Q/F1D/6x/x7eyuRMCQMCUPCkDAkDAlDN4dfRTb8kgpUuyeWSxgShoQhYUgYEoaEIWFIGBKGhCFhSBgShjR1wBB/AAPBwq6AXTM0AAAAAElFTkSuQmCC",
-  "can": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAHTSURBVGiB7diNbcIwEAXgxxMD3AgewSNkhIzAaB2BERjBI3iE26CVQ2lJFX6SOD9P6oeQ0pqkz1eTMxxSTp8QQwgiBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIeg47uWG7fj40Mkz3L17rs3MELpn6H4+vPPJ5ZzT/US3Y0Ab4uvQuwl8Yy+WR1kSzwO/MRuzupP2p6FtcP06Rq5r925Nlscqt7y/4UYHvruOVyz3qFveo8CeMnLO3bEFQ4hx8FwrS2Xd0MOB0/kCz79j5bhMIp7agSt4lWUyqyPmlHuBb8o/JF8SlsI5J/v3kng0oX3uPRyb4JyTy5tuytimoUMTJ41tvjVtTk2vquU4lt9Vur1V2JoOMENsG6yJEEQIOta4SE4Jnsr9z2EhLPomrBI6fVx6e5LSwq9tvLluSxfA2RUe3L7uuo37w7H8ZGyu/zYu08bNBNt4PLUIMfyELxVu9tPG7eFe9FrV15W1Sh9uR1V6TvWsYuXHhS6PCX/cKn+FMLoj9oNv8GUNZrfxN6q3QI8hBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIYgQRAji1gGm+AIgSJOjqRD5lgAAAABJRU5ErkJggg=="
+  "can": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAHTSURBVGiB7diNbcIwEAXgxxMD3AgewSNkhIzAaB2BERjBI3iE26CVQ2lJFX6SOD9P6oeQ0pqkz1eTMxxSTp8QQwgiBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIeg47uWG7fj40Mkz3L17rs3MELpn6H4+vPPJ5ZzT/US3Y0Ab4uvQuwl8Yy+WR1kSzwO/MRuzupP2p6FtcP06Rq5r925Nlscqt7y/4UYHvruOVyz3qFveo8CeMnLO3bEFQ4hx8FwrS2Xd0MOB0/kCz79j5bhMIp7agSt4lWUyqyPmlHuBb8o/JF8SlsI5J/v3kng0oX3uPRyb4JyTy5tuytimoUMTJ41tvjVtTk2vquU4lt9Vur1V2JoOMENsG6yJEEQIOta4SE4Jnsr9z2EhLPomrBI6fVx6e5LSwq9tvLluSxfA2RUe3L7uuo37w7H8ZGyu/zYu08bNBNt4PLUIMfyELxVu9tPG7eFe9FrV15W1Sh9uR1V6TvWsYuXHhS6PCX/cKn+FMLoj9oNv8GUNZrfxN6q3QI8hBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIYgQRAgiBBGCCEGEIEIQIYgQRAji1gGm+AIgSJOjqRD5lgAAAABJRU5ErkJggg==",
+  "mon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAALiSURBVGiB7ZnveZswEMZf35Pv1gbWBtEGZgOTCUImCJmg3qDOBHUnqLMB3YBsIG9wmaB9TvyJGzeOMJhwffr7YBDo7Jfj1SHhmffFLyiDoBCCQggKISiEoBCCQggKISiEoBCCQggKISiEoBCCQggKISiEoBCCQq6G/kJz8FnB4KmKNjAoywJlUYC9BzNgDGCshUsSOJcMJn82yMKWgd1mA+99EHp0mgFrLdI8//MmfJpoBrbrdbVTY52DMRbMHr4sDzobZNLXfKJoscR2sw52EM02cUizrLmWVttuu4UvynBA7JLl615W6VU9yrKEL32b3TTLg5RGTrOfZnk4L0h/iesD9Rp4u13r4STP3s0eg8P5EGdQxfXwyNmig1/FFgBckkbFuLqfxEn86KLlNkvWpDK4+tZ/hHWuLYWNrcYVXWe5qcUxWGtbOzXxF3y4mKMWc+Vg0xbmSI8aU8UyB18fjwIeoORJqeo52juROPFbD3t4HldwkyT53bPtceA7k1Yjn+Ui5Lj4s84I73Yd+mTBSVwU7/apjrvxZnmnYDAWy+Vre7s963tOe3pgP5skwXx127Zffj69ZvcQybx4ewqLgPmB4NBerlpLdWE00Ua8DGC/f8b3h7uwPVf4OKKNwbz2chHm3WXYNnQVPopoU09XhSSvZnyyPaSL8IuLlifffHHdtheLa9x++Ra2bxHhMfPsSa3GX/b7qCnrqHX68eHmL3MUxv3XH9Vu5CRqUplG5Bx71EzfNxl9h7DWVJdpP8FMP77xdJKmuF6u2rZUjpiBSNoqx7Q87eOXX6StckxKNKvMtI8XfXFPy2r9+e4mql8sowxE00GQLnt04L/osSAo5Cq243Ava9IP+/yTmZ6dfFkj79Qir35Q0hSw5sxMS+CJNz0XIXEnBXf4d2vYh8NpeKiBOPQfxf1QORAJCiEohKAQgkIICiEohKAQgkIICiEohKAQgkIICiEohKAQ+mwB5/AbvY0sYv5puGgAAAAASUVORK5CYII=",
+  "bonho": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAI9SURBVGiB7ZnhVYMwFIWv7/Q/bwPjBMYJ6AgdgQ3EDbqBjMAIjNANxAnEDcIEekKrp6eCBBKBR/1+9LQQkgt5efeF3hSH4gPCIAiEIBCCQAgCIQiEIBCCQAgCIQiEIBCCQAgCIQhk09uCGZNjzHjRRVGgLEuYnk5CwszQWmO323W2uWmrp63EbL8/u+HpRAP8PcHpfn/61fekmZGfCU7TBNvtFtx6eVgMDA7FAVmeN+PnWdYIvwyXH6KrskRVVc33PMuhY42pYDCSx6QJjyRNUFWm0aOU+j17HAUztNKI4xhzEMdxM77V8fUAfxX9NRGXdzc16jS+kZinWaJoXI8j1gCiKNBw9USiowjm4c7Nzg3Axa7Thg2nvW6IKIToY28Da5C2tqb3KlsucMTrjGmCQAgCIQiEIJCNUyvXTYBn/c2OGcrBXGrwy9uw0W87RGEyc7EfYQa76pgmCIQgEMLVlaZ17VSVhWZ8aWorsiYVTp9ZNiFKU/NuUHm+hVLM4NtQ5uKAFWzfT3ihNbSj6JUuRMeptU/Ku48/L5jOjtlYdJ3aEPgVTMtNeehOazMIXvtCjDqO10sVHQGvT+2n7p8X7IgNl9nBeDmiGuCAy3FE7e6A17QQwzui8vh/coDo7phdniOiPmWJjnMzsHFr9v8KwZv1Zg/z3r4Ix5rDIlKezx5RjXDG+feIergzrjem/3KPqEY4YxDRC3REzJYlVhXTBIEQBEIQCEEgBIEQBEIQCEEgBIEQBEIQCM0tYAyf7oumSXgEkswAAAAASUVORK5CYII=",
+  "nhan": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAMVSURBVGiB7VrRcaMwEH1h/M92gDqwStB1QDqgBJfgEpwOXIJK4DogHVDCUsHdrHBsMncxliyBlfjNJCaDhF+Wx+4+iRfb2j/IDAUyRIEMUSBDFMgQBTJEgQxRIENsbh5JlI4Fc3zSPTPs4YC+7xEbSinUTQPlEZSXuYoohA/7vTs2xoAiRpyZ0batO97t9zcTvx5pIhdhgT1abLdbDIiHEsD7+zvqpoY9Hh3xW6QyKw+RhER4JByTMtzV5Lpy/Y+IR8seIom4dC+Q6/pKLsuUV+Bb5+kTeGDAL60CBFBJK0VaBOhLGKc5A9aL9EdGuaXQSOGQn9gIIt11HY7Wzo5r6vpxSNdNjaZpZsex6CJETilIj1wSsElCupREQOE1e7VIR/zyUPyM4vJVwfHttZVSwQVnE4PwsZX050mg79CYGlSWy5PuuT/VaY9JLL/IzdVltYI8Tpmva1v0bTc7XBkNrc1lbrWSps8aNfPhJnV/43Q/adfAM4gUSPtM5GCHfzdpXSn0rIKyh67C+pIo8qi3BuXWLwsMd/Sq0TQd2/Rew8+oiHyr3YpssZaxW5EtVlK7lcpiJbVbqSxWUruVymJN8bRbS7mcjfeMp90Kw9NufU+7xdM/HtRuySlNUmhYSiW0Odms6YBHs1uaCI1W552sDgy5Lxy6SrWE3TLE51tBBJhJ1eyc26KgDJrMbgnVXlTxn6CS+4ecpjD0nbsjrYdfTG63ht9vX090PBm1JtR6B2YREH2Sz/TZlWNaxG4p4yI6L+ORqlD+p+M6sR3P0AJ2q9re/zIAXT4UeAmPOABKR21XlzG2VYRoL+/Gh1HbnNsSQlVFi/aC6x4DoONEe9nFmjJOtBdeYRqiaHuWtPQH8gJJ+UDa3lw9ywxjalhr8ev1FbtdE76POMFYJMIx++KVe4/paNG6zaA4UKRg97JuwolIT7s26eQi5dqd167BZ2x8bqmOuNzVg10fkdX6NOe5qE7BM9eNNOdImjLcc+FA1quRpjsexix3t4o1v5xzk0fGkUamkWb/Kc9Ih4ADnsX15RGQQf4CW/Ej4+gO+sgAAAAASUVORK5CYII=",
+  "coc": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAKYSURBVGiB5ZjtcaNADIbfaPIfdeAtgRIoISW4hJRACS4hJaSELYHrYNOBqOBuFkwOGBbzsYRV/Mx4PDYMfpCFVqsX5+xfKIOgEIJCCAohKISgEIJCCAohKISgEIJCCAohKITwtNIS6ZyfkmYwLiaflWI2zSutSGcZmHn6mPjDjOzC0aK9W1rkbhKSZqCu/TkZ0kmPTraTn4o0Ajd0irT3vOeqBP775p6yDHX91UT9fGn2Pneh4Dn3mxKHWOySZpjHqZFdUNd1QiWvS+eHRhItNSLktAwjPkVdN9GOGenX/eXuT/vOgXInLnz8rPRoUmNG6HHqrOeJG6Yf5nXRWT4DQst0BGRlzi+S9sLl9Q1HUX58rsr9VdXjiGhLaGF6zpzuiF+9vuEVl39ZMlT3F7y5eA3PGOcccmYUxsAwP5RfHukm9w6oINwuQFYE1jrkxuA9z2fF08ppBipxKK2dDc/50gKYkaKD4KOqguLnS0NQFm8o82LwrXUOTpKV9kizBrz3xdmLT0c7EekWX0H6qWIDW7SkpMWLGzMoWFMLZlLSnn6kfdcw1ZMkJ41REk89i+lJy/Bj8g9iV6M72jab05ZmAFWvx/E5PdUNJyVdiQwiXQTGw4lIc7MZuFX2/1cCFGa6cdo194gDo7Sfgwh72jY11erBw4evq9XXmfY0gUj3ECzqp8+XlrasNTuXPPbO5TAEt8KPJ9oFe8k+8fyc3jDxS0R6Hb9bmg+a5fGG6y6S9vk23nzGwvjV8KhI5355OoB8w3VX5fS1txWKwXXj9RaNxcZUru3Gtkw8+b553fPPbZJufnzzT2L3HHPzinjgAPXJ63RKEBRCUAhBIQSFEBRCUAhBIQSFEBRCUAhBIQSFEBRCUAidLbCFf/I/w1oRMTlSAAAAAElFTkSuQmCC",
+  "ly": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAKmSURBVGiB5ZnhcdswDIVfcPkvbCBtEG9gj5ANuoJH6EjtBsoG8gb0BtAE7VGUEtuRIxGk6KL57hRfzhb4DD0CJP3kXPsHxiAYhGAQgkEIBiEYhGAQgkEIBiEYhGAQgkEIBqGHjCr+8n/YkOiuA44/geMxfAEzotlnmcdXK6I9u2b0yr8uunMhw17rbqcKQY+xBgI2RHOyNTzPKIlzHzqVWS6f6W6yhiSJjsu07mkGvNjJGk0T/r+Mx1uIFqB+2SOFszsO6vj1FVW9B+qL905vq4UXs0f/9ntMp6A6HJJiRU7EHkClG6ltx0wyUNczcdcTl+m42FdIG/zMc1mOjEtFNJ9OYVIMXfCQHHe96KlUKegHa4x+3s9NZomqHkUmonTt8MozWdZAJeo0T4v+e1UjMu5TzFEvg+G4QeciR2EG+xbO/EnfrmE04iARyqPXHowKn4deQLxng2l5Jl4sCtHhad524bnPLSHKXWKUaP8I+SIxO2Y09Xymfp3O6wRV/kHIthOxmiuyt1cE1Rj3vz/3eNbctNaHS57ncqL7UAlW+PCe5925h3uvKH0B0V5zjA2/0MQL72+yR/TCnfR5dzjZRbNPjAydMXTm+31sjV95SHTcYklfPbQzKFOceHt8dOR1zPUeSVvtKjzt7VGH7rjwyU5kuO4R1h3+mKzERFy5xvnqS8kUp9RRr3Jrmy1OtOiYde9W8UgxSpYCwjfxyiyYFCf4ue5Xi86W6WKi+4RTmwxxvkmmWbdeyBnnm2T6nUpdsWW8v6xoud6Va+ChhUvZTKe28irh3uRftzbepOQUHaT+eLk90dfFKWIPpRWzxYk6Nb0eEYa2W7n3iQpMHosRDEIwCMEgBIMQDEIwCMEgBIMQDEIwCMEgBIMQDEIwCMEg9GgBGv4CT6K5jpMJXvgAAAAASUVORK5CYII=",
+  "hoa": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAMWSURBVGiB5VrRlaMwDJzo5f9UgkugBEqghJRwJWwJW8KWQAkuwSW4BHVw92Rgl8smGIxJotv5yiOKPYzlkQw5hSh/YAwEgyAYBMEgCAZBMAiCQRAMgmAQBIMgGATBIAgGQTCI8yGj8uyzvDppEbAPQIwjWwacg7QNwPM72YdTlX5a+fgA9v5K5gkCaVtAycur5HSIC4QVPHwfdAVegTQD3C8R/gpkjeNXIJ3UW7vmUkXt3aRZxg23LhpD/D78IJ/mr4/CDJ7sLQtJ8Xt9/Lzbhxu3LT1iBNLGLffxdT6d9eFZaCvAdB/KKwLic4S2+TjV8eHR+i4j4YHHADde56UJtvk41fLhpPCO77HBx6mKD/NM4XtwY1wFH6caPsxKaAUfdnV83KRPUy4g+WpGRomrWg+kuOWRxvn2Kr3Gh4WTtS0ijnGLmHx/L2kBpGvzame8WNZ4tc5Tzaf17tX8l0bUm/uYKT5xjON1WSacxl+h8vaTi5bxEGY2OC7nlnazcd9+L80RZfwafFUt+359w9R1/yp6eMN0Y6KSflp2ttT/p0/X8PGtPny80hv7aWi8hvOzn3vE/GZkAB9qHCyqd8rrrmnROrXSZ+R0xsc5ERZ4jolwusbPfiymhUW91rlPH58yXZXtVd0bJLmQeTnpW4dT5nRs8s6jj345bQVw+V61HmkfPfrg0xLrWVwnb1wD59znDeQ0dLoqeLDS08pqjgYJCCGAA+PSXvI/FqBru9KpyzbivVzUG3jv3xGXGmcZCJeqXKx0ysV71VsbvbukGZe2K87lXaRTHju3rOg8ll2K17yv8Xy6uLhMqbC0ylo42mZdY/+Q4qIKps204hReG7sqYsPN6Bb13qc8pCJqvr51vxFiQIwx5flUqo/CucooMqjepGOTPqv0qQAdBao+4rEi/+CTyzNwBv86doYDxj+9Xdrq/4AUrZaO4aIMrysq41zaiK/di0eMf64+onq3CJzPvbJ4xY14YJEkGATBIAgGQTAIgkEQDIJgEASDIBgEwSAIBkEwCIJBEAyCYBAEgyAYBD2bQAn+Au/TL/6dAjBmAAAAAElFTkSuQmCC",
+  "meo": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAMFSURBVGiB5ZmNcdswDIVfcB0AI3CDagRlA43gEbJBkw08gkfwBtEI7AbqBswE7YH+UyVKIkWqNtzvLuecSZHPIAAS1EvXtb+hDIJCCAohKISgEIJCCAohKISgEIJCCAohKISgEIJCCAohKISgEIJCCAohPLdoBmy7jQor4/JGlu4sYI8oij2ext3OPRhwDmiPgEMeDudxXJKVM3zaAfZwnnDN4+70/MpfTtlLmyrcuWwX+4ZcRICpAVMt9+0s0OUHc75oL6aNyyxcZLZCogsKiuHZN5cnE80R3sEFPShb9KHtUO0tzHs7KYoB3y79pP/DuAczZ7Wn8B/4NE83uYWd0c21Jy7CS9LrCzngBM4LlznnZPNsHwbqZitLm+DXImTpBOLm+pjwuGV2RBm8tQtuAhyOt/PxrqkwG4P+ZJomOtHSDJilLAE09UmEfC4mDWNOD23m0xfL+LPwQjfn4tJctQusHM86XHrK8ztFvdwtSnATFnx461U1pfK0LKlMmEMlgueCowPacHW0fnPx/l2vq1xMHe/HIryYaFk+n7fPQvzflFDc+gyfjcHaAoHY7lGM+m3s11IFDa8VmvdrcNJdBeM83nCFqkCg935EmuiAfxWhDYw7LJQlMJNFe7/KvaGZQq4VBu4w3CV7AR8vukDpnzS+ZBeXIzrxrm01XX+eUErkFNH5JVL6PFnbuCzTPxLtupuFh/eS/v+UlLdV/A35y4eHhuJHrxF5HEe9QoEe6sqLz59ecM/s3lWqFNEuubJYDZvwVbAvFJBo6cQaLot2cExw4209UnTE3XMJXCBLVeNjbHwgRlQrWZhqnKXku2pssHjR/uGtIpLHlYwYKXTaS75CqHcjnwvdHPXrw6X267hiZu+Gl8oGk2QVASLo+4/PUZefH69e2FL7ZBGwwLpq3E+UmVHYrBK8/p2LF96Au3VZhcUdMtJo3jY+Z+3ZW1Jz37dbX1+/Rt/xbn9dkFB7LumB+AAQFEJQCEEhBIUQFEJQCEEhBIUQFEJQCEEhBIXQvQWs4Q9C1/z5EyuAegAAAABJRU5ErkJggg==",
+  "chup": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC0AAABQCAYAAACNpvyFAAAABHNCSVQICAgIfAhkiAAAAAFzUkdCAK7OHOkAAAS6SURBVGiB7Vrrdas4EP6uj/97OrA6MCWwFYQSKMEdhA7WHSzbAelAJSgdKB2MK7h7ZgT4kRDzEMTcs98JDsZ6fBpGM6ORflW2+o2VYYMVYoMVYoMVYoMVYoMVYturFNHsRMAciTQRnLWw1sJ7j7lgjEGapkjStBf5b0nbqkJVVXpPZGYRODNUIGVZImNW8qNJS2OBMKEoCqRpMuQN9gYRYK3TPqS/JEkfCqdzIjrnlHCeZ0gSA1bG8S9m1valH+kv9DuSNGujQd+WgKn7afpdlcmjHmWejnQf/E96KWzwx7rxO9DdHJfJw99MIRpYPjppIUBc3XS5ExJ0rG3v5xp7Lj9TpGw08cGkuZEUpW2n4bPLvjI+lOD1oG0PaxxZPQIVekj3tuztoPETpLtArbsn8Ewh7XYwqVqHw2S6eu49iP2NGMmLGhnwVSjQVX9W0vKqbycdgbxVXf303kn+POAZbCTk5C/qL2anLx2KdINKdINYJt/1IoJ/0rkQcKcSXcWgpOk5POIjKQ8tt4wb7ys8wvOQ7uvVOCLriaTFYpg+3gVabuIEnEj6ysOJHX7gRJjEzF0v22hZ0mKPD3wKdjlQApskkGqcYXisV3AuafvD5/pLBkz3z4VcYi5uXKXbSJQf1p+V9PcQF3j/6uMnS7ZjK14H9kKzsBbOO3iRtFxEMERITIIilTD2Um9x0o0cJSbeh+BCUdoK1Ei5/i8DcLbCPymwlwcMnFvdXjhgklWHIK9ObaqMOiyCPP+rdO1YTpkESwsvt0KHBseqgPNXsuriQIBrRsYy0BKnrFg+yrPe9cq5fQXnnNZf2E4TSluOT7RTqN+lTrOQduwnJ9i999rOYqStqMXUtR9RaGcZ0gTH0/SxQWiHlpG0v7YYE+AntDOIdHAIcUjzBEu9HbwkjLnxQuPM9SDSQtifwm5XDPBIAQx343NscQ3En5qfpkv0NisoHmnZSS2KOLb5OxiTIBrpIOT5JU30Q8stUaMslW1i0glbWTvLxN3GauhUFHh5ebl59vr6ire3NxwLiZ+fijSjKiscDgf9dj6f2192u50OxBiDrN77fgqTl2V5S/jj/KHqwOz1+qgHcDgctNyTSJqRZ9lFwpry8KBmZUKEMxnsTII8z1FVZRRpT5M0BynqbbsOrPPVyk3SCQ5nW8J4izxNNa0wNRcSfaMoJCTv7DrJB+OYJThmqaYWKutgnYcfkWyfRpqA9493HPaH1sx9SfoGDEO4GUBYxYRVY3gTTckAiitpQllW+Pv1oJZCY21NOiZBrx8KkHUAedp4wyazKttidQkJh3W7KeSmKIb1kMn1/v6u9/vdXiVO4pInryNR747JUBgpPJrkWoQoj9QG//v2pt9E4nolclxteuvXoJp8pIkYTpSdTic9oiZ6Kbqam1sdjYVO0m1meUDsoPFGfY5PvycGp/zxObuh6FQPqreGw6p53CVm7SbfN7ekkyRpzZgc8MuybNTcupzni4df3x2vl/5ET6eFl4zymCMR27YE6cshWacB0FgYIuRJPNKPrUd9rPJi+IeD9RL3sKLVOD3Xjm1/+DWS5ohtLUaaIkp70QwTrzMtRiuVNK+RNK0wa8o/vhofiOnr8ID/AJGQF8UWtU/iAAAAAElFTkSuQmCC"
  },
- "anh_quay": [],
+ "anh_quay": [
+  "cps",
+  "dmx",
+  "fpt",
+  "rieng",
+  "tgdd",
+  "viettel"
+ ],
  "y": [
   {
    "ma": "tim-anh",
@@ -1335,7 +1301,8 @@
      "giay": 6,
      "lam": "Quay ly nước đặt trên bàn, nhìn bình thường.",
      "noi": "Cùng một ly nước này, mình chụp ba kiểu. Bạn xem kiểu nào đẹp nhất nhé.",
-     "chu": "Cùng một ly nước"
+     "chu": "Cùng một ly nước",
+     "ve": "ly"
     },
     {
      "goc": "anh",
@@ -1397,9 +1364,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 9,
+     "giay": 7,
      "lam": "Hai tay cầm hai máy, giơ ngang ngực.",
-     "noi": "Tay này là máy mình dùng [mấy] năm nay. Tay này là máy mới trên quầy. Mình đặt cạnh nhau cho bạn xem khác gì.",
+     "noi": "Tay này là máy mình dùng [mấy] năm. Tay này là máy mới trên quầy. Khác nhau tới đâu nhỉ?",
      "chu": "Cũ và mới"
     },
     {
@@ -1418,9 +1385,9 @@
     },
     {
      "goc": "mat",
-     "giay": 10,
+     "giay": 9,
      "lam": "Hạ máy xuống, nói thật.",
-     "noi": "Nói thật, máy cũ của mình vẫn dùng tốt thì mình vẫn dùng. Khi nào ngày nào cũng thấy bực vì nó, lúc đó hãy nghĩ tới đổi máy.",
+     "noi": "Khác thật, nhưng máy cũ vẫn dùng tốt thì mình vẫn dùng. Khi nào ngày nào cũng thấy bực vì nó, lúc đó hãy nghĩ tới đổi máy.",
      "chu": ""
     }
    ],
@@ -1455,30 +1422,30 @@
    "canh": [
     {
      "goc": "hai",
-     "giay": 7,
+     "giay": 6,
      "lam": "Hai máy cùng loại, khác màu, đặt cạnh nhau.",
-     "noi": "Hai chiếc này giống hệt nhau, chỉ khác mỗi màu. Mà mỗi màu lại hợp một kiểu người.",
+     "noi": "Hai chiếc này giống hệt nhau, chỉ khác màu. Vậy mà nhiều người đứng chọn rất lâu.",
      "chu": "Bạn là màu nào?"
     },
     {
      "goc": "can",
-     "giay": 8,
+     "giay": 9,
      "lam": "Nghiêng chậm máy thứ nhất cho bắt sáng.",
-     "noi": "Màu này, [tên màu], nhìn nhẹ nhàng. Bạn nào thích đồ đơn giản, mặc gì cũng muốn hợp thì chọn màu này.",
+     "noi": "Chiếc này màu [tên màu], nhìn nhẹ nhàng. Bạn nào thích đồ đơn giản, mặc gì cũng muốn hợp thì hay nghiêng về chiếc này.",
      "chu": "Nhẹ nhàng"
     },
     {
      "goc": "can",
-     "giay": 8,
+     "giay": 7,
      "lam": "Nghiêng chậm máy thứ hai.",
-     "noi": "Còn màu này, [tên màu], nghiêng ra ánh sáng là thấy khác ngay. Lấy máy ra khỏi túi là có người hỏi.",
+     "noi": "Còn chiếc này màu [tên màu]. Để yên thì bình thường, nhưng nghiêng ra ánh sáng là thấy khác ngay.",
      "chu": "Nổi bật"
     },
     {
      "goc": "hai",
      "giay": 6,
      "lam": "Đẩy hai máy lại gần ống kính.",
-     "noi": "Giờ không nghĩ nhiều, đếm tới ba là chọn. Một, hai, ba. Trái hay phải?",
+     "noi": "Mẹo chọn nhanh: đừng nghĩ, đếm tới ba rồi chỉ tay. Một, hai, ba. Trái hay phải?",
      "chu": "Trái hay phải?"
     }
    ],
@@ -1513,9 +1480,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 7,
      "lam": "Cầm máy, làm mặt ngạc nhiên.",
-     "noi": "Chiều nào máy cũng hết pin? Bạn xem mình có dính ba thói quen này không.",
+     "noi": "\"Em ơi, sao máy chị chiều nào cũng hết pin?\" Khoan thay pin, xem ba thói quen này đã.",
      "chu": "3 thói quen"
     },
     {
@@ -1534,16 +1501,16 @@
     },
     {
      "goc": "di",
-     "giay": 7,
+     "giay": 9,
      "lam": "Quay chỗ nắng gắt ngoài cửa shop.",
-     "noi": "Ba, để máy ngoài nắng, trong cốp xe. Máy nóng thì pin tụt nhanh, mà về lâu dài cũng hại pin.",
+     "noi": "Thứ ba thì ít ai ngờ: để máy ngoài nắng, trong cốp xe. Máy nóng thì pin tụt nhanh, mà về lâu dài cũng hại pin.",
      "chu": "3"
     },
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 9,
      "lam": "Nhìn ống kính.",
-     "noi": "Bạn sửa một thứ trước thôi, dùng thử một ngày rồi xem có khác không. Khác thì quay lại kể mình nghe nhé.",
+     "noi": "Đừng sửa cả ba một lúc. Sửa một thứ thôi, dùng thử một ngày là biết máy mình mắc cái nào. Bạn dính mấy thói quen?",
      "chu": ""
     }
    ],
@@ -1782,9 +1749,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Đứng ở chỗ ồn, nói to.",
-     "noi": "Ồn thế này mà gọi điện thì bên kia có nghe được không? Mình thử luôn cho bạn xem.",
+     "noi": "Ồn thế này mà gọi điện, bên kia có nghe được không? Mình thử luôn.",
      "chu": "Thử luôn"
     },
     {
@@ -1796,16 +1763,16 @@
     },
     {
      "goc": "doi",
-     "giay": 10,
+     "giay": 11,
      "lam": "Gọi cho đồng nghiệp đứng trong shop.",
-     "noi": "Bạn: Alo, em đang đứng ở chợ này, chị nghe em nói rõ không?\nĐồng nghiệp: Nghe rồi, em nói tiếp đi.\nBạn: Em đọc ba số nhé: bảy, hai, chín.",
+     "noi": "Bạn: Alo, em đang đứng ở [chợ] này, chị nghe em nói rõ không?\nĐồng nghiệp: Nghe rồi, em nói tiếp đi.\nBạn: Em đọc ba số, chị nhớ nhé: bảy, hai, chín.",
      "chu": "Đang gọi"
     },
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 11,
      "lam": "Đồng nghiệp kể lại đúng những gì nghe được.",
-     "noi": "Đồng nghiệp: Chị nghe được số bảy với số chín, còn số ở giữa thì hơi nhỏ. Chỗ em ồn thật đấy.",
+     "noi": "Đồng nghiệp: Chị nghe được [số bảy với số chín, số ở giữa hơi nhỏ].\nBạn: Nghe sao nói vậy, mình không sửa gì. Chỗ bạn hay gọi có ồn bằng đây không?",
      "chu": "Nghe sao nói vậy"
     }
    ],
@@ -1842,9 +1809,9 @@
    "canh": [
     {
      "goc": "man",
-     "giay": 9,
+     "giay": 7,
      "lam": "Quay gần số pin lúc bắt đầu.",
-     "noi": "Nhiều bạn hỏi xem phim thì tốn pin cỡ nào. Mình xem đúng một tiếng rồi báo số thật. Bây giờ máy còn [số] phần trăm.",
+     "noi": "Xem phim một tiếng thì hết bao nhiêu pin? Mình xem thật, báo số thật. Giờ máy còn [số] phần trăm.",
      "chu": "Bắt đầu"
     },
     {
@@ -1962,23 +1929,23 @@
    "canh": [
     {
      "goc": "ban",
-     "giay": 7,
+     "giay": 6,
      "lam": "Hộp đóng, đặt giữa bàn.",
-     "noi": "Mua máy về, mở hộp ra thì có những gì? Mình xếp hết lên bàn cho bạn xem.",
+     "noi": "Trong hộp máy mới có một món, nhiều người vứt đi rồi lại đi tìm.",
      "chu": "Trong hộp có gì?"
     },
     {
      "goc": "ban",
      "giay": 10,
      "lam": "Lấy từng món ra, xếp ngay ngắn, gọi tên từng món.",
-     "noi": "Đầu tiên là máy. Tiếp theo là [dây sạc]. Rồi tới [củ sạc]. Đây là [ốp]. Còn đây là que chọc sim với giấy hướng dẫn, đừng vứt nhé.",
+     "noi": "Xem có phải món này không nhé. Đây là máy. Đây là [dây sạc]. Đây là [củ sạc]. Còn đây là [ốp]. Mấy món này thì không ai vứt cả.",
      "chu": "Tên từng món"
     },
     {
      "goc": "ban",
-     "giay": 8,
-     "lam": "Giữ yên khi mọi thứ đã xếp đủ.",
-     "noi": "Đủ hết rồi đấy. Mua ở đâu cũng vậy, bạn cứ mở ra kiểm từng món ngay tại quầy, thiếu gì thì hỏi luôn.",
+     "giay": 9,
+     "lam": "Cầm que chọc sim lên cho thấy rõ.",
+     "noi": "Là que chọc sim này, bé tí, nằm trong miếng bìa. Tới hôm đổi sim mới nhớ ra. Mở hộp xong, bạn cất nó vào một chỗ nhé.",
      "chu": "Đủ rồi"
     }
    ],
@@ -2011,30 +1978,30 @@
    "canh": [
     {
      "goc": "ban",
-     "giay": 7,
+     "giay": 6,
      "lam": "Xếp máy, ốp, miếng dán lên bàn.",
-     "noi": "Máy mới về, việc đầu tiên là lên đồ cho em nó. Mình có máy, có ốp, có miếng dán.",
+     "noi": "Máy đẹp thế này, đeo ốp vào thì còn gì là đẹp? Mình cũng từng nghĩ vậy.",
      "chu": "Lên đồ"
     },
     {
      "goc": "can",
      "giay": 9,
      "lam": "Lau màn hình, dán từ từ, đẩy hết bọt.",
-     "noi": "Lau màn hình thật kỹ, hết bụi rồi mới đặt miếng dán xuống. Dán từ trên xuống, chỗ nào có bọt thì đẩy nhẹ ra mép.",
+     "noi": "Nhưng máy hay nằm chung túi với chìa khoá. Nên mình lau màn hình thật sạch, đặt miếng dán xuống, có bọt thì đẩy nhẹ ra mép.",
      "chu": "Dán màn hình"
     },
     {
      "goc": "can",
-     "giay": 8,
+     "giay": 10,
      "lam": "Ướm hai kiểu ốp, rồi lắp một cái.",
-     "noi": "Giờ tới ốp. Ốp này trong, khoe được màu máy. Ốp này dày, lỡ rơi cũng đỡ lo. Mình chọn cái này.",
+     "noi": "Tới ốp. Cái trong này vẫn nhìn thấy màu máy. Cái dày này thì lúc rơi đỡ lo hơn. Mình chọn [cái trong], vì [mình thích khoe màu máy].",
      "chu": "Chọn ốp"
     },
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 7,
      "lam": "Xoay máy đã xong cho xem.",
-     "noi": "Xong, ra đường được rồi. Trông khác hẳn lúc mới mở hộp.",
+     "noi": "Đây, xong rồi. Vẫn thấy màu máy, mà bỏ vào túi đỡ lo xước. Là bạn thì bạn chọn cái nào?",
      "chu": ""
     }
    ],
@@ -2069,36 +2036,40 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Bạn bán hàng online? Khoan hỏi máy nào đắt nhất, xem ba thứ này trước đã.",
+     "noi": "Bán hàng online nên mua máy nào? Khoan mang tiền, bạn mang món hàng ra đây trước.",
      "chu": "Bán online"
     },
     {
      "goc": "vat",
+     "giay": 10,
+     "lam": "Đặt món hàng lên quầy, đưa máy lại gần rồi chụp.",
+     "noi": "Mình chụp gần món hàng. Khách mua online không sờ được, họ chỉ nhìn ảnh. Nên phóng to lên phải thấy rõ đường chỉ, đọc được chữ trên nhãn.",
+     "chu": "1. Chụp gần",
+     "ve": "mon"
+    },
+    {
+     "goc": "tay",
+     "giay": 10,
+     "lam": "Mở phần bộ nhớ trên máy mẫu, chỉ vào chỗ còn trống.",
+     "noi": "Ảnh đẹp rồi, nhưng chứa ở đâu? Ngày nào cũng chụp, cũng quay thì máy đầy rất nhanh. Bạn mở phần bộ nhớ ra, xem còn trống bao nhiêu.",
+     "chu": "2. Chỗ chứa",
+     "ve": "bonho"
+    },
+    {
+     "goc": "tay",
      "giay": 9,
-     "lam": "Chụp gần một món đồ nhỏ.",
-     "noi": "Một, chụp gần. Bạn mang luôn món hàng của mình tới chụp thử, phóng to lên xem có rõ đường chỉ, rõ chữ trên nhãn không.",
-     "chu": "1. Chụp gần"
-    },
-    {
-     "goc": "tay",
-     "giay": 7,
-     "lam": "Mở phần bộ nhớ, chỉ vào chỗ trống.",
-     "noi": "Hai, chỗ chứa. Ngày nào cũng quay, cũng chụp thì đầy máy nhanh lắm, nên hỏi kỹ phần bộ nhớ.",
-     "chu": "2. Chỗ chứa"
-    },
-    {
-     "goc": "tay",
-     "giay": 6,
      "lam": "Cầm máy bằng một tay, nhắn thử một câu.",
-     "noi": "Ba, cầm vừa tay. Cả ngày trả lời khách bằng một tay, máy nặng quá là mỏi.",
-     "chu": "3. Cầm vừa tay"
+     "noi": "Giờ cầm một tay, nhắn thử: dạ còn hàng chị ơi. Câu này ngày nào bạn cũng gõ, nên máy phải vừa tay, gõ không mỏi.",
+     "chu": "3. Cầm vừa tay",
+     "ve": "nhan"
     },
     {
      "goc": "mat",
-     "giay": 7,
-     "lam": "Cười.",
-     "noi": "Xem đủ ba thứ rồi hẵng tính tiếp. Bạn cứ mang hàng ra quầy, mình chụp thử cùng bạn.",
-     "chu": ""
+     "giay": 11,
+     "lam": "Cầm món hàng lên, nhìn ống kính.",
+     "noi": "Ảnh rõ, đủ chỗ chứa, cầm vừa tay. Được cả ba thì mới là máy hợp để bán hàng. Bạn đang bán món gì, viết xuống đây, mình chỉ cách chụp món đó.",
+     "chu": "",
+     "ve": "mon"
     }
    ],
    "hoi": "Bạn đang bán món gì?",
@@ -2134,30 +2105,30 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 7,
      "lam": "Nói như đang nói với ba mẹ.",
-     "noi": "Con sắp đi học xa, ba mẹ hay hỏi mình máy nào xịn nhất. Mình thì hỏi lại hai câu này trước.",
+     "noi": "Con sắp đi học xa, mua máy nào xịn nhất? Ba mẹ hỏi vậy thì mình hỏi lại hai câu.",
      "chu": "Con đi học xa"
     },
     {
      "goc": "mat",
-     "giay": 9,
+     "giay": 8,
      "lam": "Giơ một ngón tay.",
-     "noi": "Câu một: con dùng nhiều nhất vào việc gì? Học và gọi về nhà thì khác, hay chụp ảnh thì khác, chơi game lại khác nữa.",
+     "noi": "Câu một: con dùng nhiều nhất vào việc gì? Học, chụp ảnh hay chơi game, mỗi việc hợp với một chiếc khác nhau.",
      "chu": "1. Dùng làm gì"
     },
     {
      "goc": "tay",
-     "giay": 10,
+     "giay": 11,
      "lam": "Cho thấy máy mẫu đang mở bài học.",
-     "noi": "Câu hai: con đã cầm thử chưa? Ba mẹ cứ dẫn con ra, để con tự bấm, tự mở bài học trên máy xem chữ có vừa mắt không.",
+     "noi": "Câu hai: con đã cầm thử chưa? Ba mẹ là người mua, nhưng con mới là người cầm mỗi ngày. Để con tự mở một bài học lên, xem chữ có vừa mắt không.",
      "chu": "2. Cho con thử"
     },
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 11,
      "lam": "Nhìn ống kính.",
-     "noi": "Trả lời xong hai câu đó thì mới tính tới tiền. Chọn máy con dùng được lâu, đừng chọn máy để khoe.",
+     "noi": "Trả lời được hai câu đó thì chọn nhanh lắm, mà chưa chắc đã cần chiếc xịn nhất. Nhà ai có con sắp đi học xa, bạn gửi cho họ xem nhé.",
      "chu": ""
     }
    ],
@@ -2193,37 +2164,38 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Đặt tay lên máy như ngăn lại.",
-     "noi": "Mình bán điện thoại, mà mình khuyên thật: máy chậm thì khoan đổi. Làm ba việc này trước đã.",
+     "noi": "\"Máy chậm quá, chắc phải đổi máy mới.\" Mình bán máy, mà mình bảo: khoan đã.",
      "chu": "Khoan đổi máy"
     },
     {
      "goc": "tay",
-     "giay": 6,
+     "giay": 8,
      "lam": "Tắt máy rồi mở lại.",
-     "noi": "Một, tắt hẳn máy rồi mở lại. Nhiều người cả mấy tháng không tắt máy lần nào.",
+     "noi": "Việc đầu tiên: tắt hẳn máy rồi mở lại. Nghe đơn giản, nhưng nhiều người cả mấy tháng chưa tắt máy lần nào.",
      "chu": "1. Mở lại máy"
     },
     {
      "goc": "tay",
-     "giay": 9,
+     "giay": 10,
      "lam": "Mở phần bộ nhớ, xoá thử một app không dùng.",
-     "noi": "Hai, vào phần bộ nhớ, xem app nào to mà lâu rồi không mở thì xoá đi. Nhớ lưu lại ảnh với dữ liệu quan trọng trước.",
-     "chu": "2. Xoá bớt"
+     "noi": "Vẫn chậm thì vào phần bộ nhớ, xem app nào to mà lâu rồi không mở thì xoá đi. Nhớ lưu lại ảnh với dữ liệu quan trọng trước.",
+     "chu": "2. Xoá bớt",
+     "ve": "bonho"
     },
     {
      "goc": "tay",
      "giay": 7,
      "lam": "Mở phần cập nhật phần mềm.",
-     "noi": "Ba, vào cài đặt, tìm phần cập nhật phần mềm. Có bản mới thì cắm sạc, bật wifi rồi cập nhật.",
+     "noi": "Rồi vào cài đặt, tìm phần cập nhật phần mềm. Có bản mới thì cắm sạc, bật wifi rồi cập nhật.",
      "chu": "3. Cập nhật"
     },
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 8,
      "lam": "Cười.",
-     "noi": "Làm đủ ba việc mà vẫn chậm thì mang ra quầy, mình xem giúp. Xem thôi, không bắt mua đâu.",
+     "noi": "Làm đủ ba việc mà vẫn chậm, lúc đó hãy mang ra quầy, mình xem giúp. Xem thôi, chưa cần mua gì đâu.",
      "chu": ""
     }
    ],
@@ -2775,23 +2747,23 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 4,
+     "giay": 5,
      "lam": "Đứng ở quầy, vẫy tay.",
-     "noi": "Chào bạn, mình bán điện thoại ở [tên shop].",
+     "noi": "Ngày nào mình cũng đứng đây chào khách. Hôm nay mình chào riêng bạn.",
      "chu": "Chào bạn"
     },
     {
      "goc": "mat",
-     "giay": 8,
-     "lam": "Nói tên gọi ở nhà và tên khu vực.",
-     "noi": "Cứ gọi mình là [tên gọi]. Mình người [quê], đi làm cách nhà có [số] cây số, ngày nào cũng đứng ở quầy này.",
+     "giay": 11,
+     "lam": "Nói tên gọi, quê và việc bạn hay làm nhất.",
+     "noi": "Mình là [tên gọi], người [quê]. Nhà cách đây [số] cây số. Mình bán điện thoại, nhưng việc mình làm nhiều nhất trong ngày lại là [chỉ các cô các bác bấm máy].",
      "chu": "Mình là…"
     },
     {
      "goc": "mat",
-     "giay": 10,
+     "giay": 11,
      "lam": "Nói một điều bạn thích ngoài công việc.",
-     "noi": "Ngoài giờ làm mình mê [nấu ăn], mà nấu thì hay cháy. Từ nay ở kênh này mình chỉ mẹo dùng máy và kể chuyện ở quầy, bạn ghé chơi nhé.",
+     "noi": "Ngoài giờ thì mình mê [nấu ăn], mà nấu [hay cháy]. Kênh này mình sẽ chỉ mẹo dùng máy và kể chuyện ở quầy. Còn bạn, bạn đang xem từ đâu đấy?",
      "chu": "Ngoài giờ làm"
     }
    ],
@@ -2823,30 +2795,30 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Theo dõi kênh mình thì bạn được gì? Có ba thứ.",
+     "noi": "Mình bán điện thoại, nhưng câu mình nghe nhiều nhất lại không phải hỏi giá.",
      "chu": "Kênh này có gì"
     },
     {
      "goc": "tay",
-     "giay": 7,
+     "giay": 11,
      "lam": "Bấm một mẹo nhỏ trên máy.",
-     "noi": "Một là mẹo dùng máy. Mẹo nào cũng ngắn, xem xong cầm máy lên làm theo được ngay.",
+     "noi": "Mà là: em ơi, [sao máy cô cứ báo đầy]? Việc này bấm vài chỗ là xong. Nên mình quay lại từng mẹo ngắn, bạn cầm máy lên làm theo được luôn.",
      "chu": "1. Mẹo"
     },
     {
      "goc": "di",
-     "giay": 7,
+     "giay": 10,
      "lam": "Lia quanh quầy.",
-     "noi": "Hai là chuyện ở quầy. Ngày nào mình cũng gặp mấy chục người, chuyện vui nhiều lắm, mình kể cho nghe.",
+     "noi": "Xong việc thì khách hay ngồi kể chuyện. [Hôm qua có bác vào hỏi đường, rồi ngồi chơi nửa tiếng.] Những chuyện vui như thế mình cũng kể ở đây.",
      "chu": "2. Chuyện ở quầy"
     },
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 9,
      "lam": "Chỉ xuống phần bình luận.",
-     "noi": "Ba là hỏi đáp. Bạn để câu hỏi ở dưới, mình làm thử trên máy rồi quay video trả lời đúng câu đó.",
+     "noi": "Còn video tiếp theo thì để bạn chọn. Bạn đang vướng gì với chiếc máy của mình, viết xuống đây, mình làm thử rồi quay trả lời.",
      "chu": "3. Hỏi đáp"
     }
    ],
@@ -2881,21 +2853,21 @@
      "goc": "mat",
      "giay": 5,
      "lam": "Ngồi, nói chậm.",
-     "noi": "Mình từng rất ngại máy quay. Nói thật là bây giờ vẫn còn ngại.",
+     "noi": "Mình rất ngại máy quay. Nói thật là bây giờ vẫn còn ngại.",
      "chu": "Vẫn còn ngại"
     },
     {
      "goc": "mat",
-     "giay": 10,
+     "giay": 11,
      "lam": "Kể lý do thật của bạn.",
-     "noi": "Nhưng có hôm một cô khách bảo mình: nhờ em chỉ mà tối qua cô gọi được cho con, nhìn thấy mặt cháu rồi. Mình nhớ mãi câu đó.",
+     "noi": "Nhưng có một hôm, [một cô khách quay lại chỉ để nói: nhờ em chỉ mà tối qua cô gọi được cho con, nhìn thấy mặt cháu rồi]. Mình nhớ mãi câu đó.",
      "chu": "Vì một câu nói"
     },
     {
      "goc": "mat",
      "giay": 9,
      "lam": "Cười.",
-     "noi": "Ở quầy thì mỗi lần mình chỉ được một người. Nên mình quay lại, để chỉ được nhiều người hơn. Có gì chưa hay bạn góp ý nhé.",
+     "noi": "Đứng ở quầy, mỗi lần mình chỉ được cho một người. Quay lại thế này thì ai cần cũng xem được. Nên ngại thì ngại, mình vẫn làm.",
      "chu": ""
     }
    ],
@@ -2989,37 +2961,37 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 5,
      "lam": "Giơ ba ngón tay.",
-     "noi": "Mình nói ba điều về mình, trong đó có một điều mình bịa. Bạn đoán xem.",
+     "noi": "Ba điều về mình, có một điều mình bịa. Bạn đoán xem điều nào.",
      "chu": "Đoán xem"
     },
     {
      "goc": "mat",
      "giay": 7,
      "lam": "Giơ một ngón.",
-     "noi": "Một, mình bán điện thoại mà từng làm rơi điện thoại của chính mình ba lần trong một tuần.",
+     "noi": "Một, mình bán điện thoại mà từng [làm rơi điện thoại của chính mình ba lần trong một tuần].",
      "chu": "1"
     },
     {
      "goc": "mat",
      "giay": 4,
      "lam": "Giơ hai ngón.",
-     "noi": "Hai, mình biết gói bánh chưng, gói không cần khuôn.",
+     "noi": "Hai, mình biết [gói bánh chưng không cần khuôn].",
      "chu": "2"
     },
     {
      "goc": "mat",
      "giay": 5,
      "lam": "Giơ ba ngón.",
-     "noi": "Ba, từ lúc đi làm tới giờ mình chưa đi muộn một ngày nào.",
+     "noi": "Ba, từ lúc đi làm tới giờ mình [chưa đi muộn một ngày nào].",
      "chu": "3"
     },
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 8,
      "lam": "Nhún vai, cười.",
-     "noi": "Đoán đi nhé, số một, số hai hay số ba? Tối nay mình vào bình luận nói đáp án.",
+     "noi": "Nhìn mặt mình mà đoán nhé. Số một, số hai hay số ba? Tối nay mình vào bình luận nói đáp án.",
      "chu": "Điều nào bịa?"
     }
    ],
@@ -3048,30 +3020,31 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 5,
+     "giay": 6,
      "lam": "Lia chậm từ trái sang phải.",
-     "noi": "Đây là chỗ mình đứng cả ngày. Mình dẫn bạn đi một vòng.",
+     "noi": "Quầy mình có một món không bán, mà thiếu nó là mình chịu. Bạn đoán xem.",
      "chu": "Quầy của mình"
     },
     {
      "goc": "can",
-     "giay": 6,
+     "giay": 7,
      "lam": "Quay gần chiếc máy khách hay cầm nhất.",
-     "noi": "Chiếc này được cầm thử nhiều nhất. Ngày nào cũng phải lau không biết bao nhiêu lần.",
+     "noi": "Không phải chiếc này. Chiếc này khách cầm thử nhiều nhất, ngày nào mình cũng lau mấy lần.",
      "chu": "Hay được cầm nhất"
     },
     {
      "goc": "vat",
      "giay": 7,
      "lam": "Quay cốc nước hoặc món đồ riêng của bạn.",
-     "noi": "Còn cái cốc này là của mình. Nói nhiều khát lắm, không có nó là mình mất tiếng trước giờ trưa.",
-     "chu": "Vật bất ly thân"
+     "noi": "Mà là [cái cốc này]. Đứng nói cả ngày, [không có nó là mất tiếng trước giờ trưa].",
+     "chu": "Vật bất ly thân",
+     "ve": "coc"
     },
     {
      "goc": "khach",
-     "giay": 7,
+     "giay": 8,
      "lam": "Quay lại từ phía khách đứng.",
-     "noi": "Bạn đứng ở đây, còn mình đứng bên kia. Bạn ghé thì gọi một tiếng, mình nhìn thấy ngay.",
+     "noi": "Bạn ghé thì đứng ở đây, mình đứng bên kia. Cứ hỏi [cái cốc đâu] là mình biết ngay bạn đã xem video này.",
      "chu": ""
     }
    ],
@@ -3165,7 +3138,8 @@
      "giay": 10,
      "lam": "Làm luôn mẹo đầu tiên, việc bạn thạo nhất.",
      "noi": "Mẹo ngày một: trước khi chụp, bạn chạm vào mặt người trên màn hình. Máy lấy nét đúng chỗ đó, mặt cũng sáng lên. Chạm xong rồi hãy bấm chụp.",
-     "chu": "Ngày 1"
+     "chu": "Ngày 1",
+     "ve": "chup"
     },
     {
      "goc": "mat",
@@ -3202,23 +3176,23 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 6,
      "lam": "Đặt tay lên bàn, nghiêng người lại gần.",
-     "noi": "Có những chuyện về điện thoại bạn ngại hỏi ở cửa hàng, sợ người ta cười. Hỏi mình đi, mình không cười.",
+     "noi": "Có câu nào về điện thoại mà bạn ngại, không dám hỏi ở cửa hàng không?",
      "chu": "Hỏi đi, đừng ngại"
     },
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 9,
      "lam": "Kể một câu khách từng ngại hỏi.",
-     "noi": "Hôm trước có cô ghé tai mình hỏi nhỏ: con ơi, tắt cái tiếng tách lúc chụp ảnh ở chỗ nào?",
+     "noi": "Có người ghé tai mình hỏi nhỏ: [con ơi, tắt cái tiếng tách lúc chụp ảnh ở chỗ nào]? Hỏi xong còn nhìn quanh, sợ người ta cười.",
      "chu": "Câu này hay gặp"
     },
     {
      "goc": "tay",
-     "giay": 9,
+     "giay": 12,
      "lam": "Làm cho xem câu trả lời.",
-     "noi": "Câu này nhiều người hỏi lắm cô ạ. Mở máy ảnh, vào phần cài đặt, tìm mục âm thanh chụp rồi tắt đi. Thế là xong.",
+     "noi": "Mà câu này nhiều người không biết lắm. Mở máy ảnh, vào phần cài đặt, tìm mục âm thanh chụp rồi tắt đi. Thế là xong. Còn câu của bạn, cứ viết xuống, mình không cười đâu.",
      "chu": "Ở đây"
     }
    ],
@@ -3252,30 +3226,30 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Nói nhỏ với ống kính.",
-     "noi": "Mình đi hỏi xem đồng nghiệp nghĩ gì về mình. Hồi hộp quá.",
+     "noi": "Mình đi hỏi đồng nghiệp: em là người thế nào? Hỏi xong hơi hối hận.",
      "chu": "Hỏi thử"
     },
     {
      "goc": "doi",
      "giay": 8,
      "lam": "Hỏi người thứ nhất, để họ nói tự nhiên.",
-     "noi": "Bạn: Nói thật đi, em là người thế nào?\nNgười 1: Chăm. Mà nói hơi nhiều.\nBạn: Nói nhiều là sao ạ?",
+     "noi": "Bạn: Nói thật đi, em là người thế nào?\nNgười 1: [Chăm. Mà nói hơi nhiều.]\nBạn: [Nói nhiều là sao ạ?]",
      "chu": "Người 1"
     },
     {
      "goc": "doi",
      "giay": 7,
      "lam": "Hỏi người thứ hai.",
-     "noi": "Bạn: Thế tật xấu của em là gì?\nNgười 2: Hay mượn bút của chị xong quên trả.",
+     "noi": "Bạn: Thế tật xấu của em là gì?\nNgười 2: [Hay mượn bút của chị xong quên trả.]",
      "chu": "Người 2"
     },
     {
      "goc": "mat",
      "giay": 5,
      "lam": "Quay lại, làm mặt dỗi rồi cười.",
-     "noi": "Thôi, lần sau mình không hỏi nữa. Mình đi trả bút đây.",
+     "noi": "Thôi, lần sau mình không hỏi nữa. [Mình đi trả bút đây.]",
      "chu": ""
     }
    ],
@@ -3306,9 +3280,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Bạn thấy video mình có mười lăm giây thôi đúng không? Đây là những thứ bạn không thấy.",
+     "noi": "Bạn thấy video mình có mười lăm giây. Còn đây là những đoạn bạn không thấy.",
      "chu": "Hậu trường"
     },
     {
@@ -3327,9 +3301,9 @@
     },
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 10,
      "lam": "Nói một câu thật.",
-     "noi": "Lần thứ mười hai mới được đấy. Nên nếu bạn quay hỏng thì cứ quay lại, ai cũng thế cả.",
+     "noi": "Lần thứ [mười hai] mới được đấy. Mình từng nghĩ chỉ có mình quay hỏng nhiều thế, hoá ra ai cũng vậy. Nên bạn hỏng thì cứ quay lại thôi.",
      "chu": "Lần thứ 12"
     }
    ],
@@ -3419,21 +3393,21 @@
      "goc": "di",
      "giay": 9,
      "lam": "Quay chỗ người khách đó từng đứng.",
-     "noi": "Hôm đó bác đứng đúng chỗ này, tay cầm chiếc máy cũ, màn hình nứt hết rồi. Bác đứng một lúc lâu mới dám hỏi.",
+     "noi": "[Hôm đó bác đứng đúng chỗ này, tay cầm chiếc máy cũ, màn hình nứt hết rồi. Bác đứng một lúc lâu mới dám hỏi.]",
      "chu": "Bác đứng ở đây"
     },
     {
      "goc": "mat",
-     "giay": 11,
+     "giay": 9,
      "lam": "Kể đoạn quan trọng nhất.",
-     "noi": "Bác không mua máy. Bác hỏi có lấy được ảnh trong này ra không, vì ảnh bà nhà bác nằm hết trong đó. Mình với anh kỹ thuật ngồi làm cả buổi chiều.",
+     "noi": "[Nhưng bác không hỏi mua máy. Bác hỏi có lấy được ảnh trong này ra không, vì ảnh bà nhà bác nằm hết trong đó.]",
      "chu": "Bác nhờ một việc"
     },
     {
      "goc": "mat",
      "giay": 9,
      "lam": "Dừng một nhịp rồi nói.",
-     "noi": "Lúc ảnh hiện lên, bác không nói gì, chỉ gật đầu. Từ hôm đó, ai nhờ mình việc gì về ảnh, mình cũng cố làm cho bằng được.",
+     "noi": "[Lúc ảnh hiện lên, bác không nói gì, chỉ gật đầu.] Từ hôm đó, ai nhờ mình việc gì về ảnh, mình cũng cố làm cho bằng được.",
      "chu": ""
     }
    ],
@@ -3477,16 +3451,16 @@
     },
     {
      "goc": "mat",
-     "giay": 9,
+     "giay": 7,
      "lam": "Kể lúc đó đã lúng túng thế nào.",
-     "noi": "Lúc đó mình nói một hơi, nói hết những gì học được mấy hôm trước. Cô khách chưa kịp hỏi câu nào, mà mình cũng quên luôn thở.",
+     "noi": "[Mình nói một hơi, nói hết những gì học được mấy hôm trước. Cô khách chưa kịp hỏi câu nào.]",
      "chu": "Nói một hơi"
     },
     {
      "goc": "mat",
      "giay": 10,
      "lam": "Kể khách đã làm gì.",
-     "noi": "Cô ấy cười, bảo: từ từ thôi cháu, cô mua mà. Tới giờ, gặp bạn nào mới vào làm, mình cũng nói lại đúng câu đó: từ từ thôi.",
+     "noi": "[Nhưng cô chỉ cười, bảo: từ từ thôi cháu, cô mua mà.] Tới giờ, gặp bạn nào mới vào làm, mình cũng nói lại đúng câu đó: [từ từ thôi].",
      "chu": "Cô mua mà"
     }
    ],
@@ -3523,23 +3497,23 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 5,
      "lam": "Nhìn ống kính.",
-     "noi": "Điện thoại đầu tiên của bạn là máy gì? Của mình thì mình nhớ rõ lắm.",
+     "noi": "Chiếc điện thoại đầu tiên của mình, giờ cho chắc không ai lấy.",
      "chu": "Máy đầu tiên"
     },
     {
      "goc": "mat",
-     "giay": 9,
+     "giay": 7,
      "lam": "Dùng tay tả: nhỏ cỡ nào, bấm ra sao.",
-     "noi": "Nó nhỏ bằng này, phím bấm mòn hết cả số, nhắn tin toàn bấm theo trí nhớ. Được cái pin dùng cả tuần mới phải sạc.",
+     "noi": "[Nó nhỏ bằng này, phím bấm mòn hết cả số, nhắn tin toàn bấm theo trí nhớ.]",
      "chu": "Nhỏ bằng này"
     },
     {
      "goc": "mat",
-     "giay": 9,
+     "giay": 12,
      "lam": "Kể ai đã cho hoặc bạn mua bằng tiền gì.",
-     "noi": "[Anh mình] dùng chán rồi mới cho, mà mình quý như vàng. Tối nào cũng lấy ra lau, dù chẳng có ai để nhắn tin.",
+     "noi": "Nhưng hồi đó mình quý như vàng. [Anh mình dùng chán rồi mới cho, mà tối nào mình cũng lấy ra lau, dù chẳng có ai để nhắn tin.] Máy đầu tiên của bạn là máy gì?",
      "chu": "Quý như vàng"
     }
    ],
@@ -3689,29 +3663,29 @@
      "goc": "ban",
      "giay": 5,
      "lam": "Quay mâm cơm từ trên xuống.",
-     "noi": "Cơm nhà mình hôm nay có gì? Bạn vào ăn cùng cho vui.",
+     "noi": "Trong mâm cơm nhà mình có một món, không ai được gắp trước mình.",
      "chu": "Cơm nhà",
      "ve": "mam"
     },
     {
      "goc": "vat",
      "giay": 7,
-     "lam": "Quay gần món chính, còn bốc khói.",
-     "noi": "Món này là [tên món], mẹ mình làm từ sáng. Còn nóng lắm, khói bốc lên đây này.",
+     "lam": "Quay gần một món khác, còn bốc khói.",
+     "noi": "Không phải món này. Món này là [tên món], [mẹ mình] nấu, còn nóng, khói bốc lên đây.",
      "chu": "Món của mẹ"
     },
     {
      "goc": "vat",
      "giay": 6,
      "lam": "Quay gần món bạn thích nhất.",
-     "noi": "Còn món này là món ruột của mình. Mình gắp trước, không ai được tranh.",
+     "noi": "Là món này, [tên món]. Mình mê từ [hồi bé], nên cả nhà nhường. Chắc là nhường.",
      "chu": "Món ruột"
     },
     {
      "goc": "ban",
      "giay": 6,
      "lam": "Quay lại mâm cơm lúc đã ăn xong.",
-     "noi": "Xong, sạch bong. Giờ tới câu hỏi khó nhất trong ngày: hôm nay ai rửa bát?",
+     "noi": "Xong, sạch bong. Giờ tới câu khó nhất trong ngày: hôm nay ai rửa bát?",
      "chu": "Ai rửa bát?",
      "ve": "mam"
     }
@@ -3745,31 +3719,31 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 5,
+     "giay": 7,
      "lam": "Quay cổng chợ buổi sáng.",
-     "noi": "Chợ quê mình đây, mới sáu giờ sáng mà đã đông thế này rồi.",
+     "noi": "Chợ quê mình có một món, tới muộn là hết. Mới [sáu] giờ sáng mà đông thế này rồi.",
      "chu": "Chợ quê",
      "ve": "duong"
     },
     {
      "goc": "vat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Quay gần một món chỉ ở đây có.",
-     "noi": "Món này là [tên món], nơi khác ít thấy lắm. Ở đây thì sáng nào cũng có, tám giờ là hết.",
+     "noi": "Đây, [tên món]. Nơi khác ít thấy lắm, mà ở đây [tám giờ là hết].",
      "chu": "Đặc sản"
     },
     {
      "goc": "vat",
      "giay": 7,
      "lam": "Quay gần quà sáng của bạn.",
-     "noi": "Còn đây là bữa sáng của mình, [tên món], ăn từ hồi đi học tới giờ không chán.",
+     "noi": "Mình thì sáng nào cũng ghé hàng này ăn [tên món], ăn từ [hồi đi học] tới giờ không chán.",
      "chu": "Quà sáng"
     },
     {
      "goc": "di",
-     "giay": 7,
+     "giay": 8,
      "lam": "Đi ra, quay lại nhìn chợ.",
-     "noi": "Mua xong rồi, mình đi làm đây. Bạn về đây chơi thì nhớ dậy sớm đi chợ nhé.",
+     "noi": "Giờ mình đi làm đây. Bạn về chơi thì nhớ dậy sớm nhé, ngủ dậy muộn là chỉ còn xem video này thôi.",
      "chu": "Rồi đi làm",
      "ve": "duong"
     }
@@ -3866,7 +3840,8 @@
      "giay": 5,
      "lam": "Quay cốc cà phê hoặc ly trà buổi sáng.",
      "noi": "Hôm nay mình nghỉ. Kế hoạch là không làm gì cả.",
-     "chu": "Ngày nghỉ"
+     "chu": "Ngày nghỉ",
+     "ve": "coc"
     },
     {
      "goc": "di",
@@ -3889,7 +3864,8 @@
      "giay": 8,
      "lam": "Quay màn hình có tin nhắn hỏi việc (tự soạn).",
      "noi": "Vừa ngồi xuống thì có tin nhắn: em ơi, máy này chụp đêm có đẹp không? Thôi thì trả lời luôn, cũng vui.",
-     "chu": "Vẫn có người hỏi"
+     "chu": "Vẫn có người hỏi",
+     "ve": "nhan"
     }
    ],
    "hoi": "Ngày nghỉ bạn làm gì?",
@@ -3942,9 +3918,9 @@
     },
     {
      "goc": "di",
-     "giay": 11,
+     "giay": 12,
      "lam": "Quay con đường về nhà.",
-     "noi": "Hôm nay không bán được nhiều. Nhưng có một bác ngồi kể chuyện cháu mình, kể xong cảm ơn vì mình chịu nghe. Thế là cũng được một ngày rồi. Mình về đây.",
+     "noi": "Hôm nay [không bán được nhiều]. Nhưng [có một bác ngồi kể chuyện cháu mình, kể xong còn cảm ơn vì mình chịu nghe]. Thế là đủ vui rồi. Mình về đây, còn bạn đã tan làm chưa?",
      "chu": "Về thôi"
     }
    ],
@@ -3984,23 +3960,23 @@
     },
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 9,
      "lam": "Giơ một ngón.",
-     "noi": "Một, người ta hỏi đi hỏi lại không phải vì khó tính, mà vì lo. Số tiền đó họ để dành lâu rồi.",
+     "noi": "Một, người ta hỏi đi hỏi lại không phải vì khó tính, mà vì lo. Có khi đó là số tiền họ để dành lâu rồi.",
      "chu": "1. Đừng vội"
     },
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 8,
      "lam": "Giơ hai ngón.",
-     "noi": "Hai, không biết thì nói không biết, rồi đi hỏi cho đúng. Khách không giận, khách còn tin hơn.",
+     "noi": "Hai, không biết thì nói không biết, rồi đi hỏi cho đúng. Mình cứ sợ khách giận, hoá ra khách lại tin hơn.",
      "chu": "2. Nói thật"
     },
     {
      "goc": "mat",
      "giay": 9,
      "lam": "Giơ ba ngón.",
-     "noi": "Ba, người hôm nay không mua vẫn cần một lời chào tử tế. Có người nửa năm sau mới quay lại, mà quay lại tìm đúng mình.",
+     "noi": "Ba, người hôm nay không mua vẫn cần một lời chào tử tế. [Có người nửa năm sau mới quay lại, mà vào là tìm đúng mình.]",
      "chu": "3. Chào cho ấm"
     }
    ],
@@ -4034,31 +4010,32 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 6,
+     "giay": 5,
      "lam": "Quay một góc nhà đang dọn.",
-     "noi": "Sắp Tết rồi, nhà mình bắt đầu dọn từ góc này. Nhìn là thấy nản.",
+     "noi": "Sắp Tết rồi, góc này của nhà mình nhìn là thấy nản. Dọn thôi.",
      "chu": "Sắp Tết",
      "ve": "nha"
     },
     {
      "goc": "vat",
-     "giay": 6,
+     "giay": 8,
      "lam": "Quay gần đồ vừa mua về.",
-     "noi": "Năm nay mình mua đồ sớm: [kể hai ba món]. Mua sớm đỡ phải chen nhau.",
-     "chu": "Sắm Tết"
+     "noi": "Dọn thì mệt, nhưng mua đồ Tết thì vui. Năm nay mình mua sớm: [kể hai ba món], đỡ phải chen nhau.",
+     "chu": "Sắm Tết",
+     "ve": "mon"
     },
     {
      "goc": "vat",
-     "giay": 6,
+     "giay": 7,
      "lam": "Quay gần lá dong, mứt, hoa hoặc món nhà làm.",
-     "noi": "Còn món này năm nào cũng phải có, thiếu là mẹ bảo chưa thấy Tết: [tên món].",
+     "noi": "Còn món này năm nào cũng phải có: [tên món]. Thiếu nó là [mẹ] bảo chưa thấy Tết.",
      "chu": "Năm nào cũng có"
     },
     {
      "goc": "di",
-     "giay": 6,
+     "giay": 8,
      "lam": "Quay góc nhà đã dọn xong.",
-     "noi": "Góc này xong rồi, nhìn khác hẳn chưa? Còn cả căn nhà nữa, mai mình dọn tiếp.",
+     "noi": "Đây, vẫn góc lúc nãy, nhận ra không? Xong một góc rồi, còn cả căn nhà nữa. Nhà bạn dọn tới đâu rồi?",
      "chu": "Xong một góc",
      "ve": "nha"
     }
@@ -4318,21 +4295,21 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Cầm máy, che mắt.",
-     "noi": "Hôm nay mình can đảm mở lại video đầu tiên của mình. Mình xem cùng bạn.",
+     "noi": "Mình mở lại video đầu tiên của mình. Xem được ba giây đã muốn tắt.",
      "chu": "Can đảm lên"
     },
     {
      "goc": "ghep",
-     "giay": 10,
+     "giay": 9,
      "lam": "Chiếu video cũ của bạn phía trên, bạn xem phía dưới.",
-     "noi": "Trời ơi, sao mình nói nhanh thế? Mà mắt thì nhìn đi đâu ấy, không nhìn vào ống kính. Đây, chỗ này quên lời này, nhìn mặt là biết.",
+     "noi": "[Trời ơi, sao mình nói nhanh thế? Mà mắt thì nhìn đi đâu ấy, không nhìn vào ống kính. Đây, chỗ này quên lời, nhìn mặt là biết.]",
      "chu": "Video đầu tiên"
     },
     {
      "goc": "mat",
-     "giay": 10,
+     "giay": 9,
      "lam": "Chỉ ra một chỗ dở, một chỗ hay.",
-     "noi": "Chỗ dở là nói nhanh với không nhìn vào máy. Chỗ hay là hôm đó mình đã dám đăng. Không có video dở này thì chẳng có video hôm nay.",
+     "noi": "Chỗ dở là [nói nhanh, không nhìn vào máy]. Nhưng hôm đó mình đã dám đăng. Không có video dở này thì chẳng có video hôm nay.",
      "chu": "Dở một, hay một"
     }
    ],
@@ -4412,16 +4389,16 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 7,
      "lam": "Tả kiểu chụp đó bằng lời.",
-     "noi": "Dạo này lướt đâu cũng thấy kiểu chụp này: [tả kiểu chụp bằng một câu]. Mình thử xem ngoài đời có đẹp thế không.",
+     "noi": "Dạo này lướt đâu cũng thấy kiểu chụp này: [tả kiểu chụp bằng một câu]. Ngoài đời có đẹp thế không?",
      "chu": "Đang hot"
     },
     {
      "goc": "di",
      "giay": 7,
      "lam": "Quay lúc bạn loay hoay tìm chỗ đứng.",
-     "noi": "Hậu trường đây. Tìm được chỗ đứng, chỉnh được cái tay, chờ người ta đi qua, toát hết mồ hôi.",
+     "noi": "Hậu trường đây. Tìm chỗ đứng, chỉnh cái tay, chờ người ta đi qua, toát hết mồ hôi.",
      "chu": "Hậu trường"
     },
     {
@@ -4435,7 +4412,7 @@
      "goc": "mat",
      "giay": 9,
      "lam": "Chấm điểm thật.",
-     "noi": "Mình cho bảy điểm. Trừ ba điểm vì nắng gắt quá, mặt nhăn hết lại. Muốn đẹp thì bạn đi lúc sáng sớm hoặc gần chiều tối nhé.",
+     "noi": "Mình cho [bảy] điểm. Trừ điểm vì [nắng gắt quá, mặt nhăn hết lại]. Muốn đẹp thì bạn đi lúc sáng sớm hoặc gần chiều tối nhé.",
      "chu": "7 điểm"
     }
    ],
@@ -4674,9 +4651,9 @@
    "canh": [
     {
      "goc": "hai",
-     "giay": 9,
+     "giay": 7,
      "lam": "Để hai máy OPPO cạnh nhau.",
-     "noi": "Trước mặt mình là hai máy, [tên máy một] và [tên máy hai]. Cùng đứng một chỗ, cùng chụp một cảnh. Đố bạn đoán đúng.",
+     "noi": "Hai máy này chụp cùng một cảnh, cùng một chỗ đứng. Đố bạn đoán tấm nào của máy nào.",
      "chu": "Đoán nhé"
     },
     {
@@ -4695,9 +4672,9 @@
     },
     {
      "goc": "hai",
-     "giay": 7,
+     "giay": 10,
      "lam": "Chỉ vào từng máy, chưa nói đáp án.",
-     "noi": "Tấm A là máy bên trái hay bên phải? Ghi đáp án xuống, tối nay mình vào trả lời từng người.",
+     "noi": "Bên trái là [tên máy một], bên phải là [tên máy hai]. Tấm A là của máy nào? Ghi đáp án xuống, tối nay mình vào trả lời từng người.",
      "chu": "A hay B?"
     }
    ],
@@ -4793,7 +4770,8 @@
      "giay": 8,
      "lam": "Mở chụp đêm, giữ yên tay.",
      "noi": "Mình mở máy ảnh, chuyển sang chụp đêm. Bấm chụp xong đừng hạ tay ngay, giữ yên thêm vài giây cho máy chụp xong.",
-     "chu": "Giữ yên"
+     "chu": "Giữ yên",
+     "ve": "chup"
     },
     {
      "goc": "anh",
@@ -4851,7 +4829,8 @@
      "giay": 7,
      "lam": "Chạm vào mặt trên màn hình rồi bấm chụp.",
      "noi": "Trước khi bấm, bạn chạm vào mặt người trên màn hình. Thấy mặt sáng lên thì hãy bấm chụp.",
-     "chu": "Chạm vào mặt"
+     "chu": "Chạm vào mặt",
+     "ve": "chup"
     },
     {
      "goc": "anh",
@@ -4904,7 +4883,8 @@
      "giay": 6,
      "lam": "Quay gần tin nhắn chữ nhỏ.",
      "noi": "Ba mẹ bạn có hay đưa máy ra xa rồi nheo mắt để đọc tin nhắn không?",
-     "chu": "Chữ nhỏ quá"
+     "chu": "Chữ nhỏ quá",
+     "ve": "nhan"
     },
     {
      "goc": "tay",
@@ -4918,7 +4898,8 @@
      "giay": 9,
      "lam": "Quay lại đúng tin nhắn đó, chữ đã to.",
      "noi": "Vẫn là tin nhắn lúc nãy, giờ đọc không cần kính nữa. Tối nay về bạn làm cho ba mẹ luôn nhé, chưa tới một phút đâu.",
-     "chu": "Dễ đọc rồi"
+     "chu": "Dễ đọc rồi",
+     "ve": "nhan"
     }
    ],
    "hoi": "Ba mẹ bạn để cỡ chữ nào?",
@@ -5139,7 +5120,8 @@
      "giay": 8,
      "lam": "Bật hẹn giờ trong máy ảnh, dựng máy lên.",
      "noi": "Bạn dựng máy vào chỗ chắc, mở máy ảnh, bật hẹn giờ mười giây. Chừa sẵn một chỗ trống trong khung hình cho mình.",
-     "chu": "Hẹn giờ"
+     "chu": "Hẹn giờ",
+     "ve": "chup"
     },
     {
      "goc": "doi",
@@ -5188,14 +5170,16 @@
      "giay": 6,
      "lam": "Quay con mèo hoặc con chó đang chạy.",
      "noi": "Ai nuôi mèo nuôi chó đều biết, cứ giơ máy lên là nó quay đi chỗ khác.",
-     "chu": "Không chịu yên"
+     "chu": "Không chịu yên",
+     "ve": "meo"
     },
     {
      "goc": "tay",
      "giay": 7,
      "lam": "Giữ nút chụp để máy chụp liên tục.",
      "noi": "Đừng bấm từng tấm. Bạn giữ luôn nút chụp, máy chụp liền một loạt. Nó cứ chạy, mình cứ giữ.",
-     "chu": "Chụp liên tục"
+     "chu": "Chụp liên tục",
+     "ve": "chup"
     },
     {
      "goc": "anh",
@@ -5297,7 +5281,8 @@
      "giay": 7,
      "lam": "Quay gần một tin nhắn thoại tự gửi.",
      "noi": "Mẹ hay gửi tin nhắn thoại. Máy để trên bàn, mình đứng xa thì có nghe rõ không? Thử nhé.",
-     "chu": "Nghe rõ không?"
+     "chu": "Nghe rõ không?",
+     "ve": "nhan"
     },
     {
      "goc": "tay",
@@ -5881,23 +5866,23 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Nói như khoe với mẹ.",
-     "noi": "Hôm nay có chuyện vui quá, phải kể ngay: có bác khách cũ dẫn thêm một bác nữa tới tìm mình.",
+     "noi": "Hôm nay có chuyện vui quá, phải kể ngay: khách cũ dẫn bạn tới tìm mình.",
      "chu": "Chuyện vui"
     },
     {
      "goc": "mat",
-     "giay": 10,
+     "giay": 9,
      "lam": "Kể câu khách đã nói.",
-     "noi": "Bác ấy nói với bạn: ông cứ vào đây, con bé này nó chỉ kỹ lắm, hỏi mười lần nó vẫn chỉ. Mình đứng bên cạnh mà ngượng chín cả mặt.",
+     "noi": "[Bác ấy nói với bạn: ông cứ vào đây, chỗ này chỉ kỹ lắm, hỏi mười lần vẫn chỉ. Mình đứng bên cạnh mà ngượng chín cả mặt.]",
      "chu": "Chỉ kỹ lắm"
     },
     {
      "goc": "mat",
-     "giay": 9,
+     "giay": 10,
      "lam": "Nói bạn nghĩ gì.",
-     "noi": "Hôm đó bác kia có mua hay không cũng không quan trọng nữa. Có người tin mình tới mức dẫn bạn tới, với mình thế là nhất rồi.",
+     "noi": "Người bạn đó có mua hay không thì cũng vui rồi. Có người tin mình tới mức dẫn bạn tới, mình thấy bao nhiêu lần đứng chỉ từng nút là đáng.",
      "chu": "Quý hơn bán máy"
     }
    ],
@@ -5933,23 +5918,23 @@
      "goc": "ban",
      "giay": 7,
      "lam": "Viết số 1 đến 12 lên tờ giấy.",
-     "noi": "Năm mới, mình không đặt mục tiêu to. Mình viết mười hai điều nhỏ, mỗi tháng làm một điều.",
+     "noi": "Năm mới mình không đặt mục tiêu to nữa, vì năm nào cũng quên. Mình viết mười hai điều nhỏ.",
      "chu": "12 điều",
      "ve": "giay"
     },
     {
      "goc": "ban",
-     "giay": 8,
+     "giay": 9,
      "lam": "Quay tay viết hai điều đầu.",
-     "noi": "Tháng một, ngủ trước mười một giờ. Tháng hai, về nhà ăn cơm nhiều hơn. Tháng ba, [điều của bạn]. Toàn việc nhỏ thôi.",
+     "noi": "Mỗi tháng một điều thôi. Tháng một: [ngủ trước mười một giờ]. Tháng hai: [về nhà ăn cơm nhiều hơn]. Toàn việc nhỏ, nên mới làm được.",
      "chu": "Tháng 1, tháng 2",
      "ve": "giay"
     },
     {
      "goc": "mat",
-     "giay": 10,
+     "giay": 9,
      "lam": "Giơ tờ giấy, che bớt một dòng.",
-     "noi": "Còn dòng này thì mình giữ bí mật, cuối năm làm được mới khoe. Tháng một của bạn là điều gì, viết xuống đây, cuối tháng mình nhắc cho.",
+     "noi": "Còn dòng này mình che lại, cuối năm làm được mới khoe. Tháng một của bạn là điều gì? Viết xuống đây, cuối tháng mình nhắc cho.",
      "chu": "Bí mật"
     }
    ],
@@ -5984,7 +5969,7 @@
      "goc": "di",
      "giay": 5,
      "lam": "Quay quầy lúc còn bừa.",
-     "noi": "Trước khi đón Tết thì phải qua cửa ải này đã: dọn quầy.",
+     "noi": "Mai là có không khí Tết rồi, mà quầy mình đang thế này đây.",
      "chu": "Trước khi dọn"
     },
     {
@@ -5996,16 +5981,17 @@
     },
     {
      "goc": "vat",
-     "giay": 7,
+     "giay": 8,
      "lam": "Cắm hoa hoặc đặt chậu cây nhỏ.",
-     "noi": "Thêm một cành hoa cho có không khí. Đặt ở đây hay ở kia nhỉ? Thôi ở đây.",
-     "chu": "Thêm hoa"
+     "noi": "Sạch rồi mà vẫn thấy thiếu thiếu. Thêm [một cành hoa] nhé. Đặt ở đây hay ở kia nhỉ? Thôi ở đây.",
+     "chu": "Thêm hoa",
+     "ve": "hoa"
     },
     {
      "goc": "di",
      "giay": 7,
      "lam": "Quay lại đúng góc ban đầu.",
-     "noi": "Xong rồi. Vẫn chỗ lúc nãy đấy, bạn thấy khác hẳn chưa? Ghé chơi nhé, quầy mình có Tết rồi.",
+     "noi": "Vẫn góc lúc nãy đấy, bạn thấy khác chưa? Quầy mình có Tết rồi, chỗ bạn làm trang trí chưa?",
      "chu": "Sau khi dọn"
     }
    ],
@@ -6052,7 +6038,8 @@
      "giay": 11,
      "lam": "Mở phần bộ nhớ trên máy, chỉ vào con số.",
      "noi": "Muốn biết thì vào cài đặt, tìm phần bộ nhớ. Con số to ở trên là bạn đã dùng bao nhiêu, ở dưới cho biết ảnh, video hay app chiếm nhiều nhất.",
-     "chu": "Xem ở đây"
+     "chu": "Xem ở đây",
+     "ve": "bonho"
     },
     {
      "goc": "mat",
@@ -6194,7 +6181,8 @@
      "giay": 8,
      "lam": "Quay một tin nhắn lạ do bạn tự soạn.",
      "noi": "Bạn nhận được tin nhắn thế này: tài khoản sắp bị khoá, bấm vào đường dẫn để xác nhận ngay. Bạn có bấm không?",
-     "chu": "Bấm không?"
+     "chu": "Bấm không?",
+     "ve": "nhan"
     },
     {
      "goc": "mat",
@@ -6369,7 +6357,8 @@
      "giay": 9,
      "lam": "Lật ngược máy, hạ sát đất.",
      "noi": "Giờ bạn lật ngược máy lại, cho ống kính xuống dưới, hạ sát mặt đất, rồi hơi ngửa máy lên. Người mẫu đưa một chân ra trước.",
-     "chu": "Lật ngược máy"
+     "chu": "Lật ngược máy",
+     "ve": "chup"
     },
     {
      "goc": "anh",
@@ -6411,14 +6400,16 @@
      "giay": 8,
      "lam": "Quay khóm hoa thấp.",
      "noi": "Hoa mọc thấp thế này, đứng chụp từ trên xuống thì chỉ thấy toàn đất. Mà nằm ra chụp thì bẩn hết áo.",
-     "chu": "Hoa thấp"
+     "chu": "Hoa thấp",
+     "ve": "hoa"
     },
     {
      "goc": "tay",
      "giay": 9,
      "lam": "Ngồi xuống, hạ máy ngang bông hoa.",
      "noi": "Bạn ngồi xuống, đưa máy ra ngang với bông hoa, đừng chúi máy. Rồi phóng to lên hai lần, chạm vào bông hoa để lấy nét.",
-     "chu": "Hạ máy, phóng 2x"
+     "chu": "Hạ máy, phóng 2x",
+     "ve": "chup"
     },
     {
      "goc": "anh",
@@ -6469,7 +6460,8 @@
      "giay": 8,
      "lam": "Hạ máy xuống ngang ngực, giữ thẳng.",
      "noi": "Hạ máy xuống ngang ngực người mẫu và giữ thẳng. Đừng giơ cao rồi chúi xuống, áo dài sẽ bị ngắn đi.",
-     "chu": "Ngang ngực"
+     "chu": "Ngang ngực",
+     "ve": "chup"
     },
     {
      "goc": "doi",
@@ -6635,14 +6627,16 @@
      "giay": 6,
      "lam": "Quay phần bộ nhớ gần đầy.",
      "noi": "Máy báo đầy bộ nhớ, khoan xoá ảnh của con, của nhà. Làm ba bước này trước.",
-     "chu": "Khoan xoá ảnh"
+     "chu": "Khoan xoá ảnh",
+     "ve": "bonho"
     },
     {
      "goc": "tay",
      "giay": 9,
      "lam": "Mở danh sách file lớn.",
      "noi": "Một, vào phần bộ nhớ, tìm mục tệp lớn. Thường là mấy video quay dài hoặc phim tải về từ lâu. Xem rồi thì xoá.",
-     "chu": "1. File to nhất"
+     "chu": "1. File to nhất",
+     "ve": "bonho"
     },
     {
      "goc": "tay",
@@ -6690,30 +6684,30 @@
    "canh": [
     {
      "goc": "man",
-     "giay": 7,
+     "giay": 6,
      "lam": "Quay màn hình đang để mặc định.",
-     "noi": "Ngày mở máy ra cả trăm lần mà lúc nào cũng thấy đúng cái hình này. Đổi áo cho nó đi.",
+     "noi": "Ngày mở máy bao nhiêu lần, mà lúc nào cũng thấy đúng một cái hình. Đổi thôi.",
      "chu": "Trước"
     },
     {
      "goc": "tay",
      "giay": 8,
      "lam": "Đổi hình nền và màu biểu tượng.",
-     "noi": "Giữ vào chỗ trống trên màn hình, chọn hình nền. Chọn hình xong, máy tự đổi màu biểu tượng theo, nhìn hợp nhau hẳn.",
+     "noi": "Giữ vào chỗ trống trên màn hình, chọn hình nền. Chọn một tấm bạn thích, rồi đổi màu biểu tượng cho hợp với nó.",
      "chu": "1. Hình nền"
     },
     {
      "goc": "tay",
-     "giay": 7,
+     "giay": 8,
      "lam": "Đổi kiểu đồng hồ màn hình khoá.",
-     "noi": "Tiếp theo là màn hình khoá. Giữ vào đồng hồ, chọn kiểu chữ khác, to hay nhỏ tuỳ bạn.",
+     "noi": "Nhưng thứ bạn nhìn nhiều nhất lại là màn hình khoá. Giữ vào đó, chọn kiểu đồng hồ khác, to hay nhỏ tuỳ bạn.",
      "chu": "2. Đồng hồ"
     },
     {
      "goc": "man",
-     "giay": 9,
+     "giay": 8,
      "lam": "Mở lại từ màn hình khoá cho xem.",
-     "noi": "Khoá máy, mở lại. Vẫn chiếc máy đó mà nhìn như máy mới. Màn hình của bạn đang để hình gì, kể mình nghe với.",
+     "noi": "Khoá máy rồi mở lại xem nào. Vẫn chiếc máy đó mà nhìn như mới. Màn hình của bạn đang để hình gì?",
      "chu": "Sau"
     }
    ],
@@ -6931,30 +6925,30 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
-     "lam": "Mặc áo đi làm, giơ cổ tay.",
-     "noi": "Một chiếc đồng hồ, mình thử với ba bộ đồ xem bộ nào hợp.",
+     "giay": 6,
+     "lam": "Giơ cổ tay, nhìn ống kính.",
+     "noi": "Một chiếc đồng hồ mà đeo đi làm, đi chơi, đi tập đều được không? Mình thử.",
      "chu": "3 bộ đồ"
     },
     {
      "goc": "mat",
-     "giay": 4,
-     "lam": "Đổi sang áo đi chơi.",
-     "noi": "Bộ thứ hai, đi chơi cuối tuần.",
+     "giay": 8,
+     "lam": "Mặc áo đi làm, rồi cắt sang áo đi chơi.",
+     "noi": "Đi làm thì ổn rồi, áo sơ mi nhìn gọn. Giờ thay đồ đi chơi: [nói thật bạn thấy hợp hay chưa hợp].",
      "chu": "Đi chơi"
     },
     {
      "goc": "mat",
-     "giay": 4,
+     "giay": 5,
      "lam": "Đổi sang đồ thể thao.",
-     "noi": "Bộ thứ ba, đồ thể thao.",
+     "noi": "Tới đồ thể thao thì [nói thật bạn thấy hợp hay chưa hợp].",
      "chu": "Thể thao"
     },
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 9,
      "lam": "Quay gần đồng hồ, đổi mặt cho hợp màu áo.",
-     "noi": "Mẹo là đổi mặt đồng hồ cho cùng tông với áo. Nhìn khác hẳn.",
+     "noi": "Bộ nào chưa hợp, mình đổi mặt đồng hồ cho cùng màu với áo. Vẫn chiếc đó mà nhìn khác hẳn. Bạn chọn bộ số mấy?",
      "chu": "Đổi mặt cho hợp",
      "ve": "dongho"
     }
@@ -7174,37 +7168,37 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 4,
+     "giay": 7,
      "lam": "Cầm đồng hồ lên.",
-     "noi": "Ba kiểu người này mình thấy đeo là hợp.",
+     "noi": "Đồng hồ thông minh không phải ai cũng cần. Mình thấy ba kiểu người này đeo là hợp.",
      "chu": "3 kiểu người"
     },
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 7,
      "lam": "Giơ một ngón.",
-     "noi": "Một là hay bận tay: nấu ăn, bế con, khuân đồ.",
+     "noi": "Một là người hay bận tay: nấu ăn, bế con, khuân đồ. Có ai gọi thì nhìn cổ tay là biết.",
      "chu": "1. Hay bận tay"
     },
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 7,
      "lam": "Giơ hai ngón.",
-     "noi": "Hai là hay quên: quên đi lại, quên đi ngủ, cần có cái nhắc.",
+     "noi": "Hai là người hay quên: ngồi cả buổi quên đứng dậy, quên cả giờ đi ngủ, cần có cái nhắc.",
      "chu": "2. Hay quên"
     },
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 7,
      "lam": "Giơ ba ngón.",
-     "noi": "Ba là đang tập đi bộ, chạy bộ, muốn biết mình đi tới đâu.",
+     "noi": "Ba là người đang tập đi bộ, chạy bộ, muốn biết hôm nay mình đi được tới đâu.",
      "chu": "3. Đang tập"
     },
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 7,
      "lam": "Cười.",
-     "noi": "Còn bạn nào ngại đeo đồ trên tay thì thôi, đừng cố.",
+     "noi": "Còn bạn nào đeo gì trên tay cũng thấy vướng thì thôi, đừng cố. Bạn thuộc kiểu số mấy?",
      "chu": ""
     }
    ],
@@ -7321,7 +7315,8 @@
      "giay": 5,
      "lam": "Mở máy ảnh, dựng điện thoại chắc chắn.",
      "noi": "Dựng điện thoại lên, mở máy ảnh, rồi đeo tai nghe vào.",
-     "chu": "Dựng máy, đeo tai nghe"
+     "chu": "Dựng máy, đeo tai nghe",
+     "ve": "chup"
     },
     {
      "goc": "mat",
@@ -7789,32 +7784,32 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 4,
+     "giay": 7,
      "lam": "Giơ chiếc túi lên.",
-     "noi": "Mở túi đi làm của mình xem có gì nhé.",
+     "noi": "Túi đi làm của mình có ba món, quên một món là khổ cả ngày. Đoán xem món nào.",
      "chu": "Trong túi có gì?"
     },
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 6,
      "lam": "Lấy tai nghe ra.",
-     "noi": "Món một, tai nghe. Trên đường đi làm mà không có là buồn lắm.",
+     "noi": "Không phải tai nghe. Quên tai nghe thì đường đi làm hơi buồn, nhưng vẫn tới nơi.",
      "chu": "1. Tai nghe",
      "ve": "tainghe"
     },
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 7,
      "lam": "Giơ đồng hồ trên tay hoặc lấy ra.",
-     "noi": "Món hai, đồng hồ. Đeo để biết ai gọi lúc đang bận tay.",
+     "noi": "Cũng không phải đồng hồ. Quên nó thì lúc bận tay mình không biết ai gọi, thôi gọi lại sau.",
      "chu": "2. Đồng hồ",
      "ve": "tainghe"
     },
     {
      "goc": "can",
-     "giay": 6,
+     "giay": 8,
      "lam": "Lấy dây sạc ra.",
-     "noi": "Món ba là cái này, dây sạc. Quên gì thì quên, không quên được nó.",
+     "noi": "Là cái này, dây sạc. Quên nó thì [tới trưa là phải đi mượn cả shop]. Trong túi bạn, món nào không được quên?",
      "chu": "3. Dây sạc",
      "ve": "tainghe"
     }
@@ -7906,32 +7901,32 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 7,
      "lam": "Hai tay cầm hai món.",
-     "noi": "Khách hay hỏi mình: chỉ mua được một món thì mua tai nghe hay đồng hồ?",
+     "noi": "\"Chỉ mua một món thì mua tai nghe hay đồng hồ?\" Mình không trả lời ngay, mình hỏi lại.",
      "chu": "Chọn một thôi"
     },
     {
      "goc": "can",
-     "giay": 6,
+     "giay": 9,
      "lam": "Giơ tai nghe.",
-     "noi": "Hay nghe nhạc, hay gọi điện, đi xe buýt đi học thì lấy tai nghe trước.",
+     "noi": "Một ngày, bạn cần nghe nhiều hơn hay bận tay nhiều hơn? Hay nghe nhạc, hay gọi điện, đi xe buýt đi học thì lấy tai nghe trước.",
      "chu": "Hay nghe, hay gọi",
      "ve": "tainghe"
     },
     {
      "goc": "can",
-     "giay": 6,
+     "giay": 8,
      "lam": "Giơ đồng hồ.",
-     "noi": "Còn hay bận tay, hay đi bộ, hay quên giờ giấc thì lấy đồng hồ.",
+     "noi": "Còn hay xách đồ, bế con, hay đi bộ thì đồng hồ tiện hơn, khỏi phải móc máy ra xem ai gọi.",
      "chu": "Hay bận tay",
      "ve": "tainghe"
     },
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 9,
      "lam": "Nhìn ống kính.",
-     "noi": "Chưa biết chọn thì ra quầy đeo thử cả hai. Thử không mất gì.",
+     "noi": "Vẫn chưa chọn được thì ra quầy đeo thử cả hai. Món nào đeo một lúc mà quên luôn là mình đang đeo, thì chọn món đó.",
      "chu": "Thử trước đã"
     }
    ],
@@ -7970,35 +7965,36 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Đứng trước cửa shop.",
-     "noi": "Chưa mua cũng cứ ghé. Năm phút ở quầy mình là bạn thử được ba thứ.",
+     "noi": "Chưa định mua thì có được vào thử máy không? Được chứ, năm phút thôi.",
      "chu": "5 phút thử 3 thứ"
     },
     {
      "goc": "tay",
-     "giay": 5,
+     "giay": 9,
      "lam": "Đưa máy chụp thử một tấm.",
-     "noi": "Một, chụp thử đúng thứ bạn hay chụp, rồi phóng to ra xem.",
-     "chu": "1. Chụp thử"
+     "noi": "Đầu tiên, chụp thử đúng thứ bạn hay chụp, như con cái, đồ ăn, hay món hàng bạn bán. Rồi phóng to ra xem có ưng không.",
+     "chu": "1. Chụp thử",
+     "ve": "chup"
     },
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 8,
      "lam": "Cầm máy một tay, nhét thử túi.",
-     "noi": "Hai, cầm một tay, bỏ thử vào túi xem có vừa không.",
+     "noi": "Rồi cầm bằng một tay, bỏ thử vào túi quần của bạn. Ảnh đẹp mà cầm không quen thì cũng khó chịu.",
      "chu": "2. Cầm thử"
     },
     {
      "goc": "tay",
-     "giay": 5,
+     "giay": 8,
      "lam": "Chỉnh cỡ chữ, mở loa.",
-     "noi": "Ba, chỉnh chữ, nghe loa, xem mắt với tai mình có chịu không.",
+     "noi": "Cuối cùng chỉnh chữ to lên, mở loa nghe thử. Mắt với tai của bạn mới là người dùng nó mỗi ngày.",
      "chu": "3. Nhìn, nghe thử"
     },
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 8,
      "lam": "Cười, chỉ tay vào trong.",
-     "noi": "Mình ở [tên shop], [giờ làm của bạn]. Nhắn trước một câu, mình để sẵn máy cho.",
+     "noi": "Thử xong về nhà nghĩ cũng được. Mình ở [tên shop], [giờ làm của bạn]. Nhắn trước một câu, mình để sẵn máy cho.",
      "chu": "Nhắn mình nhé"
     }
    ],
@@ -8036,9 +8032,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 7,
      "lam": "Giơ ba ngón tay.",
-     "noi": "Ba câu mình được hỏi nhiều nhất tuần này. Mỗi câu trả lời năm giây thôi.",
+     "noi": "Ba câu mình được hỏi nhiều nhất tuần này. Câu thứ ba mình cũng phải đi hỏi lại.",
      "chu": "3 câu, 15 giây"
     },
     {
@@ -8057,9 +8053,9 @@
     },
     {
      "goc": "mat",
-     "giay": 6,
+     "giay": 8,
      "lam": "Giơ ba ngón.",
-     "noi": "Câu ba: [câu khách hỏi]. Trả lời: [một câu ngắn].",
+     "noi": "Câu ba: [câu khách hỏi]. Câu này [mình chưa chắc nên hỏi lại đồng nghiệp], và trả lời là: [một câu ngắn].",
      "chu": "Câu 3"
     }
    ],
@@ -8205,28 +8201,28 @@
      "goc": "mat",
      "giay": 5,
      "lam": "Đứng ở quầy, vẫy tay.",
-     "noi": "Mình bán điện thoại, nhưng kênh này không phải để bán.",
+     "noi": "Mình bán điện thoại, nhưng bạn không cần mua gì vẫn hỏi mình được.",
      "chu": "Không phải để bán"
     },
     {
      "goc": "mat",
-     "giay": 7,
-     "lam": "Nói chủ đề kênh của bạn.",
-     "noi": "Mình làm kênh này để nói về [chủ đề kênh của bạn], cho [nhóm người bạn muốn giúp].",
+     "giay": 12,
+     "lam": "Nói kênh này làm cho ai, về chuyện gì.",
+     "noi": "Vì mình thấy nhiều [cô bác] có máy tốt mà chỉ dám nghe với gọi, sợ bấm nhầm là hỏng. Kênh này mình làm cho những người như vậy, nói về [chủ đề kênh của bạn].",
      "chu": "Kênh này nói về…"
     },
     {
      "goc": "tay",
-     "giay": 5,
-     "lam": "Cho xem một việc bạn hay chỉ khách.",
-     "noi": "Ví dụ như cái này, ngày nào cũng có người hỏi mình.",
+     "giay": 9,
+     "lam": "Làm cho xem một việc bạn hay chỉ khách.",
+     "noi": "Ví dụ câu này mình được hỏi suốt: [làm sao cho chữ to lên]. Mình chỉ luôn nhé: [vào cài đặt, phần màn hình, kéo cỡ chữ].",
      "chu": "Ví dụ"
     },
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Cười.",
-     "noi": "Bạn vướng gì cứ hỏi, mình quay video trả lời.",
+     "noi": "Chưa tới nửa phút, đúng không? Bạn đang vướng gì cứ hỏi, mình quay video trả lời.",
      "chu": "Cứ hỏi mình"
     }
    ],

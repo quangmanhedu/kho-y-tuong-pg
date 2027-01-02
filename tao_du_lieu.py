@@ -224,7 +224,7 @@ for v in Y:
     for c in v['canh']:
         h=VE.get(v['ma'],{}).get(c['goc'])
         if h:c['ve']=h
-from loi import loi
+from loi import loi,LAM
 import the,bieu_tuong,ho
 import math
 # ảnh thật nên chụp; ý nào chưa viết (trend mới) thì dùng câu chung
@@ -233,12 +233,22 @@ ANH=anh({v['ma'] for v in Y});CHUA=[v['ma'] for v in Y if v['ma'] not in ANH and
 for v in Y:v['anh']=ANH.get(v['ma'],[dict(ten='Bạn đứng ở quầy, tay cầm Reno17')])
 for v in Y:
     if v['ma'] in trend_ngay.NGAY:v['ngay']=trend_ngay.NGAY[v['ma']]
-LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if 'ngay' in v or v['ma'] in iot.MA+chu_de.MA});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
+LOI=loi();LOI.update({v['ma']:['=']*len(v['canh']) for v in Y if v['ma'] not in LOI and('ngay' in v or v['ma'] in iot.MA+chu_de.MA)});assert set(LOI)=={v['ma'] for v in Y},set(LOI)^{v['ma'] for v in Y}
 for v in Y:
     assert len(LOI[v['ma']])==len(v['canh']),(v['ma'],len(LOI[v['ma']]),len(v['canh']))
     for c,t in zip(v['canh'],LOI[v['ma']]):
         if t!='=':c['noi']=t
         c['giay']=max(c['giay'],math.ceil(len(c['noi'].split())/3.5)+1)
+for l in LAM.strip().splitlines():
+    m,i,viec=l.strip().split('|');next(v for v in Y if v['ma']==m)['canh'][int(i)]['lam']=viec
+# hình riêng cho từng cảnh, để hình đúng với thứ đang nói: ý -> {cảnh: hình}
+HINH={'ban-hang-online':{1:'mon',2:'bonho',3:'nhan',4:'mon'},'dung-voi-doi-may':{2:'bonho'},'bao-nhieu-gb':{1:'bonho'},'don-dung-luong':{0:'bonho',1:'bonho'},
+ 'chu-to-cho-ba-me':{0:'nhan',2:'nhan'},'tin-nhan-la':{0:'nhan'},'ngay-nghi':{0:'coc',3:'nhan'},'thu-tieng-loa':{0:'nhan'},'goc-quay-cua-minh':{2:'coc'},
+ 'mot-canh-ba-goc':{0:'ly'},'hoa-thap':{0:'hoa',1:'chup'},'don-quay-don-tet':{2:'hoa'},'chup-thu-cung':{0:'meo',1:'chup'},'chuan-bi-tet':{1:'mon'},
+ 'nguoc-sang':{1:'chup'},'chup-nhom-hen-gio':{1:'chup'},'chup-dem-truoc-cua':{1:'chup'},'ao-dai-tet':{1:'chup'},'lat-nguoc-may':{1:'chup'},'tn-chup-anh':{1:'chup'},'ghe-thu-may':{1:'chup'},'bay-ngay-bay-meo':{1:'chup'}}
+for v in Y:
+    for i,x in HINH.get(v['ma'],{}).items():v['canh'][i]['ve']=x
+assert set(HINH)<={v['ma'] for v in Y}
 for v in Y:v['ky']=ky_nang(v)
 chu_de.gan(Y)
 for v in Y:

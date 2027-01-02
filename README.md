@@ -14,7 +14,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 ## Trò chơi "Xưởng phim"
 Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, có nút nhờ AI sửa lời ngay từ video đầu), Quay từng cảnh, Gửi (PG tải cảnh lên Video Raw, trainer ghép, PG nhận ở Video Edited), Đăng (có sẵn chữ). Ai muốn tự ghép thì bấm "Mình muốn tự ghép" ở bước Gửi (`x.tu`), đi đường CapCut cũ và tập thẻ Dựng phim. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
 
-- **7 kỹ năng** quanh nhân vật: 5 kỹ năng quay (`KY`), Dựng phim (10 thẻ) và Khả năng sử dụng AI (9 thẻ) ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.
+- **7 kỹ năng** quanh nhân vật: 5 kỹ năng quay (`KY`), Liền mạch (8 thẻ: quay sao cho các cảnh ăn khớp, mã nhóm vẫn là `dung`) và Khả năng sử dụng AI (9 thẻ) ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.
 - **5 mục tiêu theo cách chấm của HO** (`ho.py`): Nhịp đăng, Đúng chủ đề, Thu hút, Giữ chân, Đối thoại. Mỗi thẻ giúp đúng một mục tiêu. Game đếm số lần tập, không hiện cấp hay số liệu kênh của HO.
 - **Mỗi loại video có bộ thẻ riêng** (`BO` trong `the.py`): 3 thẻ dựng, 3 thẻ AI, xếp từ dễ đến khó. Mỗi video chỉ tập 1 thẻ dựng và 1 thẻ AI, làm đủ 2 lần thì sang thẻ sau. Video không có lời thì bỏ các thẻ về lời.
 - **Mở dần ở trang Gợi ý:** video 1 chỉ quay, từ video 2 thêm bước dựng, từ video 4 thêm bước nhờ AI. Bước dựng và AI bỏ qua được.
@@ -67,3 +67,10 @@ Phần này không đọc thông tin của app và không gửi gì đi đâu.
 ## Kỹ năng và kết quả
 
 7 ô quanh nhân vật là kỹ năng PG tập. 5 mục phía trên là kết quả của kênh theo cách HO chấm (`ho.py`). Chạm một kết quả thì các kỹ năng tạo ra nó sáng lên (`nutCua`); mở một kỹ năng thì thấy nó giúp kết quả nào (`giupHo`).
+
+## 4 nút bước (02/01/2027)
+
+- Kịch bản, Quay, Gửi, Đăng bấm được ở trang lời và trên đầu màn quay. Bấm bước chưa tới là xem trước, không tính là đã làm.
+- Hàng số trong bước Quay: quay cảnh nào trước cũng được. Cảnh đã quay nhớ ở `x.q`, bước đang đứng ở `x.b`.
+- Lời: sửa ở `loi.py`; việc phải làm khác đi thì ghi ở `LAM` cùng file; hình đúng với thứ đang nói ở `HINH` trong `tao_du_lieu.py`. Chuyện riêng, con số, lời khách luôn nằm trong `[ngoặc vuông]`, không viết sẵn như chuyện thật.
+- Nền quầy là ảnh thật đã chuyển pixel (`anh/quay`, trainer cho phép 02/01/2027): không có người, không có tên shop hay địa chỉ. Thêm ảnh phải soi lại các điểm này.
