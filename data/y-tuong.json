@@ -407,7 +407,175 @@
   }
  },
  "ai_chung": "Yêu cầu chung: viết tiếng Việt, xưng \"mình\", câu ngắn, đọc thành tiếng nghe tự nhiên, không dùng giọng quảng cáo. Không tự thêm giá, quà, thông số hay tính năng mà mình chưa nêu. Chỗ trong [ngoặc vuông] giữ nguyên. Không tạo ảnh, chỗ nào cần hình thì gợi ý ảnh thật mình tự chụp được.",
+ "ho": [
+  {
+   "ma": "thu_hut",
+   "chu": "t",
+   "ten": "Thu hút",
+   "mo": "Người lướt qua chịu dừng lại xem.",
+   "do_": "lượt xem thường gặp của 10 video gần nhất",
+   "lam": "Câu đầu phải làm người ta tò mò. Hình đầu phải sáng, rõ mặt hoặc rõ máy.",
+   "the": [
+    "mo_dau",
+    "anh_bia",
+    "chinh_sang",
+    "mat",
+    "may",
+    "gop_y"
+   ],
+   "chung": [
+    "mo_dau",
+    "anh_bia",
+    "chinh_sang",
+    "gop_y"
+   ]
+  },
+  {
+   "ma": "chu_de",
+   "chu": "c",
+   "ten": "Đúng chủ đề",
+   "mo": "Kênh nhìn vào là biết nói về gì.",
+   "do_": "bao nhiêu phần video có nội dung OPPO, mốc đẹp là 8 trên 10",
+   "lam": "Ưu tiên video Sản phẩm, Mẹo, Đồ IoT. Đăng nhớ gắn hashtag khu vực.",
+   "the": [
+    "chu_buoc",
+    "truoc_sau",
+    "phong_to",
+    "soat"
+   ],
+   "chung": [
+    "soat"
+   ]
+  },
+  {
+   "ma": "giu_chan",
+   "chu": "g",
+   "ten": "Giữ chân",
+   "mo": "Người ta xem hết và bấm thích.",
+   "do_": "lượt thích và bình luận so với lượt xem",
+   "lam": "Bỏ đoạn thừa, mỗi cảnh một ý, để dành cái hay ở cuối.",
+   "the": [
+    "cat_thua",
+    "phu_de",
+    "cat_nhip",
+    "tieng_dong",
+    "rut_gon",
+    "noi",
+    "ke"
+   ],
+   "chung": [
+    "cat_thua",
+    "phu_de",
+    "cat_nhip",
+    "rut_gon"
+   ]
+  },
+  {
+   "ma": "doi_thoai",
+   "chu": "d",
+   "ten": "Đối thoại",
+   "mo": "Người xem bình luận, chia sẻ cho bạn bè.",
+   "do_": "bình luận và chia sẻ trên mỗi 1.000 lượt xem",
+   "lam": "Cuối video hỏi một câu dễ trả lời. Có bình luận thì trả lời trong ngày.",
+   "the": [
+    "chu_dang",
+    "giong_minh",
+    "hoi_nguoc",
+    "dong_khach",
+    "hai_khung",
+    "phoi"
+   ],
+   "chung": [
+    "chu_dang",
+    "giong_minh"
+   ]
+  },
+  {
+   "ma": "nhip",
+   "chu": "n",
+   "ten": "Nhịp đăng",
+   "mo": "Đăng đều để người xem nhớ mình.",
+   "do_": "số video trong 14 ngày, chuẩn là 3 video mỗi tuần",
+   "lam": "Một tuần 3 video là đủ. Quay dư thì để dành cho hôm bận.",
+   "the": [
+    "them_y"
+   ],
+   "chung": [
+    "them_y"
+   ]
+  }
+ ],
+ "ho_chu_de": [
+  "san_pham",
+  "meo",
+  "iot"
+ ],
  "bt": {
+  "thu_hut": [
+   "...........",
+   "...kkkkk...",
+   "..kwwwwwk..",
+   ".kwwwwwwwk.",
+   "kwwwcccwwwk",
+   "kwwcckccwwk",
+   "kwwwcccwwwk",
+   ".kwwwwwwwk.",
+   "..kwwwwwk..",
+   "...kkkkk...",
+   "..........."
+  ],
+  "chu_de": [
+   "...kkkkk...",
+   "..krrrrrk..",
+   ".krwwwwwrk.",
+   "krwwrrrwwrk",
+   "krwrwwwrwrk",
+   "krwrwgwrwrk",
+   "krwrwwwrwrk",
+   "krwwrrrwwrk",
+   ".krwwwwwrk.",
+   "..krrrrrk..",
+   "...kkkkk..."
+  ],
+  "giu_chan": [
+   "..kk...kk..",
+   ".krrk.krrk.",
+   "krrrrkrrrrk",
+   "krwrrrrrrrk",
+   "krrrrrrrrrk",
+   "krrrrrrrrrk",
+   ".krrrrrrrk.",
+   "..krrrrrk..",
+   "...krrrk...",
+   "....krk....",
+   ".....k....."
+  ],
+  "doi_thoai": [
+   ".kkkkkk....",
+   "kwwwwwwk...",
+   "kwwwwwwk...",
+   "kwkwkwwk...",
+   "kwwwwwwkkk.",
+   ".kwkggggggk",
+   "..kkggggggk",
+   "...kgkgkggk",
+   "...kggggggk",
+   "....kkkkgk.",
+   "........k.."
+  ],
+  "nhip": [
+   "..k.....k..",
+   ".kykkkkkyk.",
+   "krrrrrrrrrk",
+   "krrrrrrrrrk",
+   "kwwwwwwwwwk",
+   "kwxxwxxwwwk",
+   "kwwwwwwwwwk",
+   "kwxxwwwwwwk",
+   "kwwwwwwwwwk",
+   ".kkkkkkkkk.",
+   "..........."
+  ],
   "may": [
    "...kkkkk...",
    "..kyyyyyk..",

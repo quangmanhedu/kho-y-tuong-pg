@@ -1,6 +1,11 @@
 """Biểu tượng pixel của từng kỹ năng. Nhân vật vẽ trong nhan-vat.js, dùng chung bảng màu ở đó."""
 # biểu tượng 9x9, viền đen tự thêm
 BT=dict(
+thu_hut='.........,..wwwww..,.wwwwwww.,wwwcccwww,wwcckccww,wwwcccwww,.wwwwwww.,..wwwww..,.........'.replace(',','/'),
+chu_de='..rrrrr../.rwwwwwr./rwwrrrwwr/rwrwwwrwr/rwrwgwrwr/rwrwwwrwr/rwwrrrwwr/.rwwwwwr./..rrrrr..',
+giu_chan='.rr...rr./rrrr.rrrr/rwrrrrrrr/rrrrrrrrr/rrrrrrrrr/.rrrrrrr./..rrrrr../...rrr.../....r....',
+doi_thoai='wwwwww.../wwwwww.../wkwkww.../wwwwww.../.w.gggggg/...gggggg/...gkgkgg/...gggggg/.......g.',
+nhip='.y.....y./rrrrrrrrr/rrrrrrrrr/wwwwwwwww/wxxwxxwww/wwwwwwwww/wxxwwwwww/wwwwwwwww/.........',
 may='..yyyyy../..ycccy../..ycccy../..ycccy../..ycccy../..ycccy../..ycccy../..yykyy../..yyyyy..',
 noi='wwwwwwwww/wwwwwwwww/wwkwkwkww/wwwwwwwww/wwwwwwwww/.www...../.ww....../.w......./.........',
 mat='..ttttt../.ttttttt./.tssssst./.sksssks./.sssssss./.ssqqqss./..sssss../.xxxxxxx./xxxxxxxxx',

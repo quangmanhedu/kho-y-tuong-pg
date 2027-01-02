@@ -42,7 +42,7 @@ function chuHinh(s){var d=[''],i;s.split(' ').forEach(function(t){i=d.length-1;i
 var phim=function(y){return'<div class="phim">'+y.canh.slice(0,5).map(function(c){return hinh(c.ve||c.goc)}).join('')+'</div>'};
 /* ==== TRÒ CHƠI "XƯỞNG PHIM" ====
    Một video = một lần đóng máy: [nhờ AI] > quay từng cảnh > xem lại > dựng > [nhờ AI] > đăng. Xong thì cuộn phim thêm một khung và nhận thẻ.
-   Thẻ có 3 nhóm: quay, dựng, nhờ AI. Loại video quyết định tập thẻ nào (D.bo), mỗi video chỉ 1 thẻ dựng và 1 thẻ AI, từ dễ đến khó.
+   Quanh nhân vật là 5 kỹ năng của HO (ho.py); thẻ quay, dựng, AI là mẹo để tập từng kỹ năng. Loại video quyết định tập thẻ nào (D.bo), mỗi video chỉ 1 thẻ dựng và 1 thẻ AI, từ dễ đến khó.
    Mở dần cho người mới: video 1 chỉ quay; từ video 2 thêm dựng; từ video 4 thêm AI. Không khoá, không phạt, không xếp hạng. */
 var so=function(t){var n=7;String(t||'').split('').forEach(function(c){n=(n*31+c.charCodeAt(0))%99991});return n};
 /* xếp xen kẽ theo một trường, để hôm sau khác hôm trước */
@@ -57,16 +57,16 @@ var timThe=function(m){for(var i=0;i<3;i++){var t=lay(NHOM[i].the,m);if(t)return
 var coNoi=function(y){return y.canh.some(function(c){return c.noi})};
 /* thẻ hợp với ý này: video không lời thì không có phụ đề và không nhờ AI viết lời */
 var theHop=function(y,n){return D.bo[y.loai][n].filter(function(m){return coNoi(y)||!(m==='phu_de'||n==='ai'&&lay(D.ai,m).luc==='truoc')})};
-/* ---- lộ trình riêng, 4 ký tự trong link ?lo=: chặng bắt đầu 1-3, mức dựng 0-2, kiểu bài hợp, kiểu bài nên thử. Không có thì như người mới ---- */
-var KIEU={i:'iot',m:'meo',s:'san_pham',t:'trend',n:'nghi',k:'ke',b:'binh',q:'quen'},dungLo=function(s){return/^[1-3][0-2][mstnkbqi]{2}$/.test(s||'')?s:''};
+/* ---- lộ trình riêng trong link ?lo=: chặng bắt đầu 1-3, mức dựng 0-2, kiểu bài hợp, kiểu bài nên thử, chữ cuối là kỹ năng HO làm mục tiêu. Không có thì như người mới ---- */
+var KIEU={i:'iot',m:'meo',s:'san_pham',t:'trend',n:'nghi',k:'ke',b:'binh',q:'quen'},dungLo=function(s){return/^[1-3][0-2][mstnkbqi]{2}[tcgdn]?$/.test(s||'')?s:''};
 /* ---- sổ nhớ: phim = các ý đã đóng máy theo thứ tự; the = số lần đã làm thẻ dựng, thẻ AI; do = ý đang dở ---- */
 var L=(function(){var d=null,r,k,i;try{d=O.luu&&O.luu.doc()}catch(e){}d=d&&typeof d==='object'?d:{};
- r={ngay:d.ngay,lan:+d.lan||0,loai:typeof d.loai==='string'?d.loai:'',phim:[],the:{},do:[],xn:typeof d.xn==='string'?d.xn:'',lo:dungLo(O.lo)||dungLo(d.lo),nv:NV.dung(d.nv)};if(!r.nv||r.nv===NV.dung('D0d'))r.nv=NV.dung(O.nv)||NV.dung('D0d');
+ r={ngay:d.ngay,lan:+d.lan||0,loai:typeof d.loai==='string'?d.loai:'',phim:[],the:{},do:[],xn:typeof d.xn==='string'?d.xn:'',ng:Array.isArray(d.ng)?d.ng.filter(function(x){return/^\d{4}-\d\d-\d\d$/.test(x)}).slice(-30):[],lo:dungLo(O.lo)||dungLo(d.lo),nv:NV.dung(d.nv)};if(!r.nv||r.nv===NV.dung('D0d'))r.nv=NV.dung(O.nv)||NV.dung('D0d');
  if(Array.isArray(d.phim))r.phim=d.phim.filter(tim).slice(-300);else if(d.xong&&typeof d.xong==='object')for(k in d.xong)if(tim(k))for(i=0;i<Math.min(20,+d.xong[k]||0);i++)r.phim.push(k);
  if(d.the&&typeof d.the==='object')for(k in d.the)if(timThe(k)&&d.the[k]>0)r.the[k]=Math.floor(d.the[k]);
  /* bản cũ ghi i = cảnh đang quay, chưa có bước dựng và nhờ AI */
  if(Array.isArray(d.do))r.do=d.do.map(function(x){return x&&x.b==null&&x.i>=-1?{ma:x.ma,b:x.i+1,d:'',a:''}:x}).filter(function(x){return x&&tim(x.ma)&&x.b>=0&&(!x.d||lay(D.dung,x.d))&&(!x.a||lay(D.ai,x.a))&&x.b<buoc(x).length}).slice(0,5);
- if(r.loai&&!tenLoai(r.loai)&&!timThe(r.loai.replace('the:','')))r.loai='';return r})(),BD=+L.lo[0]||1,MD=+(L.lo[1]||0),HOP=KIEU[L.lo[2]],THU=KIEU[L.lo[3]];
+ if(r.loai&&!tenLoai(r.loai)&&!timThe(r.loai.replace('the:','')))r.loai='';return r})(),BD=+L.lo[0]||1,MD=+(L.lo[1]||0),HOP=KIEU[L.lo[2]],THU=KIEU[L.lo[3]],MT=D.ho.filter(function(x){return x.chu===L.lo[4]})[0];
 if(L.ngay===homISO){S.lan=L.lan;S.loai=L.loai}
 var ghi=function(){L.ngay=homISO;L.lan=S.lan;L.loai=S.loai||'';try{if(O.luu)O.luu.ghi(L)}catch(e){}};
 /* mở bằng link riêng thì nhớ luôn, lần sau vào trang không cần link */
@@ -76,12 +76,20 @@ var soChang=function(i){return L.phim.filter(function(m){return tim(m).chang>=i}
 /* chặng đang tập: chặng đầu tiên chưa đủ số video; quay video khó hơn cũng tính cho chặng dễ */
 var changNay=function(){for(var i=BD;i<D.chang.length;i++)if(soChang(i)<D.chang[i-1].can)return i;return D.chang.length};
 var soThe=function(m){var t=timThe(m);return t.n.ma==='quay'?L.phim.filter(function(x){return tim(x).ky.indexOf(m)>=0}).length:L.the[m]||0};
+/* ---- 5 kỹ năng của HO: mỗi lần tập một thẻ là cộng cho kỹ năng chứa thẻ đó. Nhịp đăng đếm video xong trong tuần (từ thứ Hai) ---- */
+var hoCua=function(m){return D.ho.filter(function(x){return x.the.indexOf(m)>=0})[0]};
+var dauTuan=(function(){var d=new Date(homISO+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7);return d.toISOString().slice(0,10)})();
+var diemHo=function(x){return x.ma==='nhip'?L.ng.filter(function(d){return d>=dauTuan}).length:x.the.reduce(function(a,m){return a+soThe(m)},0)+(x.ma==='chu_de'?L.phim.filter(function(m){return D.ho_chu_de.indexOf(tim(m).loai)>=0}).length:0)};
+var nacHo=function(x){var n=diemHo(x);return x.ma==='nhip'?Math.min(3,n):n>=12?3:n>=5?2:n>=1?1:0},chuHo=function(x){var n=diemHo(x);return x.ma==='nhip'?Math.min(n,3)+' trên 3 tuần này':n?'Đã tập '+n+' lần':'Chưa tập'};
 /* ---- các bước của một video ---- */
 function buoc(x){var y=tim(x.ma),a=x.a&&lay(D.ai,x.a),B=[];if(a&&a.luc==='truoc')B.push({k:'ai'});B.push({k:'nho'});y.canh.forEach(function(c,i){B.push({k:'canh',i:i})});B.push({k:'xem'});if(x.d)B.push({k:'dung'});if(a&&a.luc==='sau')B.push({k:'ai'});B.push({k:'dang'});return B}
 /* thẻ kế tiếp trong bộ: thẻ dễ nhất chưa làm đủ 2 lần, đủ hết thì lấy thẻ ít làm nhất */
 /* bạn đã tự edit thì bắt đầu từ thẻ khó hơn */
 var chonThe=function(A){if(MD===2&&A.length>1)A=A.slice(1).concat(A[0]);return A.filter(function(m){return soThe(m)<2})[0]||A.slice().sort(function(a,b){return soThe(a)-soThe(b)})[0]||''};
-function taoDo(y){var n=L.phim.length,ep=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4)),x={ma:y.ma,b:0,d:n>=1||MD?chonThe(theHop(y,'dung')):'',a:n>=3||MD===2?chonThe(theHop(y,'ai')):''};
+/* có mục tiêu thì chỉ tập thẻ của mục tiêu: trong bộ của loại video trước, rồi thẻ dùng được cho mọi video */
+var theMT=function(y,n){var A=theHop(y,n);if(!MT)return A;var nhom=n==='dung'?D.dung:D.ai,B=A.filter(function(m){return MT.the.indexOf(m)>=0});
+ if(!B.length)B=MT.chung.filter(function(m){return lay(nhom,m)&&(coNoi(y)||!(m==='phu_de'||n==='ai'&&lay(D.ai,m).luc==='truoc'))});return B.length?B:A};
+function taoDo(y){var n=L.phim.length,ep=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4)),x={ma:y.ma,b:0,d:n>=1||MD?chonThe(theMT(y,'dung')):'',a:n>=3||MD===2?chonThe(theMT(y,'ai')):''};
  if(ep&&ep.n.ma==='dung'&&theHop(y,'dung').indexOf(ep.t.ma)>=0)x.d=ep.t.ma;if(ep&&ep.n.ma==='ai'&&theHop(y,'ai').indexOf(ep.t.ma)>=0)x.a=ep.t.ma;return x}
 var dangDo=function(ma){return lay(L.do,ma)},boDo=function(ma){L.do=L.do.filter(function(x){return x.ma!==ma})};
 var nhoBuoc=function(){boDo(S.x.ma);if(S.x.b>0)L.do=[S.x].concat(L.do).slice(0,5);ghi()};
@@ -114,6 +122,7 @@ var thuong=function(t){return/^[A-Z]{2}/.test(t)?t:t.charAt(0).toLowerCase()+t.s
 var gon=function(y){return(y.nguoi!==1?'Hai người':y.mat?'Một mình':'Không lộ mặt')+', '+(y.phut>=60?'hơn 1 tiếng':y.phut+' phút')};
 var thanh=function(a,b){return'<i class="tb"><i style="width:'+Math.min(100,Math.round(a/b*100))+'%"></i></i>'};
 var cham=function(n){var m=n>=6?3:n>=3?2:n>=1?1:0;return'<i class="cham" aria-hidden="true">'+[1,2,3].map(function(i){return'<i class="'+(i<=m?'r':'')+'"></i>'}).join('')+'</i>'};
+var nac=function(m){return cham(m>2?6:m>1?3:m)};
 var muc=function(n){return n>=6?'Vững':n>=3?'Đã quen':n>=1?'Mới biết':'Chưa có'};
 /* cuộn phim của chặng: mỗi video đã đóng máy là một khung, ô sáng là khung sắp quay */
 var cuon=function(i,moi){i=i||changNay();var c=D.chang[i-1],A=L.phim.filter(function(m){return tim(m).chang>=i});A=A.slice(-c.can);
@@ -121,9 +130,8 @@ var cuon=function(i,moi){i=i||changNay();var c=D.chang[i-1],A=L.phim.filter(func
  return{i:i,c:c,n:A.length,html:'<span class="cuon" aria-hidden="true">'+r+'</span>'}};
 var dongChang=function(){var x=cuon();return'<button class="chang" data-di="xuong"><span><b>Chặng '+x.i+': '+h(x.c.ten)+'</b><span class="mo">'+(x.n>=x.c.can?'Đủ '+x.c.can+' video':x.n+' trên '+x.c.can)+'</span></span>'+x.html+'</button>'};
 var theNho=function(m,mo){var t=timThe(m);return'<button class="tn" data-di="the/'+m+'">'+bt(m)+'<span><b>'+h(t.t.ten)+'</b><span class="mo">'+(mo||muc(soThe(m)))+'</span></span>'+cham(soThe(m))+'</button>'};
-/* ---- màn chính: nhân vật ở giữa, kỹ năng tỏa ra xung quanh. Vị trí tính theo phần trăm sân ---- */
-var NUT=[['ke','Kể chuyện',50,9],['mat','Lên hình',14,25],['phoi','Quay chung',86,25],['noi','Nói rõ ý',14,54],['may','Cầm máy',86,54],['dung','Dựng phim',17,80],['ai','Khả năng<br>sử dụng AI',83,80]];
-var coThe=function(n){return n.the.filter(function(t){return soThe(t.ma)}).length};
+/* ---- màn chính: nhân vật ở giữa, 5 kỹ năng HO tỏa ra xung quanh. Vị trí tính theo phần trăm sân ---- */
+var CHO={thu_hut:[50,12],chu_de:[15,33],giu_chan:[85,33],nhip:[17,78],doi_thoai:[83,78]};
 /* nền pixel: trời, mây, cửa hàng, bãi cỏ, hoa. Tọa độ ô vuông 90x100, neo ở đáy */
 var canhNen=function(){var o=function(x,y,w,c,g){return'<path fill="'+g+'" d="M'+x+' '+y+'h'+w+'v'+c+'h-'+w+'z"/>'},may=function(x,y){return o(x+3,y,7,2,'#fff')+o(x,y+2,14,3,'#fff')+o(x+1,y+5,12,1,'#d9f1ff')},r='',i;
  r+=o(0,0,90,100,'#bdeaff')+'<g class="may">'+may(4,36)+may(70,34)+may(30,3)+'</g>';
@@ -133,10 +141,10 @@ var canhNen=function(){var o=function(x,y,w,c,g){return'<path fill="'+g+'" d="M'
  r+=o(0,67,90,33,'#9adf7f')+o(0,67,90,1,'#c4f2a6')+o(30,74,30,3,'#7fc968')+o(26,76,38,3,'#7fc968');
  [[5,74,'#ff9fb6'],[22,93,'#fff'],[80,73,'#ffd84d'],[36,96,'#ff9fb6'],[56,90,'#ffd84d'],[68,97,'#fff'],[4,95,'#ffd84d'],[86,92,'#ff9fb6']].forEach(function(a){r+=o(a[0],a[1]-1,1,3,a[2])+o(a[0]-1,a[1],3,1,a[2])+o(a[0],a[1],1,1,'#f0a21e')+o(a[0],a[1]+2,1,2,'#4f9a50')});
  return'<svg class="canh-nen" viewBox="0 0 90 100" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges" aria-hidden="true">'+r+'</svg>'};
-function veNha(){var x=L.do[0],moi=!L.phim.length,N=NUT.map(function(n){var g=lay(NHOM,n[0]),k=g?coThe(g):soThe(n[0]);return{ma:n[0],ten:n[1],x:n[2],y:n[3],k:k,di:(g?'nhom/':'the/')+n[0],mo:g?k+' trên '+g.the.length:''}});
+function veNha(){var x=L.do[0],moi=!L.phim.length,N=D.ho.map(function(k){return{ma:k.ma,ten:k.ten,x:CHO[k.ma][0],y:CHO[k.ma][1],k:nacHo(k),mt:k===MT}});
  return'<h1 tabindex="-1">Xưởng phim của bạn</h1>'+dongChang()+'<div class="san">'+canhNen()+'<svg class="day-noi" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'+N.map(function(n){return'<path class="'+(n.k?'r':'')+'" vector-effect="non-scaling-stroke" d="M50 56L'+n.x+' '+n.y+'"/>'}).join('')+'</svg>'
  +'<button class="nv" data-di="nhan-vat" aria-label="Chỉnh nhân vật">'+nhanVat()+'<b>'+h(NV.danh[changNay()-1])+'</b>'+(moi?'<span>Chạm để chỉnh</span>':'')+'</button>'
- +N.map(function(n){return'<button class="kn'+(n.k?' r':'')+'" style="left:'+n.x+'%;top:'+n.y+'%" data-di="'+n.di+'"><i>'+bt(n.ma)+'</i><b>'+n.ten+'</b>'+(n.mo?'<span>'+n.mo+'</span>':cham(n.k))+'</button>'}).join('')+'</div>'
+ +N.map(function(n){return'<button class="kn'+(n.k?' r':'')+(n.mt?' mt':'')+'" style="left:'+n.x+'%;top:'+n.y+'%" data-di="ho/'+n.ma+'"><i>'+bt(n.ma)+'</i>'+(n.mt?'<u>Mục tiêu</u>':'')+'<b>'+n.ten+'</b>'+nac(n.k)+'</button>'}).join('')+'</div>'
  +'<div class="day">'+(x?'<p>Đang quay dở: '+h(tim(x.ma).ten)+'</p><div class="doi">'+nut('data-di="chon"','Khác','phu')+nut('data-di="'+x.ma+'/quay"',toiDau(x))+'</div>':L.xn===homISO?'<p>Xong hôm nay rồi, mai có video mới.</p>'+nut('data-di="chon"','Quay thêm một video'):nut('data-di="chon"','Nhận nhiệm vụ hôm nay'))+'</div>'}
 /* ---- chỉnh nhân vật: bấm là thấy đổi ngay ---- */
 function veTao(){var x=NV.tach(L.nv);return ve1('Nhân vật')+'<h1 tabindex="-1">Nhân vật của bạn</h1><div class="mung dinh"><i class="hao"></i>'+nhanVat()+'</div>'+NV.chon.map(function(c,i){return'<h2>'+c[0]+'</h2><div class="nvc" role="group" aria-label="'+c[0]+'">'+Object.keys(c[1]).map(function(k){return'<button data-nv="'+i+k+'" aria-pressed="'+(i<6?x.mot[i]===k:x.them.indexOf(k)>=0)+'">'+c[1][k]+'</button>'}).join('')+'</div>'}).join('')+'<div class="day">'+nut('data-dau','Xong')+'</div>'}
@@ -146,7 +154,7 @@ var veLoai=function(){return'<div class="loai" role="group" aria-label="Loại v
  /* chỉ nói thẻ kế tiếp của loại này, đủ danh sách thì xem ở Xưởng phim */
  +(D.bo[S.loai]?'<p class="bo">Tập dựng: <b>'+h(thuong(lay(D.dung,chonThe(D.bo[S.loai].dung)).ten))+'</b><br>Sử dụng AI: <b>'+h(thuong(lay(D.ai,chonThe(D.bo[S.loai].ai)).ten))+'</b></p>':'')};
 function veDau(){var t=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4)),c=changNay(),y=homNay(),roi=L.xn===homISO;
- return ve1('Nhân vật')+'<h1 tabindex="-1">'+(t?'Tập: '+h(t.t.ten):roi?'Xong nhiệm vụ hôm nay!':'Nhiệm vụ hôm nay')+'</h1><p class="mo duoi">'+(t?'Video này tập được kỹ năng đó.':roi?'Mai có video mới. Còn hứng thì quay thêm video này.':L.lo?'Hôm nay quay một video này, chọn riêng cho bạn.':'Hôm nay quay một video này thôi.')+'</p><div class="hai">'
+ return ve1('Nhân vật')+'<h1 tabindex="-1">'+(t?'Tập: '+h(t.t.ten):roi?'Xong nhiệm vụ hôm nay!':'Nhiệm vụ hôm nay')+'</h1><p class="mo duoi">'+(t?'Video này tập được kỹ năng đó.':roi?'Mai có video mới. Còn hứng thì quay thêm video này.':MT?'Chọn riêng cho bạn, để tập '+h(MT.ten)+'.':L.lo?'Hôm nay quay một video này, chọn riêng cho bạn.':'Hôm nay quay một video này thôi.')+'</p><div class="hai">'
  +the(y,(laMoi(y)?'<em>Trend mới</em>':S.loai?'':'<em>'+(HOP===y.loai?'Hợp với bạn':THU===y.loai?'Kiểu mới, thử xem':y.chang>c?'Khó hơn một chút':y.chang<c?'Nhẹ nhàng hơn':'Vừa sức')+'</em>')+gon(y),'Quay video này',y.ma,' mot')+'</div><button class="khac" data-khac>Đổi video khác</button>'
  +'<h2>Thích kiểu khác?</h2>'+veLoai()
  +(L.do[0]?'<h2>Đang quay dở</h2>'+L.do.map(function(z){return'<button class="xem" data-di="'+z.ma+'"><span>'+h(tim(z.ma).ten)+'<span class="mo">'+xongMay(z)+'</span></span></button>'}).join(''):'')}
@@ -157,7 +165,7 @@ var anhThat=function(y){return'<ul class="anh">'+y.anh.map(function(a){return'<l
 function veY(){var y=S.y,c=y.canh[0].noi,z=dangDo(y.ma),x=z||taoDo(y);return ve1('Nhiệm vụ')+'<h1 tabindex="-1">'+h(y.ten)+'</h1><p class="mo duoi">'+(z?xongMay(z):tt(y))+'</p>'+phim(y)
  +(c?'<p class="mo cach">Câu mở đầu</p><p class="mo-dau">'+noiHtml(c)+'</p>':'<p class="mo-dau cach">Video này không cần nói</p>')
  +'<button class="xem" data-di="'+y.ma+'/canh">Đọc kịch bản đầy đủ</button>'+(z?'<button class="xem" data-tudau>Quay lại từ đầu</button>':'')
- +'<h2>Ảnh thật nên chụp</h2>'+anhThat(y)+'<h2>Phần thưởng kỹ năng</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,{quay:'Quay',dung:'Dựng',ai:'Sử dụng AI'}[timThe(m).n.ma])}).join('')+nutQuay(y)}
+ +'<h2>Ảnh thật nên chụp</h2>'+anhThat(y)+'<h2>Phần thưởng kỹ năng</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,hoCua(m).ten+', '+{quay:'lúc quay',dung:'lúc dựng',ai:'dùng AI'}[timThe(m).n.ma])}).join('')+nutQuay(y)}
 var nutQuay=function(y){var z=dangDo(y.ma);return'<div class="day">'+nut('data-di="'+y.ma+'/quay"',z?toiDau(z):'Bắt đầu quay')+'</div>'};
 /* kịch bản đầy đủ: từng cảnh ghi rõ làm gì, đặt máy sao, nói gì; lời liền mạch và chữ đăng bài nằm trong mục mở ra */
 var lienMach=function(y){return y.canh.map(function(c){return c.noi}).filter(Boolean).concat(y.hoi).join('\n\n')};
@@ -182,33 +190,33 @@ function veQuay(){var x=S.x,y=tim(x.ma),n=y.canh.length,B=buoc(x),b=B[x.b],c=y.c
  return'<div class="quay" role="dialog" aria-modal="true" aria-label="Làm từng bước" tabindex="-1"><div class="dau"><span>'+dau+'</span><button data-ve>Đóng</button></div><div class="vach">'+B.map(function(_,k){return'<i class="'+(k<=x.b?'r':'')+'"></i>'}).join('')+'</div><div class="than">'+than+bo+'</div><div class="nut"><button class="phu" data-lui '+(x.b?'':'hidden')+'>Lùi</button><button class="chinh" '+(b.k==='dang'?'data-xong':'data-toi')+' style="'+(x.b?'':'grid-column:1/-1')+'">'+toi+'</button></div></div>'}
 /* ---- đóng máy: cuộn phim thêm khung, thẻ vừa nhận ---- */
 function veDong(){var T=S.them,i=T.chang,c=D.chang[i-1],ke=D.chang[i],tinh=tim(T.ma).chang>=i,x=cuon(i,tinh),het=tinh&&soChang(i)===c.can,con=c.can-soChang(i);
- return'<h1 tabindex="-1">'+(het?'Xong chặng '+i+'!':'Đóng máy!')+'</h1><p class="mo duoi">'+(het?(ke?'Chặng kế: '+h(ke.ten)+'. '+h(ke.mo)+'.':'Bạn đã đi hết cả '+D.chang.length+' chặng. Giờ quay gì cũng được.'):'Đây là video thứ '+L.phim.length+' của bạn. '+(!tinh?'Chặng này cần video khó hơn một chút mới thêm khung.':con>0?'Còn '+con+' video nữa là xong chặng này.':''))+'</p><div class="mung"><i class="hao"></i>'+nhanVat()+'</div>'+(het&&ke?'<p class="len">Nhân vật có thêm '+h(NV.doMoi[i])+'</p>':'')+'<div class="to">'+x.html+'</div><h2>Kỹ năng vừa tăng</h2><div class="nhan">'+T.the.map(function(t){return theNho(t)}).join('')+'</div><div class="day">'+nut('data-dau','Về nhân vật')+'</div>'}
+ return'<h1 tabindex="-1">'+(het?'Xong chặng '+i+'!':'Đóng máy!')+'</h1><p class="mo duoi">'+(het?(ke?'Chặng kế: '+h(ke.ten)+'. '+h(ke.mo)+'.':'Bạn đã đi hết cả '+D.chang.length+' chặng. Giờ quay gì cũng được.'):'Đây là video thứ '+L.phim.length+' của bạn. '+(!tinh?'Chặng này cần video khó hơn một chút mới thêm khung.':con>0?'Còn '+con+' video nữa là xong chặng này.':''))+'</p><div class="mung"><i class="hao"></i>'+nhanVat()+'</div>'+(het&&ke?'<p class="len">Nhân vật có thêm '+h(NV.doMoi[i])+'</p>':'')+'<div class="to">'+x.html+'</div><h2>Kỹ năng vừa tăng</h2><div class="nhan">'+T.the.map(function(t){return theNho(t,hoCua(t).ten)}).join('')+'</div><div class="day">'+nut('data-dau','Về nhân vật')+'</div>'}
 /* ---- xưởng phim: tổng quan 3 nhóm thẻ > một nhóm > một thẻ ---- */
 function veXuong(){var i=changNay();return ve1('Nhân vật')+'<h1 tabindex="-1">Hành trình</h1><p class="mo duoi">'+(L.phim.length?'Đã đóng máy '+L.phim.length+' video.':'Quay video đầu tiên để nhận kỹ năng.')+'</p>'
- +NHOM.map(function(n){var co=coThe(n);return'<button class="nhom" data-di="nhom/'+n.ma+'">'+bt(n.ma==='quay'?'may':n.ma)+'<span><span class="dk"><b>'+n.ten+'</b><span>'+co+' trên '+n.the.length+' kỹ năng</span></span>'+thanh(co,n.the.length)+'</span></button>'}).join('')
+ +D.ho.map(function(x){return'<button class="nhom" data-di="ho/'+x.ma+'">'+bt(x.ma)+'<span><span class="dk"><b>'+h(x.ten)+'</b><span>'+chuHo(x)+'</span></span>'+thanh(diemHo(x),x.ma==='nhip'?3:12)+'</span></button>'}).join('')
  +'<h2>Đi từ dễ đến khó</h2><ol class="ch">'+D.chang.map(function(c,j){var n=Math.min(soChang(j+1),c.can);return'<li class="'+(j+1===i?'nay':'')+'"><b>'+h(c.ten)+'</b><span class="mo">'+h(c.mo)+'</span><span class="sl">'+(j+1<BD?'Bạn đã biết':n>=c.can?'Xong':n+' trên '+c.can)+'</span></li>'}).join('')+'</ol>'}
-function veNhom(){var n=S.n;return ve1('Quay lại')+'<h1 tabindex="-1">'+({quay:'Kỹ năng quay',dung:'Dựng phim',ai:'Khả năng sử dụng AI'}[n.ma])+'</h1><p class="mo duoi">Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.</p>'+'<div class="luoi">'+n.the.map(function(t){return theNho(t.ma)}).join('')+'</div>'
- +(n.ma==='ai'?'<p class="nho cach">Nhờ AI viết chữ thì thường không cần gắn nhãn. Hình hoặc giọng do AI tạo mà trông như thật thì phải bật "Nội dung do AI tạo" khi đăng TikTok.</p>':'')}
+/* một kỹ năng HO: nghĩa là gì, làm gì để tốt hơn, các mẹo để tập. HO nhìn số liệu kênh, còn ở đây chỉ đếm số lần tập */
+function veHo(){var x=S.n,n=x.ma==='nhip';return ve1('Quay lại')+'<div class="huy">'+bt(x.ma)+'</div><h1 tabindex="-1">'+h(x.ten)+'</h1><p class="mo duoi">'+h(x.mo)+'</p><p class="dk md">'+nac(nacHo(x))+'<span>'+chuHo(x)+(x===MT?', mục tiêu của bạn':'')+'</span></p><p class="nho">'+h(x.lam)+'</p><p class="mo">Công ty nhìn vào: '+h(x.do_)+'.</p><h2>Mẹo để tập</h2><div class="luoi">'+x.the.map(function(m){return theNho(m)}).join('')+'</div><div class="day">'+(n?nut('data-di="chon"','Nhận nhiệm vụ hôm nay'):nut('data-tap="'+chonThe(x.the)+'"','Chọn video để tập'))+'</div>'}
 var loaiCua=function(m,n){return D.loai.filter(function(l){return n==='quay'?CON.filter(function(y){return y.loai===l.ma&&y.ky.indexOf(m)>=0}).length>2:D.bo[l.ma][n].indexOf(m)>=0}).map(function(l){return l.ten})};
 function veThe(){var t=S.t.t,n=S.t.n,k=soThe(t.ma);return ve1('Quay lại')+'<div class="huy">'+bt(t.ma)+'</div><h1 tabindex="-1">'+h(t.ten)+'</h1><p class="mo duoi">'+h(t.mo)+'</p><p class="dk md">'+cham(k)+'<span>'+muc(k)+(k?', đã làm '+k+' lần':'')+'</span></p>'
- +(n.ma==='quay'?'':cachLam(t,n.ma).replace('Bấm nút chép câu lệnh bên dưới','Chọn video để tập. Tới bước Nhờ AI, bấm Chép câu lệnh'))+linkVideo(t)+'<p class="cach"><span class="mo">Tập bằng loại video: </span>'+h(loaiCua(t.ma,n.ma).join(', '))+'</p><div class="day">'+nut('data-tap="'+t.ma+'"','Chọn video để tập')+'</div>'}
-var MAN={nha:veNha,dau:veDau,y:veY,canh:veCanh,quay:veQuay,dong:veDong,xuong:veXuong,nhom:veNhom,the:veThe,tao:veTao};
+ +(n.ma==='quay'?'':cachLam(t,n.ma).replace('Bấm nút chép câu lệnh bên dưới','Chọn video để tập. Tới bước Nhờ AI, bấm Chép câu lệnh'))+linkVideo(t)+'<p class="cach"><span class="mo">Tập bằng loại video: </span>'+h(loaiCua(t.ma,n.ma).join(', '))+'</p>'+(n.ma==='ai'?'<p class="nho cach">Nhờ AI viết chữ thì thường không cần gắn nhãn. Hình hoặc giọng do AI tạo mà trông như thật thì phải bật "Nội dung do AI tạo" khi đăng TikTok.</p>':'')+'<div class="day">'+nut('data-tap="'+t.ma+'"','Chọn video để tập')+'</div>'}
+var MAN={nha:veNha,dau:veDau,y:veY,canh:veCanh,quay:veQuay,dong:veDong,xuong:veXuong,ho:veHo,the:veThe,tao:veTao};
 function ve(){E.classList.add('kyt');E.innerHTML=MAN[S.man]();document.documentElement.style.overflow=S.man==='quay'?'hidden':''}
 function bao(t){var b=document.createElement('div');b.className='bao';b.setAttribute('role','status');b.textContent=t;E.appendChild(b);setTimeout(function(){b.remove()},1800)}
 function chep(t){var cu=function(){var a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;top:0;opacity:0;font-size:16px';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();bao(ok?'Đã chép':'Máy không cho chép. Bấm giữ vào chữ để chép.')};
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(function(){bao('Đã chép')},cu);else cu()}
-/* mở một màn theo đường dẫn: '' màn chính | nhan-vat | chon | mã ý | mã ý/canh | mã ý/quay | xuong | nhom/<nhóm> | the/<thẻ> | dong-may. Lạ thì về nhân vật */
+/* mở một màn theo đường dẫn: '' màn chính | nhan-vat | chon | mã ý | mã ý/canh | mã ý/quay | xuong | ho/<kỹ năng> | the/<thẻ> | dong-may. Lạ thì về nhân vật */
 function mo(d,dauTien){var p=d.split('/'),y=tim(p[0]),t;S.cuon[S.dang]=scrollY;
  if(y){S.y=y;S.man=p[1]==='canh'||p[1]==='quay'?p[1]:'y';if(S.man==='quay'){S.x=dangDo(y.ma)||taoDo(y)}}
- else if(p[0]==='nhom'&&lay(NHOM,p[1])){S.n=lay(NHOM,p[1]);S.man='nhom'}else if(p[0]==='the'&&(t=timThe(p[1]))){S.t=t;S.man='the'}
+ else if(p[0]==='ho'&&lay(D.ho,p[1])){S.n=lay(D.ho,p[1]);S.man='ho'}else if(p[0]==='the'&&(t=timThe(p[1]))){S.t=t;S.man='the'}
  else if(p[0]==='xuong'||p[0]==='ky-nang')S.man='xuong';else if(p[0]==='dong-may'&&S.them)S.man='dong';else if(p[0]==='chon')S.man='dau';else if(p[0]==='nhan-vat')S.man='tao';else{d='';S.man='nha'}
- S.dang=d;ve();scrollTo(0,S.man==='dau'||S.man==='nhom'?S.cuon[d]||0:0);if(!dauTien){var x=q('.quay')||q('h1');if(x)x.focus({preventScroll:true})}}
-var cha=function(){return S.man==='canh'||S.man==='quay'?S.y.ma:S.man==='y'?'chon':S.man==='the'&&S.t.n.ma!=='quay'?'nhom/'+S.t.n.ma:''},link=function(d){return d?'#'+d:location.pathname+location.search};
+ S.dang=d;ve();scrollTo(0,S.man==='ho'?S.cuon[d]||0:0);if(!dauTien){var x=q('.quay')||q('h1');if(x)x.focus({preventScroll:true})}}
+var cha=function(){return S.man==='canh'||S.man==='quay'?S.y.ma:S.man==='y'?'chon':S.man==='the'?'ho/'+hoCua(S.t.t.ma).ma:''},link=function(d){return d?'#'+d:location.pathname+location.search};
 function toi(d){if(O.bam)history.pushState({kyt:S.dang},'',link(d));mo(d)}
 function thay(d){if(O.bam)history.replaceState(null,'',link(d));mo(d)}
 /* nút ‹: về đúng màn vừa rời nếu có, không thì về màn cha */
-function len(){var t=O.bam&&history.state;if(t&&typeof t.kyt==='string'&&(S.man==='the'||S.man==='nhom'||S.man==='y'||t.kyt===cha()))history.back();else thay(cha())}
-function dongMay(){var x=S.x,y=tim(x.ma),c=changNay();boDo(x.ma);L.phim.push(x.ma);L.xn=homISO;if(x.kd)L.the[x.d]=(L.the[x.d]||0)+1;if(x.ka)L.the[x.a]=(L.the[x.a]||0)+1;S.lan=0;if((S.loai||'').slice(0,4)==='the:')S.loai='';ghi();S.them={ma:x.ma,chang:c,the:y.ky.concat(x.kd?x.d:[],x.ka?x.a:[])};thay('dong-may')}
+function len(){var t=O.bam&&history.state;if(t&&typeof t.kyt==='string'&&(S.man==='the'||S.man==='ho'||S.man==='y'||t.kyt===cha()))history.back();else thay(cha())}
+function dongMay(){var x=S.x,y=tim(x.ma),c=changNay();boDo(x.ma);L.phim.push(x.ma);L.xn=homISO;L.ng=L.ng.concat(homISO).slice(-30);if(x.kd)L.the[x.d]=(L.the[x.d]||0)+1;if(x.ka)L.the[x.a]=(L.the[x.a]||0)+1;S.lan=0;if((S.loai||'').slice(0,4)==='the:')S.loai='';ghi();S.them={ma:x.ma,chang:c,the:y.ky.concat(x.kd?x.d:[],x.ka?x.a:[])};thay('dong-may')}
 function buocToi(bo){var k=buoc(S.x)[S.x.b].k;if(k==='dung')S.x.kd=bo?0:1;if(k==='ai')S.x.ka=bo?0:1;S.x.b++;nhoBuoc();ve();q('.quay').focus({preventScroll:true})}
 E.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!E.contains(b))return;var d=b.dataset;
  if('di'in d)toi(d.di);else if('nv'in d){L.nv=NV.doi(L.nv,+d.nv[0],d.nv[1]);ghi();ve();q('[data-nv="'+d.nv+'"]').focus({preventScroll:true})}
