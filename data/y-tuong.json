@@ -880,6 +880,205 @@
  "hashtag": [
   "OPPOThanhHóa"
  ],
+ "tin": {
+  "ngay": "2027-01-02",
+  "nhom": [
+   {
+    "ma": "nhay",
+    "ten": "Nhảy nhẹ"
+   },
+   {
+    "ma": "vui",
+    "ten": "Tình huống vui"
+   },
+   {
+    "ma": "chup",
+    "ten": "Chụp ảnh"
+   }
+  ],
+  "muc": [
+   {
+    "nhom": "vui",
+    "ten": "Hỏi khách như lấy lời khai",
+    "nguoi": 1,
+    "la": "Mặt thật nghiêm, vừa hỏi vừa ghi, hoá ra chỉ là tư vấn.",
+    "lam": [
+     "Dựng máy ngang ngực, ngồi cầm bút và sổ, không cười.",
+     "Hỏi một khách tưởng tượng: \"Anh cho em xin họ tên. Hôm nay anh đến đây làm gì? Anh mua cho ai dùng?\"",
+     "Gập sổ, vẫn nghiêm: \"Cảm ơn anh đã hợp tác mua hàng.\""
+    ],
+    "tt": "quangtoiroine/7724241284843572486",
+    "kenh": "Quang ĐMX Duy Vinh",
+    "thich": 171028,
+    "bia": "hoi-tham",
+    "nhac": "Fear, Mystery, Suspense, Beats by Lucky",
+    "y": "",
+    "luu": "Khách là tưởng tượng, đừng dùng tên thật của ai. Đừng tự nhận là công an.",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "nhay",
+    "ten": "Dựa quầy theo nhạc sườn xám",
+    "nguoi": 2,
+    "la": "Dân đi làm diễn trend sườn xám bằng đồng phục.",
+    "lam": [
+     "Đồng nghiệp cầm máy đi theo sau lưng bạn tiến về quầy.",
+     "Lia máy thật nhanh cho nhoè hình, rồi dừng lại.",
+     "Cảnh sau: bạn dựa lưng vào quầy, hai tay mở rộng, ngửa mặt, đặt hộp máy lên trán, lắc nhẹ theo nhạc."
+    ],
+    "tt": "banxevinfastne/7721588384728157448",
+    "kenh": "Mây, Bán Xe Vinfast",
+    "thich": 14037,
+    "bia": "dua-quay",
+    "nhac": "Âm thanh gốc, Vỹ Nguyễn",
+    "y": "",
+    "luu": "Dùng hộp rỗng, đừng dùng máy thật kẻo rơi.",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "chup",
+    "ten": "Ảnh động lúc chưa kịp tạo dáng",
+    "nguoi": 2,
+    "la": "Ảnh thì đẹp, đoạn động phía trước thì hớt hải.",
+    "lam": [
+     "Bật ảnh động trong Camera. Đồng nghiệp giữ máy, đếm một, hai, ba.",
+     "Bạn chạy ào vào, suýt trượt, rồi đứng lại tạo dáng thật sang đúng lúc bấm.",
+     "Cho xem đoạn động trước, tấm ảnh đẹp sau. Chữ trên hình: \"Ảnh động không biết giữ bí mật\"."
+    ],
+    "tt": "charlesahsu/7725110026729213214",
+    "kenh": "Charles Hsu",
+    "thich": 2167960,
+    "bia": "anh-dong",
+    "nhac": "Âm thanh gốc, Charles Hsu",
+    "y": "",
+    "luu": "Chọn chỗ sàn khô, xa tủ kính.",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "vui",
+    "ten": "Rất muốn giúp nhưng có hạn",
+    "nguoi": 3,
+    "la": "Nhân viên hứa giúp hết, khách toàn nhờ chuyện trên trời.",
+    "lam": [
+     "Nhân viên chạy ra: \"Anh cần gì cứ nói, em giúp được hết!\"",
+     "Đồng nghiệp đóng khách: \"Giúp anh mua nhà được không? Giúp người yêu cũ quay lại với anh được không?\" Bạn lùi dần vào quầy.",
+     "Khách: \"Thế chọn giúp anh cái điện thoại?\" Bạn bật lại ngay: \"Cái này thì em giúp được!\""
+    ],
+    "tt": "hoanghaangels/7720959069439167796",
+    "kenh": "Hoàng Hà Angels",
+    "thich": 16924,
+    "bia": "giup-do",
+    "nhac": "",
+    "y": "",
+    "luu": "",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "chup",
+    "ten": "Dáng nên và không nên khi mặc áo dài",
+    "nguoi": 2,
+    "la": "So hai dáng cạnh nhau, người xem lưu lại để chụp Tết.",
+    "lam": [
+     "Chọn một góc có cây mai, cây đào hay đèn lồng ở cửa hàng.",
+     "Chụp đồng nghiệp hai tấm: một tấm đứng thẳng đơ, một tấm xoay nghiêng người, mắt nhìn xa.",
+     "Ghép hai tấm, chữ trên hình \"Đừng\" và \"Nên\". Làm ba cặp dáng là đủ một video."
+    ],
+    "tt": "leechieee/7725038437220322581",
+    "kenh": "Chụp ảnh cùng Lê Chi",
+    "thich": 111147,
+    "bia": "tao-dang",
+    "nhac": "",
+    "y": "",
+    "luu": "Không có áo dài thì mặc đồng phục, cách làm vẫn vậy.",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "vui",
+    "ten": "Giơ giấy nói chuyện từ xa",
+    "nguoi": 3,
+    "la": "Hai bạn thân bị tách quầy, phải viết giấy gửi nhau.",
+    "lam": [
+     "Hai bạn đứng hai quầy xa nhau, mỗi người vài tờ giấy viết chữ to. Người thứ ba cầm máy.",
+     "Bạn giơ \"Trà sữa không?\". Máy lia nhanh sang bạn kia giơ \"Vị gì?\". Lia qua lại hai, ba lượt.",
+     "Tờ cuối: \"Ai trả tiền?\". Lia sang, bạn kia đang cúi xuống lau tủ kính."
+    ],
+    "tt": "goodreviewservicecompany/7722698231926345012",
+    "kenh": "Phòng bị Good",
+    "thich": 7594,
+    "bia": "gio-giay",
+    "nhac": "DaLat duky, DzungMay",
+    "y": "",
+    "luu": "",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "nhay",
+    "ten": "Múa tay sườn xám",
+    "nguoi": 1,
+    "la": "Đứng yên một chỗ, chỉ múa tay, chưa tới 20 giây.",
+    "lam": [
+     "Xem video mẫu, tập riêng phần tay năm, sáu lần.",
+     "Dựng máy lấy từ hông trở lên, đứng trước quầy, mặc đồng phục.",
+     "Chữ trên hình: \"Người ta sườn xám, mình đồng phục\"."
+    ],
+    "tt": "dothuyquynh999/7721353967749434631",
+    "kenh": "Quỳnh Moon",
+    "thich": 212732,
+    "bia": "suon-xam",
+    "nhac": "Nhạc sườn xám bản DJ (广西仔找老婆)",
+    "y": "",
+    "luu": "",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "vui",
+    "ten": "Rỉ tai rồi đập tay",
+    "nguoi": 2,
+    "la": "Hai đồng nghiệp thì thầm, mặt tỉnh bơ, rồi đập tay nhau.",
+    "lam": [
+     "Dựng máy trên quầy, hai bạn đứng cạnh nhau, mặt nghiêm.",
+     "Bạn rỉ tai, chữ hiện \"Tan ca đi ăn lẩu không?\". Người kia rỉ lại, chữ hiện \"Tao đặt bàn rồi\".",
+     "Cả hai quay lên nhìn máy, im một giây, rồi đập tay thật to."
+    ],
+    "tt": "saramin.vietnam/7720233669838834965",
+    "kenh": "Saramin Vietnam",
+    "thich": 1964,
+    "bia": "ri-tai",
+    "nhac": "Nhật Tuấn Trinh, kính",
+    "y": "",
+    "luu": "",
+    "ngay": "2027-01-02",
+    "den": "2027-01-12"
+   },
+   {
+    "nhom": "nhay",
+    "ten": "Múa tay áo dài Tết",
+    "nguoi": 1,
+    "la": "Điệu mới đầu tháng 1, có hình tay chỉ từng động tác.",
+    "lam": [
+     "Mở video mẫu, làm theo hình bàn tay hiện phía trên.",
+     "Đứng cạnh cây mai hoặc đồ trang trí Tết của cửa hàng.",
+     "Có đồng nghiệp thì đứng hai bên cùng múa, trông vui hơn hẳn."
+    ],
+    "tt": "badbie.official/7725855207271173383",
+    "kenh": "Badbie",
+    "thich": 617,
+    "bia": "ao-dai",
+    "nhac": "Nhạc nền, Cô Thảo Quốc Phòng",
+    "y": "",
+    "luu": "",
+    "ngay": "2027-01-02",
+    "den": "2027-01-23"
+   }
+  ]
+ },
  "loai": [
   {
    "ma": "meo",
@@ -963,11 +1162,49 @@
   {
    "ma": "doi",
    "ten": "Đời thường",
-   "mo": "Bạn là ai, chuyện ở quầy, trend vui",
+   "mo": "Bạn là ai, chuyện ở quầy, tính cả trend vui",
    "loai": [
     "quen",
     "nghi",
     "ke",
+    "trend"
+   ]
+  }
+ ],
+ "chon": [
+  {
+   "ma": "meo",
+   "ten": "Mẹo hay",
+   "mo": "Một mẹo dùng máy, xem xong làm được ngay",
+   "loai": [
+    "meo"
+   ]
+  },
+  {
+   "ma": "san_pham",
+   "ten": "Sản phẩm",
+   "mo": "Điện thoại, đồng hồ, tai nghe: thử thật, nói thật",
+   "loai": [
+    "san_pham",
+    "binh",
+    "iot"
+   ]
+  },
+  {
+   "ma": "doi",
+   "ten": "Đời thường",
+   "mo": "Bạn là ai, chuyện ở quầy",
+   "loai": [
+    "quen",
+    "nghi",
+    "ke"
+   ]
+  },
+  {
+   "ma": "trend_vui",
+   "ten": "Trend vui",
+   "mo": "Trò nhiều người đang làm, quay theo kiểu của bạn",
+   "loai": [
     "trend"
    ]
   }
@@ -1174,9 +1411,9 @@
    "canh": [
     {
      "goc": "tay",
-     "giay": 5,
+     "giay": 6,
      "lam": "Một tay cầm tờ giấy dài, một tay gõ từng chữ.",
-     "noi": "Có tờ giấy dài thế này mà ngồi gõ lại à?",
+     "noi": "Cả trang giấy này, mình lấy hết chữ vào máy mà không gõ chữ nào. Tin không?",
      "chu": "Đừng gõ lại"
     },
     {
@@ -1235,7 +1472,7 @@
      "goc": "man",
      "giay": 6,
      "lam": "Quay gần một màn hình đầy biểu tượng lộn xộn.",
-     "noi": "Màn hình bạn có giống thế này không? Tìm một cái app mà lật mãi không ra.",
+     "noi": "Màn hình rối thế này, mình dọn trong ba mươi giây. Bấm giờ giúp mình nhé.",
      "chu": "Trước"
     },
     {
@@ -1293,7 +1530,7 @@
      "goc": "di",
      "giay": 6,
      "lam": "Quay ly nước đặt trên bàn, nhìn bình thường.",
-     "noi": "Cùng một ly nước này, mình chụp ba kiểu. Bạn xem kiểu nào đẹp nhất nhé.",
+     "noi": "Cùng ly nước này, mình chụp ba kiểu. Bạn đoán kiểu nào nhìn khác hẳn?",
      "chu": "Cùng một ly nước",
      "ve": "ly"
     },
@@ -1357,9 +1594,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Hai tay cầm hai máy, giơ ngang ngực.",
-     "noi": "Tay này là máy mình dùng [mấy] năm. Tay này là máy mới trên quầy. Khác nhau tới đâu nhỉ?",
+     "noi": "Máy mình dùng [mấy] năm, đặt cạnh máy mới trên quầy. Liệu mình có muốn đổi không?",
      "chu": "Cũ và mới"
     },
     {
@@ -1417,7 +1654,7 @@
      "goc": "hai",
      "giay": 6,
      "lam": "Hai máy cùng loại, khác màu, đặt cạnh nhau.",
-     "noi": "Hai chiếc này giống hệt nhau, chỉ khác màu. Vậy mà nhiều người đứng chọn rất lâu.",
+     "noi": "Chọn màu máy mà mất cả buổi? Mình có mẹo chọn xong trong ba giây.",
      "chu": "Bạn là màu nào?"
     },
     {
@@ -1538,9 +1775,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Đứng ở quầy, cười.",
-     "noi": "Làm ở đây, ngày nào mình cũng gặp ba kiểu khách này. Bạn xem mình là kiểu nào.",
+     "noi": "Ba kiểu khách mình gặp mỗi ngày. Mình cá là bạn dính ít nhất một kiểu.",
      "chu": "3 kiểu khách"
     },
     {
@@ -1601,9 +1838,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 7,
+     "giay": 6,
      "lam": "Đi bộ ra một chỗ quen gần shop.",
-     "noi": "Gần shop mình có ba góc chụp đẹp lắm, đi bộ vài phút là tới. Mình dẫn bạn đi.",
+     "noi": "Gần shop mình có ba góc chụp đẹp. Xem hết rồi chọn giúp mình góc đẹp nhất.",
      "chu": "3 góc gần shop",
      "ve": "duong"
     },
@@ -1684,9 +1921,9 @@
    "canh": [
     {
      "goc": "vat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Quay gần món ăn đang nóng.",
-     "noi": "Cùng một món, chụp trưa với chụp tối khác nhau thế nào?",
+     "noi": "Cùng một món, mình chụp trưa rồi chụp tối. Đoán xem tấm nào nhìn ngon hơn?",
      "chu": "Trưa và tối"
     },
     {
@@ -1802,9 +2039,9 @@
    "canh": [
     {
      "goc": "man",
-     "giay": 7,
+     "giay": 6,
      "lam": "Quay gần số pin lúc bắt đầu.",
-     "noi": "Xem phim một tiếng thì hết bao nhiêu pin? Mình xem thật, báo số thật. Giờ máy còn [số] phần trăm.",
+     "noi": "Pin đang [số] phần trăm. Xem phim một tiếng thì tụt bao nhiêu, bạn đoán trước đi.",
      "chu": "Bắt đầu"
     },
     {
@@ -2100,7 +2337,7 @@
      "goc": "mat",
      "giay": 7,
      "lam": "Nói như đang nói với ba mẹ.",
-     "noi": "Con sắp đi học xa, mua máy nào xịn nhất? Ba mẹ hỏi vậy thì mình hỏi lại hai câu.",
+     "noi": "Con đi học xa, có cần mua máy xịn nhất không? Trả lời hai câu này là biết.",
      "chu": "Con đi học xa"
     },
     {
@@ -2224,9 +2461,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 6,
+     "giay": 5,
      "lam": "Quay cửa shop lúc chưa mở.",
-     "noi": "Mười phút nữa là mở cửa. Trước khi bạn bước vào, bọn mình làm gì nhỉ?",
+     "noi": "Mười phút nữa mở cửa, mà quầy vẫn thế này. Liệu có kịp không?",
      "chu": "Còn 10 phút"
     },
     {
@@ -2287,9 +2524,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Ngồi xuống, thở ra một cái.",
-     "noi": "Người bán điện thoại nghỉ trưa thì làm gì? Đi theo mình nhé.",
+     "noi": "Giờ nghỉ trưa của mình có [ba mươi] phút. Đoán xem mình làm được mấy việc?",
      "chu": "Nghỉ trưa"
     },
     {
@@ -2345,7 +2582,7 @@
      "goc": "di",
      "giay": 5,
      "lam": "Quay mưa ngoài cửa kính.",
-     "noi": "Mưa thế này chắc hôm nay không ai ghé đâu nhỉ.",
+     "noi": "Mưa thế này, đố bạn hôm nay quầy mình có ai ghé không?",
      "chu": "Mưa rồi"
     },
     {
@@ -2622,9 +2859,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Nếu mua một chiếc điện thoại cho mẹ thì bạn để ý điều gì trước? Mình đi hỏi mấy người ở shop.",
+     "noi": "Mua điện thoại cho mẹ, điều đầu tiên cần xem là gì? Mỗi người một đáp án.",
      "chu": "Máy cho mẹ"
     },
     {
@@ -2685,7 +2922,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Mình thử hỏi mọi người: tả nghề bán điện thoại bằng đúng một từ thôi.",
+     "noi": "Tả nghề bán điện thoại bằng đúng một từ. Bạn đoán mọi người chọn từ gì?",
      "chu": "Một từ thôi"
     },
     {
@@ -2740,9 +2977,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Đứng ở quầy, vẫy tay.",
-     "noi": "Ngày nào mình cũng đứng đây chào khách. Hôm nay mình chào riêng bạn.",
+     "noi": "Bán điện thoại mà việc mình làm nhiều nhất lại không phải bán. Bạn đoán xem.",
      "chu": "Chào bạn"
     },
     {
@@ -2846,7 +3083,7 @@
      "goc": "mat",
      "giay": 5,
      "lam": "Ngồi, nói chậm.",
-     "noi": "Mình rất ngại máy quay. Nói thật là bây giờ vẫn còn ngại.",
+     "noi": "Mình rất ngại máy quay. Vậy mà có một người làm mình đổi ý.",
      "chu": "Vẫn còn ngại"
     },
     {
@@ -3074,7 +3311,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Diễn lại ngày đầu: đứng cứng, nói nhỏ.",
-     "noi": "Ngày đầu đi làm của mình: dạ… em chào… anh chị… ạ. Xong rồi đứng im.",
+     "noi": "Dạ… em chào… anh chị… ạ. Ngày đầu đi làm, mình chỉ nói được có thế.",
      "chu": "Ngày đầu"
     },
     {
@@ -3275,7 +3512,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Bạn thấy video mình có mười lăm giây. Còn đây là những đoạn bạn không thấy.",
+     "noi": "Video mười lăm giây này, mình quay hỏng bao nhiêu lần? Bạn đoán trước đi.",
      "chu": "Hậu trường"
     },
     {
@@ -3830,9 +4067,9 @@
    "canh": [
     {
      "goc": "vat",
-     "giay": 5,
+     "giay": 7,
      "lam": "Quay cốc cà phê hoặc ly trà buổi sáng.",
-     "noi": "Hôm nay mình nghỉ. Kế hoạch là không làm gì cả.",
+     "noi": "Hôm nay mình nghỉ, hứa là không làm gì hết. Đoán xem mình giữ lời được bao lâu?",
      "chu": "Ngày nghỉ",
      "ve": "coc"
     },
@@ -3890,9 +4127,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 4,
+     "giay": 6,
      "lam": "Quay shop lúc vắng khách cuối.",
-     "noi": "[Chín] giờ tối, người khách cuối cùng vừa ra về.",
+     "noi": "[Chín] giờ tối, khách cuối vừa về. Mình thì chưa về được, còn một việc nữa.",
      "chu": "Cuối ngày"
     },
     {
@@ -4003,9 +4240,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 5,
+     "giay": 6,
      "lam": "Quay một góc nhà đang dọn.",
-     "noi": "Sắp Tết rồi, góc này của nhà mình nhìn là thấy nản. Dọn thôi.",
+     "noi": "Góc này của nhà mình, mình nhìn còn thấy nản. Dọn xong bạn có nhận ra không?",
      "chu": "Sắp Tết",
      "ve": "nha"
     },
@@ -4066,9 +4303,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Mở đầu bằng mặt bạn, chưa chiếu clip.",
-     "noi": "Clip này công ty làm đẹp thật. Nhưng có một chỗ mình muốn nói thêm, vì ngoài quầy mình thử rồi.",
+     "noi": "Clip này công ty làm đẹp thật. Nhưng có một chỗ nhiều người lướt qua mất.",
      "chu": "Xem chỗ này"
     },
     {
@@ -4122,9 +4359,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 6,
      "lam": "Nhìn ống kính, hơi nghi ngờ.",
-     "noi": "Mẹo này trên mạng nhiều người xem lắm. Mình làm ở quầy điện thoại nên mình thử luôn xem có thật không.",
+     "noi": "Mẹo này trên mạng nhiều người tin lắm. Mình thử thật, xem đúng hay sai.",
      "chu": "Thật không?"
     },
     {
@@ -4177,9 +4414,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Cầm một nắm gạo.",
-     "noi": "Máy rơi xuống nước, nhiều người làm ngay việc này: bỏ vào thùng gạo.",
+     "noi": "Máy rơi xuống nước, bỏ ngay vào thùng gạo. Theo bạn là cứu máy hay hại máy?",
      "chu": "Bỏ vào gạo?"
     },
     {
@@ -4382,9 +4619,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Tả kiểu chụp đó bằng lời.",
-     "noi": "Dạo này lướt đâu cũng thấy kiểu chụp này: [tả kiểu chụp bằng một câu]. Ngoài đời có đẹp thế không?",
+     "noi": "Kiểu chụp này đang hot lắm: [tả bằng một câu]. Ngoài đời thì được mấy điểm?",
      "chu": "Đang hot"
     },
     {
@@ -4546,7 +4783,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Nói tên trend bằng một câu.",
-     "noi": "Trend này đang nổi lắm. Mình thử đem vào quầy điện thoại xem ra thế nào.",
+     "noi": "Trend này mà đem vào quầy điện thoại thì thành cái gì? Mình liều một lần.",
      "chu": "Bản ở quầy"
     },
     {
@@ -4593,9 +4830,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Nói thẳng.",
-     "noi": "Trên mạng ngày nào cũng có người giục bạn đổi máy. Mình bán máy, mà mình nghĩ khác.",
+     "noi": "Mình bán máy, mà hôm nay mình khuyên bạn đừng đổi. Miễn là còn đủ ba điều.",
      "chu": "Mình nghĩ khác"
     },
     {
@@ -4702,9 +4939,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Cười ngượng.",
-     "noi": "Trước khi đi bán điện thoại, mình nghĩ sai hai điều. Chắc nhiều người cũng đang nghĩ thế.",
+     "noi": "Trước khi bán điện thoại, mình nghĩ sai hai điều. Điều thứ hai chắc bạn cũng nghĩ.",
      "chu": "Mình từng sai"
     },
     {
@@ -4753,9 +4990,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 8,
+     "giay": 6,
      "lam": "Quay con đường buổi tối.",
-     "noi": "Trời tối thế này, chỉ có mấy cái đèn đường. Chụp thì có ra gì không? Mình thử ngay trước cửa shop.",
+     "noi": "Trời tối thế này mà chụp, có đọc được chữ trên biển hiệu kia không?",
      "chu": "Tối thế này"
     },
     {
@@ -4814,7 +5051,7 @@
      "goc": "doi",
      "giay": 6,
      "lam": "Nhờ đồng nghiệp đứng quay lưng ra cửa sáng.",
-     "noi": "Đứng quay lưng ra cửa thế này mà chụp thì mặt hay bị tối đen.",
+     "noi": "Đứng ngược sáng thế này, mặt tối đen. Mình sửa bằng đúng một cái chạm.",
      "chu": "Ngược nắng"
     },
     {
@@ -4993,7 +5230,7 @@
      "goc": "can",
      "giay": 6,
      "lam": "Quay mặt lưng máy bắt sáng.",
-     "noi": "Chọn màu máy, đừng chỉ nhìn trên kệ. Đặt thử lên áo bạn hay mặc đã.",
+     "noi": "Cùng một chiếc máy, đặt lên ba bộ đồ. Đoán xem bộ nào làm máy nổi nhất?",
      "chu": "Thử với áo"
     },
     {
@@ -5103,9 +5340,9 @@
    "canh": [
     {
      "goc": "doi",
-     "giay": 5,
+     "giay": 6,
      "lam": "Hai người đứng, một người luôn phải cầm máy.",
-     "noi": "Chụp nhóm lúc nào cũng thiếu đúng một người, là người cầm máy.",
+     "noi": "Chụp nhóm lúc nào cũng thiếu người cầm máy. Lần này đủ mặt, mà không nhờ ai.",
      "chu": "Thiếu một người"
     },
     {
@@ -5162,7 +5399,7 @@
      "goc": "vat",
      "giay": 6,
      "lam": "Quay con mèo hoặc con chó đang chạy.",
-     "noi": "Ai nuôi mèo nuôi chó đều biết, cứ giơ máy lên là nó quay đi chỗ khác.",
+     "noi": "Con này cứ thấy máy là quay đi. Đoán xem hôm nay mình chụp được không?",
      "chu": "Không chịu yên",
      "ve": "meo"
     },
@@ -5213,9 +5450,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Cầm máy lên.",
-     "noi": "Ai cũng nói máy này hợp với ai. Hôm nay mình nói ngược lại: nó không hợp với ai.",
+     "noi": "Ai cũng nói máy này hợp với ai. Còn mình nói thẳng ai nên khoan mua.",
      "chu": "Không hợp với ai?"
     },
     {
@@ -5271,9 +5508,9 @@
    "canh": [
     {
      "goc": "man",
-     "giay": 7,
+     "giay": 6,
      "lam": "Quay gần một tin nhắn thoại tự gửi.",
-     "noi": "Mẹ hay gửi tin nhắn thoại. Máy để trên bàn, mình đứng xa thì có nghe rõ không? Thử nhé.",
+     "noi": "Đứng xa [số] bước, còn nghe rõ tin nhắn thoại của mẹ không? Bạn đoán đi.",
      "chu": "Nghe rõ không?",
      "ve": "nhan"
     },
@@ -5326,7 +5563,7 @@
      "goc": "mat",
      "giay": 7,
      "lam": "Nhìn ống kính.",
-     "noi": "Ảnh Tết nhà nào cũng đứng một hàng, tay để thẳng, cười. Năm nay đổi kiểu đi, mình chỉ ba kiểu.",
+     "noi": "Ảnh Tết năm nào cũng đứng một hàng. Thử ba kiểu này, kiểu cuối khỏi cần tạo dáng.",
      "chu": "Đổi kiểu đi"
     },
     {
@@ -5386,9 +5623,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Tết này nhiều bạn mua điện thoại biếu ba mẹ. Đừng chỉ đưa cái hộp, làm sẵn ba việc này trước.",
+     "noi": "Mua điện thoại biếu ba mẹ, đưa mỗi cái hộp là chưa đủ. Còn thiếu ba việc.",
      "chu": "Biếu ba mẹ"
     },
     {
@@ -5446,9 +5683,9 @@
    "canh": [
     {
      "goc": "anh",
-     "giay": 6,
+     "giay": 5,
      "lam": "Hiện một tấm bị nghiêng, thừa nhiều chỗ.",
-     "noi": "Tấm này chụp vội, nghiêng hẳn một bên, lại thừa cả thùng rác. Xoá thì tiếc.",
+     "noi": "Tấm này nghiêng, lại dính cả thùng rác. Xoá đi, hay vẫn cứu được?",
      "chu": "Tiếc quá"
     },
     {
@@ -5497,9 +5734,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 7,
+     "giay": 6,
      "lam": "Một tay xách túi, một tay cầm máy.",
-     "noi": "Đi chợ về, tay xách nách mang, còn đúng một tay để bấm máy. Mà nút thì ở tít trên cao.",
+     "noi": "Tay xách đồ, còn đúng một tay. Làm sao bấm được cái nút tít trên cao?",
      "chu": "Còn một tay"
     },
     {
@@ -5547,7 +5784,7 @@
      "goc": "mat",
      "giay": 5,
      "lam": "Ngồi yên, nhìn ống kính, nói chậm.",
-     "noi": "Chào bạn, người lạ. Đây là một trong những video đầu tiên của mình.",
+     "noi": "Chào bạn, người lạ. Xem hết video này là mình quen nhau.",
      "chu": "Chào người lạ"
     },
     {
@@ -5595,7 +5832,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Cầm máy tự quay.",
-     "noi": "Ngày một. Mình tập làm video trong ba mươi ngày. Hôm nay mình run lắm.",
+     "noi": "Ngày một trên ba mươi, mình đang run. Đoán xem tới ngày cuối mình còn run không?",
      "chu": "Ngày 1"
     },
     {
@@ -5641,9 +5878,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Lấy tay che mặt rồi bỏ ra.",
-     "noi": "Ngại lên hình? Mình cũng thế, tới giờ vẫn ngại. Mình làm ba việc này nên đỡ hẳn.",
+     "noi": "Ngại lên hình mà vẫn quay được. Mình làm ba việc, việc thứ ba hơi lạ.",
      "chu": "Ngại lên hình?"
     },
     {
@@ -5696,9 +5933,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 8,
+     "giay": 7,
      "lam": "Tập trước gương, nói trôi chảy.",
-     "noi": "Dạ em chào chị, chị cần tìm máy để chụp ảnh hay làm việc ạ? Trôi chảy quá, mai mình nói y như này.",
+     "noi": "Dạ em chào chị, chị cần tìm máy để làm gì ạ? Thuộc rồi, mai chắc chắn ổn.",
      "chu": "Lúc tập"
     },
     {
@@ -5909,9 +6146,9 @@
    "canh": [
     {
      "goc": "ban",
-     "giay": 7,
+     "giay": 6,
      "lam": "Viết số 1 đến 12 lên tờ giấy.",
-     "noi": "Năm mới mình không đặt mục tiêu to nữa, vì năm nào cũng quên. Mình viết mười hai điều nhỏ.",
+     "noi": "Mình viết mười hai điều mong cho năm nay. Có một dòng mình phải che lại.",
      "chu": "12 điều",
      "ve": "giay"
     },
@@ -5960,9 +6197,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 5,
+     "giay": 6,
      "lam": "Quay quầy lúc còn bừa.",
-     "noi": "Mai là có không khí Tết rồi, mà quầy mình đang thế này đây.",
+     "noi": "Quầy đang bừa thế này, mà mai phải có không khí Tết. Kịp không nhỉ?",
      "chu": "Trước khi dọn"
     },
     {
@@ -6021,9 +6258,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 7,
+     "giay": 6,
      "lam": "Nhìn ống kính.",
-     "noi": "Có người dùng hết ba trăm GB vẫn kêu thiếu, có người mấy năm chưa hết ba mươi. Bạn là ai?",
+     "noi": "Bạn mua máy nhiều bộ nhớ, nhưng thật ra đang dùng hết bao nhiêu? Đoán trước đi.",
      "chu": "Bao nhiêu GB?"
     },
     {
@@ -6123,9 +6360,9 @@
    "canh": [
     {
      "goc": "tay",
-     "giay": 7,
+     "giay": 6,
      "lam": "Vuốt tắt liên tục các app trên máy.",
-     "noi": "Nhiều người cứ vài phút lại mở ra vuốt tắt hết app, nghĩ là làm thế cho đỡ tốn pin.",
+     "noi": "Vuốt tắt hết app cho đỡ tốn pin. Theo bạn là đỡ thật, hay tốn thêm?",
      "chu": "Vuốt, vuốt, vuốt"
     },
     {
@@ -6171,9 +6408,9 @@
    "canh": [
     {
      "goc": "man",
-     "giay": 8,
+     "giay": 6,
      "lam": "Quay một tin nhắn lạ do bạn tự soạn.",
-     "noi": "Bạn nhận được tin nhắn thế này: tài khoản sắp bị khoá, bấm vào đường dẫn để xác nhận ngay. Bạn có bấm không?",
+     "noi": "Tin nhắn báo tài khoản sắp bị khoá, bảo bấm vào đường dẫn. Bạn bấm hay không?",
      "chu": "Bấm không?",
      "ve": "nhan"
     },
@@ -6277,9 +6514,9 @@
    "canh": [
     {
      "goc": "doi",
-     "giay": 7,
+     "giay": 6,
      "lam": "Đồng nghiệp đứng cho bạn chụp.",
-     "noi": "Chụp người mà dính một trong ba lỗi này là hỏng cả tấm ảnh. Mình chụp hỏng cho bạn xem trước.",
+     "noi": "Chụp người hay dính ba lỗi này. Ảnh trong máy bạn đang dính mấy lỗi?",
      "chu": "3 lỗi"
     },
     {
@@ -6342,7 +6579,7 @@
      "goc": "doi",
      "giay": 6,
      "lam": "Chụp người đứng, máy cầm bình thường.",
-     "noi": "Chụp bình thường, máy để ngang mặt thế này, thì người nhìn ngắn đi một khúc.",
+     "noi": "Cùng một người, cùng một chỗ đứng. Mình làm chân dài ra mà không chỉnh ảnh.",
      "chu": "Cầm bình thường"
     },
     {
@@ -6390,9 +6627,9 @@
    "canh": [
     {
      "goc": "vat",
-     "giay": 8,
+     "giay": 6,
      "lam": "Quay khóm hoa thấp.",
-     "noi": "Hoa mọc thấp thế này, đứng chụp từ trên xuống thì chỉ thấy toàn đất. Mà nằm ra chụp thì bẩn hết áo.",
+     "noi": "Hoa sát đất thế này, chụp sao cho đẹp mà khỏi phải nằm ra đất?",
      "chu": "Hoa thấp",
      "ve": "hoa"
     },
@@ -6504,9 +6741,9 @@
    "canh": [
     {
      "goc": "di",
-     "giay": 7,
+     "giay": 6,
      "lam": "Quay trời tối hoặc ánh đèn xa.",
-     "noi": "Năm nào chụp pháo hoa về mở ra cũng toàn vệt nhoè đúng không? Năm nay làm theo ba bước này.",
+     "noi": "Năm nào chụp pháo hoa cũng toàn vệt nhoè? Thiếu đúng ba bước này thôi.",
      "chu": "Năm nào cũng nhoè",
      "ve": "dem"
     },
@@ -6617,9 +6854,9 @@
    "canh": [
     {
      "goc": "man",
-     "giay": 6,
+     "giay": 7,
      "lam": "Quay phần bộ nhớ gần đầy.",
-     "noi": "Máy báo đầy bộ nhớ, khoan xoá ảnh của con, của nhà. Làm ba bước này trước.",
+     "noi": "Máy báo đầy, mà mình không muốn xoá tấm ảnh nào. Ba bước này cứu được bao nhiêu?",
      "chu": "Khoan xoá ảnh",
      "ve": "bonho"
     },
@@ -6679,7 +6916,7 @@
      "goc": "man",
      "giay": 6,
      "lam": "Quay màn hình đang để mặc định.",
-     "noi": "Ngày mở máy bao nhiêu lần, mà lúc nào cũng thấy đúng một cái hình. Đổi thôi.",
+     "noi": "Một phút nữa, chiếc máy này nhìn như máy khác. Mà mình không mua thêm gì hết.",
      "chu": "Trước"
     },
     {
@@ -6737,7 +6974,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Hai tay ôm hộp máy, điện thoại reo ở xa.",
-     "noi": "Hai tay đang bận mà điện thoại lại reo. Trước đây là mình bỏ lỡ luôn.",
+     "noi": "Hai tay ôm đầy đồ mà điện thoại reo ở tận kia. Nghe kiểu gì đây?",
      "chu": "Hai tay đang bận"
     },
     {
@@ -6795,9 +7032,9 @@
    "canh": [
     {
      "goc": "hai",
-     "giay": 4,
+     "giay": 6,
      "lam": "Dựng điện thoại lên kệ, hai người đứng xa.",
-     "noi": "Chụp cả nhóm mà không ai phải chạy. Xem nhé.",
+     "noi": "Chụp cả nhóm, không ai cầm máy, cũng không ai phải chạy. Bằng cách nào?",
      "chu": "Không ai phải chạy"
     },
     {
@@ -6856,9 +7093,9 @@
    "canh": [
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 6,
      "lam": "Quay gần mặt đồng hồ đang để mặc định.",
-     "noi": "Mặt đồng hồ này đẹp, nhưng mà giống của mọi người.",
+     "noi": "Mặt đồng hồ này giống hệt của mọi người. Lát nữa thì không còn cái thứ hai.",
      "chu": "Giống mọi người",
      "ve": "dongho"
     },
@@ -6920,7 +7157,7 @@
      "goc": "mat",
      "giay": 6,
      "lam": "Giơ cổ tay, nhìn ống kính.",
-     "noi": "Một chiếc đồng hồ mà đeo đi làm, đi chơi, đi tập đều được không? Mình thử.",
+     "noi": "Một chiếc đồng hồ, ba bộ đồ. Đoán xem bộ nào đeo vào nhìn lệch nhất?",
      "chu": "3 bộ đồ"
     },
     {
@@ -6976,8 +7213,12 @@
      "goc": "mat",
      "giay": 7,
      "lam": "Đầu ca, giơ cổ tay.",
-     "noi": "Ai cũng bảo bán điện thoại là đứng một chỗ. Hôm nay mình đeo đồng hồ đếm thử.",
-     "chu": "Đếm thử một ngày"
+     "noi": "Đứng quầy cả ngày thì đi được mấy bước? Mình đoán [ba nghìn], cuối ca mở ra xem.",
+     "chu": "Đếm thử một ngày",
+     "khac": [
+      "Bạn đoán một con số đi: đứng quầy hết ca, mình đi bao nhiêu bước?",
+      "[Bạn mình] bảo đứng quầy nhàn lắm. Mình cược [ly trà sữa], cuối ca xem số bước."
+     ]
     },
     {
      "goc": "can",
@@ -6985,29 +7226,45 @@
      "lam": "Quay số bước lúc đầu ca.",
      "noi": "Đầu ca, số bước của mình là từng này.",
      "chu": "Đầu ca",
-     "ve": "dongho"
+     "ve": "dongho",
+     "khac": [
+      "Mới vào ca, đồng hồ đang ở số này. Bạn nhớ giúp mình nhé.",
+      "Số lúc bắt đầu đây. Cuối ca mình xem lại."
+     ]
     },
     {
      "goc": "di",
      "giay": 5,
      "lam": "Đi lại quanh quầy, lấy máy, lau kệ.",
      "noi": "Lấy máy, cất máy, ra cửa, vào kho. Cứ thế cả ngày.",
-     "chu": ""
+     "chu": "",
+     "khac": [
+      "Khách hỏi máy, mình đi lấy. Khách hỏi ốp, mình lại đi lấy.",
+      "Tưởng đứng yên, mà hết ra cửa lại vào kho."
+     ]
     },
     {
      "goc": "can",
-     "giay": 4,
+     "giay": 5,
      "lam": "Quay số bước lúc cuối ca.",
-     "noi": "Cuối ca, [đọc số bước thật].",
+     "noi": "Cuối ca, [đọc số bước thật]. Bạn đoán có trúng không?",
      "chu": "Cuối ca",
-     "ve": "dongho"
+     "ve": "dongho",
+     "khac": [
+      "Hết ca rồi. Giờ là [đọc số bước thật].",
+      "Khoan nhìn, chốt số của bạn đi. Rồi, [đọc số bước thật]."
+     ]
     },
     {
      "goc": "mat",
      "giay": 4,
      "lam": "Nhìn ống kính, đấm đấm vào chân.",
      "noi": "Bảo sao tối về cái chân nó biểu tình.",
-     "chu": ""
+     "chu": "",
+     "khac": [
+      "Thảo nào tối về chỉ muốn gác chân lên.",
+      "Còn bạn, một ngày đi bao nhiêu bước?"
+     ]
     }
    ],
    "hoi": "Đoán xem nghề của bạn một ngày đi bao nhiêu bước?",
@@ -7477,9 +7734,9 @@
    "canh": [
     {
      "goc": "can",
-     "giay": 5,
+     "giay": 6,
      "lam": "Quay hộp tai nghe trên tay.",
-     "noi": "Tai nghe mới mua về, kết nối lần đầu thế này.",
+     "noi": "Tai nghe mới, kết nối lần đầu mất bao lâu? Bạn đếm cùng mình nhé.",
      "chu": "Lần đầu",
      "ve": "tainghe"
     },
@@ -8082,9 +8339,9 @@
    "canh": [
     {
      "goc": "mat",
-     "giay": 5,
+     "giay": 6,
      "lam": "Giơ hai tờ giấy úp.",
-     "noi": "Mai quay gì mình để bạn chọn. Có hai ý ở đây.",
+     "noi": "Hai tờ giấy này là hai ý. Mai mình chỉ quay một, bạn chọn tờ nào?",
      "chu": "Bạn chọn"
     },
     {

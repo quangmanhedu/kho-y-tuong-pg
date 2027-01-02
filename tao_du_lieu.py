@@ -238,6 +238,9 @@ for v in Y:
     assert len(LOI[v['ma']])==len(v['canh']),(v['ma'],len(LOI[v['ma']]),len(v['canh']))
     for c,t in zip(v['canh'],LOI[v['ma']]):
         if t!='=':c['noi']=t
+import mo_dau;mo_dau.gan(Y);mo_dau.kiem(Y)
+for v in Y:
+    for c in v['canh']:
         c['giay']=max(c['giay'],math.ceil(len(c['noi'].split())/3.5)+1)
 for l in LAM.strip().splitlines():
     m,i,viec=l.strip().split('|');next(v for v in Y if v['ma']==m)['canh'][int(i)]['lam']=viec
@@ -250,13 +253,14 @@ for v in Y:
     for i,x in HINH.get(v['ma'],{}).items():v['canh'][i]['ve']=x
 assert set(HINH)<={v['ma'] for v in Y}
 for v in Y:v['ky']=ky_nang(v)
+import trend_hom_nay,goi_y_loi;goi_y_loi.gan(Y)
 chu_de.gan(Y)
 for v in Y:
     assert v['kieu'] in {k[0] for k in K} and all(c['goc'] in GOC for c in v['canh']),v['ma']
     v['mat']=int(any(c['goc'] in('mat','doi','khach','ghep') for c in v['canh']))   # tự tính: có cảnh thấy mặt hay không
     assert v['nguoi']==2 or not any(c['goc']=='doi' for c in v['canh']),v['ma']
 assert len({v['ma'] for v in Y}|{k[0] for k in K})==len(Y)+len(K)   # mã ý và mã kiểu dùng chung trong link
-D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),**ho.du_lieu([x[0] for x in KY]+[x[0] for x in the.DUNG+the.AI]),bt=bieu_tuong.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],**chu_de.du_lieu(),pixel=json.load(open('canh_pixel.json',encoding='utf8')),anh_quay=sorted(f[:-4] for f in __import__('os').listdir('anh/quay') if f.endswith('.png') and not f.endswith('_nho.png')) if __import__('os').path.isdir('anh/quay') else [],y=Y)
+D=dict(ban='2027-01-01',goc={k:dict(ten=a,dat=b) for k,(a,b) in GOC.items()},kieu=[dict(ma=a,ten=b,mo=c) for a,b,c in K],**the.du_lieu(),**ho.du_lieu([x[0] for x in KY]+[x[0] for x in the.DUNG+the.AI]),bt=bieu_tuong.du_lieu(),truoc_dang=TRUOC_DANG,hashtag=['OPPOThanhHóa'],**trend_hom_nay.du_lieu(Y),loai=[dict(ma=a,ten=b) for a,b in LOAI],ky=[dict(ma=a,ten=b,mo=c) for a,b,c in reversed(KY)],**chu_de.du_lieu(),pixel=json.load(open('canh_pixel.json',encoding='utf8')),anh_quay=sorted(f[:-4] for f in __import__('os').listdir('anh/quay') if f.endswith('.png') and not f.endswith('_nho.png')) if __import__('os').path.isdir('anh/quay') else [],y=Y)
 pathlib.Path(__file__).with_name('data').joinpath('y-tuong.json').write_text(json.dumps(D,ensure_ascii=False,indent=1),encoding='utf8')
 print(len(Y),'ý,',sum(len(v['canh']) for v in Y),'cảnh;',{b:sum(v['kieu']==a for v in Y) for a,b,_ in K})
 for v in Y:

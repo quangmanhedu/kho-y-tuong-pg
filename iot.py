@@ -32,7 +32,7 @@ def them(y0):
     ('mat',5,'Đầu ca, giơ cổ tay.','Ai cũng bảo bán điện thoại là đứng một chỗ. Hôm nay mình đeo đồng hồ đếm thử.','Đếm thử một ngày'),
     ('can',4,'Quay số bước lúc đầu ca.','Đầu ca, số bước của mình là từng này.','Đầu ca'),
     ('di',5,'Đi lại quanh quầy, lấy máy, lau kệ.','Lấy máy, cất máy, ra cửa, vào kho. Cứ thế cả ngày.',''),
-    ('can',4,'Quay số bước lúc cuối ca.','Cuối ca, [đọc số bước thật].','Cuối ca'),
+    ('can',4,'Quay số bước lúc cuối ca.','Cuối ca, [đọc số bước thật]. Bạn đoán có trúng không?','Cuối ca'),
     ('mat',4,'Nhìn ống kính, đấm đấm vào chân.','Bảo sao tối về cái chân nó biểu tình.','')],
     'Đoán xem nghề của bạn một ngày đi bao nhiêu bước?','Đọc đúng số trên đồng hồ, không làm tròn cho đẹp.')
     y('dh-dem-qua-ngu','Đêm qua mình ngủ thế nào?',1,1,10,[

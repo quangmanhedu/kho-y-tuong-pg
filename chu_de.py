@@ -67,8 +67,10 @@ NGAN=dict(chup='Chụp ảnh đẹp',bo_me='Máy cho bố mẹ',meo='Mẹo mỗi
 # 3 thể loại PG nhìn thấy, gộp từ 8 loại bên trong. mã, tên, nói cho dễ hiểu, các loại bên trong
 NHOM=[('meo','Mẹo hay','Một mẹo dùng máy, xem xong làm được ngay',['meo']),
 ('san_pham','Sản phẩm','Điện thoại, đồng hồ, tai nghe: thử thật, nói thật',['san_pham','binh','iot']),
-('doi','Đời thường','Bạn là ai, chuyện ở quầy, trend vui',['quen','nghi','ke','trend'])]
+('doi','Đời thường','Bạn là ai, chuyện ở quầy, tính cả trend vui',['quen','nghi','ke','trend'])]
+# màn chọn kiểu có 4 ô: Trend vui đứng riêng (trainer chốt 02/01/2027), nhưng chỉ tiêu tuần vẫn tính vào Đời thường
+CHON=NHOM[:2]+[('doi','Đời thường','Bạn là ai, chuyện ở quầy',['quen','nghi','ke']),('trend_vui','Trend vui','Trò nhiều người đang làm, quay theo kiểu của bạn',['trend'])]
 # mỗi tuần 3 video, chia theo chặng; viết trước là quay trước. Chặng 2 đến 4 cộng lại khoảng 2 phần 10 là đời thường
 TUAN=[[('doi',2),('meo',1)],[('meo',2),('san_pham',1)],[('san_pham',2),('doi',1)],[('doi',1),('san_pham',1),('meo',1)]]
 assert all(sum(n for _,n in t)==3 for t in TUAN) and len(TUAN)==len(CHANG) and sorted(sum((n[3] for n in NHOM),[]))==sorted(THEO_LOAI)
-def du_lieu():return dict(nhom=[dict(ma=a,ten=b,mo=c,loai=d) for a,b,c,d in NHOM],tuan=TUAN,chang=CHANG,chu_de=[dict(ma=a,ten=b,ngan=NGAN[a],cho=c,bio=d) for a,b,c,d in CD])
+def du_lieu():return dict(nhom=[dict(ma=a,ten=b,mo=c,loai=d) for a,b,c,d in NHOM],chon=[dict(ma=a,ten=b,mo=c,loai=d) for a,b,c,d in CHON],tuan=TUAN,chang=CHANG,chu_de=[dict(ma=a,ten=b,ngan=NGAN[a],cho=c,bio=d) for a,b,c,d in CD])
