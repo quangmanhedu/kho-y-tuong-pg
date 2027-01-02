@@ -1,7 +1,7 @@
 /* Nhớ tiến trình theo từng người. App mở trang bằng link …/#ma=<mã>; phần sau dấu # không gửi lên máy chủ web, đọc xong là xoá khỏi thanh địa chỉ.
    Mỗi mã một ngăn riêng trên máy. LINK trống thì chỉ nhớ trên máy này; điền link Apps Script (kết thúc bằng /exec) thì đổi máy vẫn còn. */
 var NoiLuu=(function(){
-var LINK='';
+var LINK='https://script.google.com/macros/s/AKfycbxWn_tRRGnYhkOhYN7ploeygESIf5NX5ZOAe0kB2II3yAtCNCOoBNJrElpynqqGFxoc/exec';
 /* gộp hai bản: video đã xong thì lấy đủ cả hai, số lần tập lấy bên nhiều hơn, còn lại theo bản mới hơn. Máy chủ dùng đúng hàm này */
 function gop(a,b){if(!a)return b;if(!b)return a;var moi=(a.luc||0)>=(b.luc||0)?a:b,cu=moi===a?b:a,ra={},k,
  cap=function(x){var p=x.phim||[],n=x.ng||[];return p.map(function(m,i){return{m:m,g:n[n.length-p.length+i]||''}})},A=cap(moi),B=cap(cu),dung=[];for(k in moi)ra[k]=moi[k];
