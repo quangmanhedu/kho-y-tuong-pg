@@ -111,3 +111,9 @@
 .kyt .loi-chao{position:relative;padding:12px 14px;background:#fbf6ec;box-shadow:0 0 0 3px var(--go);line-height:1.4;text-align:center;margin:2px 0 14px}.kyt .loi-chao::after{content:"";position:absolute;left:50%;bottom:-13px;width:12px;height:12px;margin-left:-6px;background:#fbf6ec;box-shadow:-3px 0 var(--go),3px 0 var(--go),0 3px var(--go);z-index:1}
 .kyt .san.chao{--tru:183px}.kyt .san.chao .bon{display:block}.kyt .san.chao .kn{padding:0;background:none;box-shadow:none}.kyt .san.chao .kn u{left:0;top:-10px;transform:none;min-width:24px;padding:0 6px;background:var(--x);font-size:14px;line-height:24px}.kyt .san.chao .kn b{font-size:16px}.kyt .san.chao .kn em{font-style:normal;font-size:12px;line-height:1.3;padding:0 3px;background:#fbf6ec;color:var(--mo);white-space:nowrap}
 .kyt .xem-kn{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);min-height:44px;padding:0 14px;font-size:15px;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.kyt .sau .xa{filter:blur(4px) brightness(.93) saturate(1.15)}.kyt .sau img.xa{filter:blur(1px)}
+/* ba lớp: quầy sáng mà mờ ở xa, nhân vật và kỹ năng nét ở giữa có bóng đổ, mặt bàn nét ở gần */
+.kyt .sau .suong{background:radial-gradient(150px 160px at 50% 52%,#fffaf0c0,transparent),linear-gradient(#ffffff38,#ffffff12 60%,#5a402a30)}
+.kyt .sau .ban{height:20%;background:linear-gradient(#fffdf7 0 6px,#d9c3a0 6px 9px,#ecdfc8 9px,#cfb88f);box-shadow:0 -12px 20px #4a332047}
+.kyt .san .kn>i:not(.cham){box-shadow:0 4px 0 #b98a6c,0 9px 14px #1d140e73,0 0 0 3px #fffdf7}.kyt .san .kn b{font-weight:700}.kyt .san .kn b,.kyt .san .kn em,.kyt .san .kn .cham,.kyt .san .kn>span{box-shadow:0 2px 5px #1d140e38}
+.kyt .san .nv::before{content:none}.kyt .san .nv::after{pointer-events:none}.kyt .san .nv .px{filter:drop-shadow(0 10px 8px #1d140e75)}
