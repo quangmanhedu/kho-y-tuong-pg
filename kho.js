@@ -151,10 +151,8 @@ var daQuay=function(x){if(!Array.isArray(x.q))x.q=buoc(x).slice(0,x.b).filter(fu
 var canhXong=function(x){return daQuay(x).length},phanCua=function(b){return'p'in b?b.p:PHAN_CUA[b.k]},phanNay=function(x){return phanCua(buoc(x)[x.b])},dauPhan=function(x,i){return buoc(x).map(phanCua).indexOf(i)},viTri=function(x,k,i){var r=-1;buoc(x).forEach(function(b,j){if(b.k===k&&(i===undefined||b.i===i))r=j});return r};
 /* xong cảnh này thì sang cảnh chưa quay gần nhất phía sau, hết phía sau thì quay về cảnh còn thiếu, đủ rồi thì xem lại */
 var canhKe=function(x,i){var n=tim(x.ma).canh.length,Q=daQuay(x);for(var k=1;k<=n;k++)if(Q.indexOf((i+k)%n)<0)return viTri(x,'canh',(i+k)%n);return viTri(x,'xem')};
-/* mở lại video dở mà đang đứng ở cảnh đã quay thì nhảy tới cảnh còn thiếu */
-var canhThieu=function(x){var b=buoc(x)[x.b];if(b.k==='canh'&&daQuay(x).indexOf(b.i)>=0)x.b=canhKe(x,b.i);return x};
-var toiDau=function(x){var b=buoc(x)[canhThieu(x).b],o=phanCua(b);return o===0?(canhXong(x)?'Quay tiếp cảnh ':'Quay cảnh ')+((b.i||0)+1):o===2?'Đăng video':b.k==='cho'?'Nhận video':b.k==='xuat'?'Lưu video':x.tu?'Ghép cảnh tiếp':'Nộp video'};
-var xongMay=function(x){var n=tim(x.ma).canh.length,c=canhXong(x);return dangCho(x)?'Đã nộp, trainer đang ghép':!c?'Chưa quay cảnh nào':c<n?'Đã quay '+c+' trên '+n+' cảnh':'Đã quay đủ '+n+' cảnh'};
+var toiDau=function(x){var b=buoc(x)[x.b],o=phanCua(b);return o===0?'Xem kịch bản':o===2?'Đăng video':b.k==='cho'?'Nhận video':b.k==='xuat'?'Lưu video':x.tu?'Ghép cảnh tiếp':'Nộp video'};
+var xongMay=function(x){var b=buoc(x)[x.b],o=phanCua(b);return dangCho(x)?'Đã nộp, trainer đang ghép':o===2?'Chờ bạn đăng':o===1?'Chờ bạn nộp video':'Đang xem kịch bản'};
 /* đã gửi, đang chờ trainer ghép */
 var dangCho=function(x){return buoc(x)[x.b].k==='cho'};
 /* ---- mỗi ngày một nhiệm vụ, một video, theo thể loại tuần này còn thiếu. Ý đang dở không đưa lại, ý đã quay nhường chỗ cho ý chưa quay ---- */
@@ -266,43 +264,34 @@ var tich=function(A){return'<div class="tich">'+A.map(function(t){return'<label>
 /* ---- MỘT KHUNG CHO CẢ VIDEO (trainer chốt 02/01/2027): trên là tên video và 3 tab, dưới là một nút, chỉ phần giữa đổi. Thêm giai đoạn hay bước thì sửa trong ruột, không thêm khung ---- */
 /* thẻ tập, chạm mới mở ra; mở là tính một lần tập */
 var theTap=function(m,n){var t=lay(n==='a'?D.ai:D.dung,m),mo=S.mot===n;return'<div class="meo'+(mo?' mo':'')+'"><button data-mot="'+n+'" aria-expanded="'+mo+'"><span>'+(n==='a'?'Nhờ AI: ':'Mẹo nên thử: ')+h(t.ten)+'</span></button>'+(mo?'<div><p>'+h(t.mo)+'</p>'+cachLam(t,n==='a'?'ai':'dung')+linkVideo(t)+(n==='a'?'<div class="hai-nut">'+nut('data-chep="ai"','Chép câu lệnh','phu')+'<a class="phu" href="https://gemini.google.com/app" target="_blank" rel="noopener">Mở Gemini</a></div><p class="mo">Đừng dán tên, số điện thoại hay ảnh của khách.</p>':'')+'</div>':'')+'</div>'};
-/* chữ trạng thái gửi của một cảnh (nop-video.js). O.nop không có thì trang chạy như cũ: PG tự tải lên Drive */
-var Gui=function(y,i){return O.nop&&O.nop.o(y.ma,i)},chuGui=function(u){return u.nhac?'Nên quay lại: '+u.nhac:u.tt==='ok'?'✓ Đã gửi':u.tt==='loi'?'Chưa gửi được: '+u.chu:u.tt==='gui'?'Đang gửi '+u.p+'%':'Chờ gửi'},mauGui=function(u){return u.nhac||u.tt==='loi'?'hong':u.tt==='ok'?'on':'cho'};
-var dongGui=function(y,i,goc){var u=Gui(y,i);return u?'<span class="up '+mauGui(u)+'" data-up="'+i+'">'+h(chuGui(u))+'</span>':goc};
-/* hai nút lấy video cho một cảnh: mở thẳng camera của máy, hoặc chọn đoạn đã quay */
-var nutLay=function(i,da){return'<label class="phu">Chọn có sẵn<input type="file" accept="video/*" data-lay="'+i+'"></label><label class="chinh">'+(da?'Quay lại cảnh ':'Mở camera quay cảnh ')+(i+1)+'<input type="file" accept="video/*" capture="environment" data-lay="'+i+'"></label>'};
-/* ruột tab 1: cảnh đang làm mở to, cảnh khác thu một dòng */
-var oGui=function(y,i){var u=Gui(y,i);return!u?'':'<div class="kq '+mauGui(u)+'"><span data-up="'+i+'">'+h(chuGui(u))+'</span>'+(u.nhac?'<button class="phu" data-giu="'+i+'">Giữ bản này</button>':u.tt==='loi'?'<button class="phu" data-gl="'+i+'">Gửi lại</button>':'')+'</div>'};
-function ruotCanh(x,y,moI){var Q=daQuay(x),a=x.a&&lay(D.ai,x.a),n=y.canh.length;
- return(x.d&&lay(D.dung,x.d)?theTap(x.d,'d'):'')+'<ol class="kb">'+y.canh.map(function(c,i){var da=Q.indexOf(i)>=0,ten='Cảnh '+(i+1)+(da?' <em>✓ Đã quay</em>':'');
-  return i===moI?'<li class="mo-ra"><div class="tren">'+hinh(c.ve||c.goc,c.chu)+'<div><h2>'+ten+'</h2><p>'+h(c.lam)+'</p><p class="mo">'+h(D.goc[c.goc].dat)+'</p></div></div>'+(c.noi?'<p class="mo">Bạn nói, khoảng '+c.giay+' giây</p><p class="cau'+(c.noi.length>150?' c3':c.noi.length>70?' c2':'')+'">'+noiHtml(c.noi)+'</p>':'<p class="cau c2">Không cần nói, quay '+c.giay+' giây</p>')+oGui(y,i)+'</li>'
-  :'<li class="gap'+(da?' r':'')+'"><button data-canh="'+i+'">'+hinh(c.ve||c.goc)+'<span><b>'+ten+'</b>'+dongGui(y,i,'<span class="mo">'+(c.noi?noiHtml(c.noi):h(c.lam))+'</span>')+'</span></button></li>'}).join('')+'</ol>'
+/* các đoạn video của một bài (nop-video.js). PG chọn một hay nhiều video cùng lúc, hệ thống tự đặt tên và gửi */
+var doanGui=function(y){return O.nop?O.nop.ds(y.ma):[]},chuGui=function(u){return u.tt==='ok'?'✓ Đã gửi'+(u.nhac?'. '+u.nhac:''):u.tt==='loi'?'Chưa gửi được: '+u.chu:u.tt==='gui'?'Đang gửi '+u.p+'%':'Chờ gửi'},mauGui=function(u){return u.nhac||u.tt==='loi'?'hong':u.tt==='ok'?'on':'cho'};
+var nutChon=function(chu,phu){return'<label class="'+(phu?'phu':'chinh')+'">'+chu+'<input type="file" accept="video/*" multiple data-lay></label>'};
+/* ruột tab 1: cả kịch bản trên một trang, chỉ để đọc. PG quay bằng Camera của máy */
+function ruotCanh(x,y){var a=x.a&&lay(D.ai,x.a);
+ return'<ol class="kb">'+y.canh.map(function(c,i){return'<li class="kc">'+hinh(c.ve||c.goc,c.chu)+'<div><b>Cảnh '+(i+1)+', '+c.giay+' giây</b><span class="mo">'+h(c.lam)+'</span><p>'+(c.noi?noiHtml(c.noi):'Không cần nói')+'</p></div></li>'}).join('')+'</ol>'+(x.d&&lay(D.dung,x.d)?theTap(x.d,'d'):'')
  +(a&&a.luc==='truoc'?theTap(x.a,'a'):coNoi(y)?'<button class="phu ai" data-chep="giong">Nhờ AI sửa lời giống bạn nói</button>':'')
  +'<details class="them"><summary>Xem thêm về video này</summary><p>'+h(y.nho)+'</p><h2>Ảnh thật nên chụp</h2>'+anhThat(y)+(coNoi(y)?'<h2>Lời thoại liền một mạch</h2><p class="mach">'+noiHtml(lienMach(y))+'</p><button class="phu" data-chep="mach">Chép lời thoại</button>':'')+(L.phim.length?'<h2>Kỹ năng bạn sẽ tập</h2>'+y.ky.concat(x.d||[],x.a||[]).map(function(m){return theNho(m,viSao(m))}).join(''):'')+(dangDo(y.ma)?'<button class="xem" data-tudau>Quay lại từ đầu</button>':'')+'</details>'
 }
-function veQuay(nhan){var x=S.x,y=S.y,n=y.canh.length,b=buoc(x)[x.b],oN=phanCua(b),o=S.tab===null?oN:S.tab,xem=o!==oN,c=canhXong(x),P=phan(x),than,toi='',bo='',
- k=o===0?'canh':o===2?'dang':!xem&&/^(cho|xuat)$/.test(b.k)?b.k:x.tu?'ghep':'nop',moI=o?-1:S.mo!==null?S.mo:xem?-1:b.k==='canh'?b.i:0;
- if(k==='canh'){than=(!c&&!xem?'<p class="nhac">'+(O.nop?'Cầm máy dọc. Bấm nút dưới để quay, xong là tự gửi.':'Quay bằng Camera của máy, cầm dọc. Xong cảnh nào thì bấm nút dưới.')+'</p>':'')+ruotCanh(x,y,moI);toi='Đã quay xong cảnh '+(moI+1);if(O.nop&&!xem&&!x.tu)bo='<button class="bo" data-toi>Mình quay rồi, nộp sau</button>'}
- else if(k==='nop'&&O.nop){var da=y.canh.filter(function(_,i){var u=Gui(y,i);return u&&u.tt==='ok'}).length,thieu=y.canh.map(function(_,i){return Gui(y,i)?0:i+1}).filter(Boolean),hong=y.canh.map(function(_,i){var u=Gui(y,i);return u&&(u.nhac||u.tt==='loi')?i+1:0}).filter(Boolean);
-  toi=O.nop.dang()?'':'Nộp cho trainer';bo='<button class="bo" data-tu>Mình muốn tự ghép</button>';
-  than='<p class="cau c2">'+(da===n?'Đủ '+n+' cảnh rồi, nộp thôi!':'Đã gửi '+da+' trên '+n+' cảnh')+'</p>'+(hong.length?'<p class="nhac hong">Cảnh '+hong.join(', ')+' cần xem lại. Chạm vào cảnh để quay lại hoặc giữ nguyên.</p>':thieu.length&&!xem?'<p class="nhac">Còn thiếu cảnh '+thieu.join(', ')+'. Chạm vào cảnh để quay hoặc chọn video.</p>':'')
-  +'<ol class="kb">'+y.canh.map(function(c,i){var u=Gui(y,i);return'<li class="gap'+(u&&u.tt==='ok'&&!u.nhac?' r':'')+'"><button data-canh="'+i+'">'+hinh(c.ve||c.goc)+'<span><b>Cảnh '+(i+1)+'</b>'+dongGui(y,i,'<span class="mo">Chưa có video</span>')+(O.nop.thu&&u&&u.ct?'<span class="ct">'+h(u.ct)+'</span>':'')+'</span></button></li>'}).join('')+'</ol>'
-  +'<details class="tk"><summary>Tự kiểm trước khi nộp ('+(coNoi(y)?3:2)+')</summary>'+tich((coNoi(y)?['Nghe rõ từng chữ, câu sau nối tiếp câu trước']:[]).concat(['Cùng áo, cùng tóc, cùng chiếc máy trên tay','Đã chụp ảnh thật bên dưới']))+anhThat(y)+'</details>'
-  +'<details class="tk"><summary>Gửi không được? Nộp qua Drive</summary>'+hd([['gui','Mở app OPPO Thanh Bình, vào TikTok, bấm Video Raw'],['cong','Bấm dấu +, chọn Tải tệp lên'],['chon','Chọn đủ '+n+' đoạn vừa quay']])+'</details>'}
- else if(k==='nop'){toi='Đã nộp xong';bo='<button class="bo" data-tu>Mình muốn tự ghép</button>';than='<p class="cau c2">Nộp '+n+' cảnh, trainer ghép giúp bạn.</p>'
-  +'<details class="tk"><summary>Tự kiểm trước khi nộp ('+(coNoi(y)?4:3)+')</summary>'+(typeof KiemCanh==='undefined'?'':'<div class="kiem"><label class="phu">Nhờ máy kiểm sáng, tiếng<input type="file" accept="video/*" multiple data-kiem></label><p class="mo">Chọn '+n+' đoạn vừa quay. Video vẫn ở trên máy bạn, không gửi đi đâu.</p><div data-kq role="status"></div></div>')+tich((coNoi(y)?['Nghe rõ từng chữ, tiếng các cảnh to đều nhau']:[]).concat(['Các cảnh sáng như nhau, không cảnh nào tối hẳn','Cùng áo, cùng tóc, cùng chiếc máy trên tay'],coNoi(y)?['Câu cảnh sau nghe nối tiếp cảnh trước']:[],['Đã chụp ảnh thật bên dưới']))+anhThat(y)+'</details>'
-  +hd([['gui','Mở app OPPO Thanh Bình, vào TikTok, bấm Video Raw'],['cong','Bấm dấu +, chọn Tải tệp lên'],['chon','Chọn đủ '+n+' đoạn vừa quay, kèm ảnh thật','Gửi nguyên bản, đừng cắt, đừng thêm nhạc.']])}
+function veQuay(nhan){var x=S.x,y=S.y,n=y.canh.length,b=buoc(x)[x.b],oN=phanCua(b),o=S.tab===null?oN:S.tab,xem=o!==oN,P=phan(x),than,toi='',bo='',phu='',
+ k=o===0?'canh':o===2?'dang':!xem&&/^(cho|xuat)$/.test(b.k)?b.k:x.tu?'ghep':'nop';
+ if(k==='canh'){than=ruotCanh(x,y);toi='Mình quay xong rồi'}
+ else if(k==='nop'){var V=doanGui(y),da=V.filter(function(u){return u.tt==='ok'}).length,ban=O.nop&&O.nop.dang();
+  if(!O.nop){toi='Đã nộp xong';than='<div class="tha">'+HD.gui+'<p class="cau c2">Nộp video</p><p>Trang chưa nối Drive nên chưa nộp thẳng ở đây được. Bây giờ bạn nộp trong app OPPO Thanh Bình, mục TikTok, nút Video Raw.</p></div>'}
+  else{than=V.length?'<p class="cau c2">'+(da===V.length?'Đã nộp '+da+' video':'Đã nộp '+da+' trên '+V.length+' video')+'</p><ol class="vd">'+V.map(function(u,i){return'<li class="'+mauGui(u)+'"><b>Video '+(i+1)+'</b><span data-up="'+i+'">'+h(chuGui(u))+'</span>'+(u.tt==='gui'||u.tt==='cho'?'<i class="tb"><i data-th="'+i+'" style="width:'+u.p+'%"></i></i>':'')+(u.tt==='loi'?'<button class="phu" data-gl="'+i+'">Gửi lại</button>':'')+(O.nop.thu&&u.ct?'<small>'+h(u.ct)+'</small>':'')+'</li>'}).join('')+'</ol>'
+   :'<label class="tha">'+HD.gui+'<b>Chọn video vừa quay</b><span>Một video hay nhiều đoạn đều được. Tên và chỗ lưu, hệ thống tự lo.</span><input type="file" accept="video/*" multiple data-lay></label>';
+   if(V.length&&!ban&&da)toi='Gửi trainer ghép'}}
  else if(k==='cho'){toi='Đã nhận video';bo='<button class="bo" data-lui>Mình chưa nộp</button>';than='<p class="cau c2">Xong phần của bạn rồi! Giờ chờ trainer ghép.</p>'+hd([['nhan','Khi có video, mở app, vào TikTok, bấm Video Edited','Tìm video của bạn rồi tải về máy.'],['ve','Tải xong thì quay lại đây, bấm Đã nhận video']])+'<button class="phu" data-dau>Về nhân vật, lát nữa xem</button>'}
  else if(k==='ghep'){toi='Ghép xong';bo='<button class="bo" data-tu>Nộp trainer ghép giúp</button>';than='<p class="cau c2">Ghép '+n+' cảnh trong app CapCut</p>'+hd([['moi','Bấm Dự án mới'],['chon','Chọn '+n+' đoạn vừa quay, rồi bấm Thêm','Chạm đúng thứ tự: cảnh 1 trước, cảnh '+n+' sau cùng.'],['cat','Chạm vào từng đoạn, kéo hai đầu vào','Bỏ lúc chưa nói và lúc đã nói xong.']])}
  else if(k==='xuat'){toi='Đã lưu về máy';bo='<button class="bo" data-lui>Mình chưa ghép xong</button>';than='<p class="cau c2">Lưu video về máy</p>'+hd([['xuat','Vẫn trong CapCut, bấm Xuất ở góc trên','Chờ chạy xong, đừng thoát ra.']])+'<p>Video hoàn chỉnh sẽ nằm trong thư viện ảnh. Mở ra xem một lượt từ đầu đến cuối.</p>'}
  else{toi='Đã đăng video';bo=xem?'':'<button class="bo" data-lui>'+(x.tu?'Mình chưa lưu được video':'Mình chưa nhận được video')+'</button>';var a=x.a&&lay(D.ai,x.a);
-  than='<details class="tk"><summary>Tự kiểm trước khi đăng ('+D.truoc_dang.length+')</summary>'+tich(D.truoc_dang)+'</details>'+(a&&a.luc==='sau'?theTap(x.a,'a'):'')+'<div class="chep"><p>'+h(chuDang(y))+'</p><div class="hai-nut">'+nut('data-chep="dang"','Chép cả bài','phu')+nut('data-chep="tag"','Chép hashtag','phu')+'</div></div><ol class="dan"><li>Mở TikTok, chọn video vừa lưu.</li><li>Dán chữ vừa chép.</li><li>Bấm Đăng.</li></ol><a class="phu" href="https://www.tiktok.com/" target="_blank" rel="noopener">Mở TikTok</a>'}
+  than='<details class="tk"><summary>Tự kiểm trước khi đăng ('+D.truoc_dang.length+')</summary>'+tich(D.truoc_dang)+'</details>'+(a&&a.luc==='sau'?theTap(x.a,'a'):'')+'<div class="chep"><p>'+h(chuDang(y))+'</p><div class="hai-nut">'+nut('data-chep="dang"','Chép cả bài','phu')+nut('data-chep="tag"','Chép hashtag','phu')+'</div></div>'+hd([['tai','Mở TikTok, chọn video vừa lưu'],['dan','Dán chữ vừa chép'],['dang','Bấm Đăng']])+'<a class="phu" href="https://www.tiktok.com/" target="_blank" rel="noopener">Mở TikTok</a>'}
  /* đang ngó tab khác: chỉ có đường về giai đoạn đang làm */
- if(xem){bo=o>oN?'<button class="bo" data-nhay="'+o+'">'+(o===2?'Mình có video hoàn chỉnh rồi':'Mình quay đủ cảnh rồi')+'</button>':'';if(o>oN)than='<p class="nhac">Xem trước thôi, chưa tới bước này.</p>'+than}
- var lay_=O.nop&&!x.tu&&k==='canh'&&moI>=0&&oN<2;
- return'<div class="quay" role="region" aria-label="'+h(y.ten)+'" tabindex="-1" data-b="'+k+'" data-i="'+moI+'"><div class="dau y" data-di="'+y.ma+'"><button data-ve aria-label="Quay lại">‹</button><div><h1 tabindex="-1">'+h(y.ten)+'</h1><p class="mo">'+(nhan?'<span class="tren-ten">'+nhan+'</span>':c?xongMay(x):n+' cảnh, khoảng '+giay(y)+' giây')+'</p></div>'+(nhan&&!c?'<button class="phu doi-v" data-khac>Đổi video</button>':'')+'</div>'
+ if(xem){bo=o===2?'<button class="bo" data-nhay="2">Mình có video hoàn chỉnh rồi</button>':'';if(o===2)than='<p class="nhac">Xem trước thôi, chưa tới bước này.</p>'+than}
+ var nopNut=k==='nop'&&O.nop&&oN<2,day=nopNut?(toi?nutChon('Thêm video',1)+nut('data-toi',toi):ban?'<button class="chinh" disabled>Đang gửi, giữ trang này mở</button>':nutChon(doanGui(y).length?'Chọn video khác':'Chọn video để nộp')):xem?nut(o===1?'data-nhay="1"':'data-vebuoc',o===1?'Mình quay xong rồi':o<oN?'Về bước '+P[oN]:toiDau(x)):nut(k==='dang'?'data-xong':'data-toi',toi);
+ return'<div class="quay" role="region" aria-label="'+h(y.ten)+'" tabindex="-1" data-b="'+k+'" data-i="0"><div class="dau y" data-di="'+y.ma+'"><button data-ve aria-label="Quay lại">‹</button><div><h1 tabindex="-1">'+h(y.ten)+'</h1><p class="mo">'+(nhan?'<span class="tren-ten">'+nhan+'</span>':oN?xongMay(x):n+' cảnh, khoảng '+giay(y)+' giây')+'</p></div>'+(nhan&&!oN?'<button class="phu doi-v" data-khac>Đổi video</button>':'')+'</div>'
  +'<div class="tab" role="group" aria-label="3 giai đoạn của video">'+P.map(function(f,i){return'<button data-phan="'+i+'" class="'+(i<oN?'xong':i===oN?'dang':'')+(i===o?' nay':'')+'"'+(i===o?' aria-current="step"':'')+'><i>'+(i<oN?'✓':i+1)+'</i>'+f+'</button>'}).join('')+'</div>'
- +'<div class="than'+(S.huong?S.huong>0?' sang-phai':' sang-trai':'')+'">'+than+bo+'</div><div class="nut">'+(lay_?nutLay(moI,!!Gui(y,moI)):xem?nut('data-vebuoc',o<oN?'Về bước '+P[oN]:toiDau(x)):toi?nut(k==='dang'?'data-xong':'data-toi',toi):'<button class="chinh" disabled>Đang gửi, giữ trang này mở</button>')+'</div></div>'}
+ +'<div class="than'+(S.huong?S.huong>0?' sang-phai':' sang-trai':'')+'">'+than+bo+'</div><div class="nut">'+day+'</div></div>'}
 function veDau(){var t=(S.loai||'').slice(0,4)==='the:'&&timThe(S.loai.slice(4)),y=S.y=homNay();if(!S.x||S.x.ma!==y.ma){S.x=dangDo(y.ma)||taoDo(y);daQuay(S.x)}
  return veQuay(t?'Tập: '+h(t.t.ten):laMoi(y)?'Trend mới':L.xn===homISO?'Hôm nay xong rồi, đây là video thêm':lay(D.nhom,S.loai||'-')?h(lay(D.nhom,S.loai).ten):L.lo?'Video hôm nay, chọn riêng cho bạn':'Video hôm nay')}
 /* ---- đóng máy: cuộn phim thêm khung, thẻ vừa nhận ---- */
@@ -341,7 +330,7 @@ function chep(t){var cu=function(){var a=document.createElement('textarea');a.va
 /* mở một màn theo đường dẫn: '' màn chính | nhan-vat | chon | mã ý | mã ý/canh | mã ý/quay | tien-trinh | xuong | nhom/<nhóm> | muc-tieu | chu-de | ho/<mục tiêu> | the/<thẻ> | dong-may. Lạ thì về nhân vật */
 function mo(d,dauTien){var p=d.split('/'),y=tim(p[0]),t;S.cuon[S.dang]=scrollY;
  S.tab=S.mo=S.x=null;S.mot='';S.huong=0;
- if(y){S.y=y;S.man='y';S.x=dangDo(y.ma)||taoDo(y);daQuay(S.x);canhThieu(S.x)}
+ if(y){S.y=y;S.man='y';S.x=dangDo(y.ma)||taoDo(y);daQuay(S.x)}
  else if(p[0]==='ho'&&lay(D.ho,p[1])){S.n=lay(D.ho,p[1]);S.man='ho'}else if(p[0]==='the'&&(t=timThe(p[1]))){S.t=t;S.man='the'}
  else if(p[0]==='nhom'&&lay(NHOM,p[1])){S.n=lay(NHOM,p[1]);S.man='nhom'}else if(p[0]==='muc-tieu')S.man='dich';else if(p[0]==='chu-de')S.man='cd';else if(p[0]==='tien-trinh')S.man='tien';else if(p[0]==='xuong'||p[0]==='ky-nang')S.man='xuong';else if(p[0]==='dong-may'&&S.them)S.man='dong';else if(p[0]==='the-loai')S.man='loai';else if(p[0]==='chon')S.man='dau';else if(p[0]==='nhan-vat')S.man='tao';else{d='';S.man='nha'}
  S.dang=d;ve();scrollTo(0,S.man==='ho'||S.man==='nhom'?S.cuon[d]||0:0);if(!dauTien){var x=q('.quay')||q('h1');if(x)x.focus({preventScroll:true})}}
@@ -353,11 +342,11 @@ function len(){var t=O.bam&&history.state;if(t&&typeof t.kyt==='string'&&(S.man=
 function dongMay(){var x=S.x,y=tim(x.ma),c=changNay();boDo(x.ma);if(O.nop)O.nop.xoa(x.ma);L.phim.push(x.ma);if(!x.g)L.xn=homISO;L.ng=L.ng.concat(homISO).slice(-30);if(x.kd)L.the[x.d]=(L.the[x.d]||0)+1;if(x.ka)L.the[x.a]=(L.the[x.a]||0)+1;S.lan=0;if((S.loai||'').slice(0,4)==='the:')S.loai='';ghi();S.them={ma:x.ma,chang:c,the:y.ky.concat(x.kd?x.d:[],x.ka?x.a:[])};thay('dong-may')}
 /* bấm tab: chỉ đổi ruột, chỗ đang làm vẫn giữ nguyên */
 function sangPhan(i){var o=phanNay(S.x),t=S.tab===null?o:S.tab;S.huong=i-t;S.tab=i===o?null:i;S.mo=null;S.mot=''}
-function nhayToi(i){S.x.q=S.y.canh.map(function(_,k){return k});S.x.b=dauPhan(S.x,i);S.tab=S.mo=null;S.huong=0;nhoBuoc()}
+function nhayToi(i){S.x.q=S.y.canh.map(function(_,k){return k});S.x.b=dauPhan(S.x,i);S.tab=S.mo=null;S.huong=1;nhoBuoc()}
 /* vẽ lại ruột, giữ chỗ cuộn nếu vẫn ở tab cũ; có cảnh vừa mở thì đưa vào giữa màn */
 var veLai=function(canh){var t=q('.than'),c=t&&!S.huong?t.scrollTop:0,giu=function(){return E.querySelectorAll?[].slice.call(E.querySelectorAll('.than details,.than .tich input')):[]},A=S.huong?[]:giu().map(function(e){return e.open||e.checked}),B;ve();B=giu();if(A.length===B.length)B.forEach(function(e,i){if(e.tagName==='DETAILS')e.open=A[i];else e.checked=A[i]});t=q('.than');if(t)t.scrollTop=c;S.huong=0;q('.quay').focus({preventScroll:true});c=canh&&q('.mo-ra');if(c&&c.getBoundingClientRect){var r=c.getBoundingClientRect(),p=t.getBoundingClientRect();if(r.top<p.top||r.bottom>p.bottom)t.scrollTop+=r.top-p.top-8}};
-function buocToi(){var x=S.x,b=buoc(x)[x.b],o=phanCua(b),i;
- if(!o){i=S.mo!==null?S.mo:b.k==='canh'?b.i:0;if(daQuay(x).indexOf(i)<0)x.q.push(i);x.b=canhKe(x,i)}
+function buocToi(){var x=S.x,b=buoc(x)[x.b],o=phanCua(b);
+ if(!o){x.q=S.y.canh.map(function(_,k){return k});x.b=viTri(x,'xem')}
  else if(b.k==='cho'||b.k==='xuat')x.b=dauPhan(x,2);else if(x.tu)x.b=viTri(x,'xuat');else{x.g=homISO;L.xn=homISO;S.lan=0;x.b=viTri(x,'cho')}
  if(S.man==='dau'){S.man='y';S.dang=S.y.ma;if(O.bam)history.replaceState(history.state,'',link(S.dang))}
  S.mo=null;S.mot='';S.huong=phanNay(x)-o;nhoBuoc();veLai(1)}
@@ -371,16 +360,11 @@ E.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!
  else if('loai'in d){S.loai=d.loai;S.lan=0;ghi();toi('chon')}
  else if('khac'in d){S.lan++;ghi();ve();q('[data-khac]').focus({preventScroll:true})}else if('sang'in d){S.sang=d.sang===(S.sang===undefined&&MT?MT.ma:S.sang)?'':d.sang;ve();q('[data-sang="'+d.sang+'"]').focus({preventScroll:true})}else if('ve'in d)len();
  else if('chep'in d){S.dan=d.chep==='giong'?'Đã chép. Dán vào Gemini hoặc ChatGPT':d.chep==='tag'?'Đã chép hashtag':'';chep(d.chep==='bio'?bio(lay(D.chu_de,L.cd)):d.chep==='dang'?chuDang(S.y):d.chep==='tag'?theTag():d.chep==='giong'?lenhAI(S.y,lay(D.ai,'giong_minh')):d.chep==='ai'?lenhAI(S.y,lay(D.ai,S.x.a)):lienMach(S.y))}
- else if('phan'in d){sangPhan(+d.phan);veLai()}else if('canh'in d){var t0=phanNay(S.x);if(S.tab!==null?S.tab:t0)S.huong=-1;S.tab=t0?0:null;S.mo=+d.canh;veLai(1)}else if('giu'in d){O.nop.giu(S.y.ma,+d.giu);veLai()}else if('gl'in d)O.nop.guiLai(S.y.ma,+d.gl);else if('nhay'in d){nhayToi(+d.nhay);veLai()}else if('vebuoc'in d){sangPhan(phanNay(S.x));veLai()}
+ else if('phan'in d){sangPhan(+d.phan);veLai()}else if('gl'in d)O.nop.guiLai(S.y.ma,+d.gl);else if('nhay'in d){nhayToi(+d.nhay);veLai()}else if('vebuoc'in d){sangPhan(phanNay(S.x));veLai()}
  else if('mot'in d){S.mot=S.mot===d.mot?'':d.mot;if(S.mot)S.x[d.mot==='a'?'ka':'kd']=1;veLai()}
  else if('tu'in d){S.x.tu=S.x.tu?0:1;nhoBuoc();veLai()}else if('toi'in d)buocToi();else if('lui'in d)lui()});
-/* chọn hoặc quay xong một cảnh: gửi luôn, rồi sang cảnh kế */
-E.addEventListener('change',function(e){var i=e.target,f=i&&i.files&&i.files[0];if(!f||!i.matches('[data-lay]')||!O.nop)return;var k=+i.dataset.lay,y=S.y;i.value='';O.nop.them(y.ma,k,f,!!y.canh[k].noi);S.mo=k;if(!phanNay(S.x)){S.tab=null;buocToi()}else{S.mo=S.tab=null;S.huong=1;veLai()}});
-if(O.nop)O.nop.nghe(function(ma,i,loai){if(!S.y||S.y.ma!==ma||!q('.quay'))return;if(loai===2){var u=O.nop.o(ma,i);bao('Cảnh '+(i+1)+': '+u.nhac)}if(loai){if(S.man==='y'||S.man==='dau'){var g=q('.bao');veLai();if(g)E.appendChild(g)}return}
- [].forEach.call(E.querySelectorAll('[data-up="'+i+'"]'),function(e){e.textContent=chuGui(O.nop.o(ma,i))})});
-/* kiểm các đoạn vừa quay ngay trên máy PG (kiem-canh.js) */
-E.addEventListener('change',function(e){var i=e.target;if(!i||!i.matches||!i.matches('[data-kiem]')||!i.files.length)return;var o=q('[data-kq]'),n=S.y.canh.length,so=i.files.length;i.disabled=true;
- KiemCanh.kiem(i.files,coNoi(S.y),function(k,t){o.innerHTML='<p>Đang xem đoạn '+k+' trên '+t+'…</p>'}).then(function(r){i.disabled=false;i.value='';if(!o.isConnected)return;if(r.D.every(function(d){return d.loi})){o.innerHTML='<p><b>Máy này không kiểm được.</b> Bạn tự xem theo danh sách bên dưới nhé.</p>';return}var xau=r.L.filter(function(l){return l.length}).length;
-  o.innerHTML='<p><b>'+(xau?xau+' đoạn nên xem lại':'Sáng và tiếng đều ổn')+'</b>'+(so!==n?'. Bạn chọn '+so+' đoạn, bài này có '+n+' cảnh':'')+'</p><ol>'+r.L.map(function(l){return'<li class="'+(l.length?'xau':'')+'">'+(l.length?l.join('. '):'Ổn')+'</li>'}).join('')+'</ol>'})});
+/* chọn xong là gửi luôn, theo thứ tự quay. Đang ở tab nào trước đó cũng coi như đã quay xong */
+E.addEventListener('change',function(e){var i=e.target;if(!i||!i.matches||!i.matches('[data-lay]')||!O.nop||!i.files.length)return;var F=[].slice.call(i.files).sort(function(a,b){return a.lastModified-b.lastModified}),y=S.y,co=coNoi(y);i.value='';F.forEach(function(f){O.nop.them(y.ma,f,co)});if(!phanNay(S.x)){S.tab=null;buocToi();S.huong=0}veLai()});
+if(O.nop)O.nop.nghe(function(ma,i,doi){if(!S.y||S.y.ma!==ma||!q('.quay')||S.man!=='y'&&S.man!=='dau')return;if(doi)return veLai();var u=O.nop.ds(ma)[i],t=q('[data-up="'+i+'"]'),w=q('[data-th="'+i+'"]');if(t)t.textContent=chuGui(u);if(w)w.style.width=u.p+'%'});
 if(O.bam)addEventListener('popstate',function(){mo(location.hash.slice(1))});
 mo(O.bam?location.hash.slice(1):'',1)};
