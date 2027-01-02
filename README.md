@@ -12,7 +12,7 @@ Trang cho PG chọn ý tưởng rồi quay theo từng cảnh: https://quangmanh
 - `index.html`: trang chạy độc lập.
 
 ## Trò chơi "Xưởng phim"
-Một video là một lần đóng máy: nhờ AI (nếu có), quay từng cảnh, xem lại, dựng trong CapCut, đăng. Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
+Một video là một lần đóng máy, 4 bước: Kịch bản (viết sẵn, có nút nhờ AI sửa lời ngay từ video đầu), Quay từng cảnh, Ghép (chỉ từng nút), Đăng (có sẵn chữ). Xong thì cuộn phim của chặng thêm một khung và nhận thẻ.
 
 - **7 kỹ năng** quanh nhân vật: 5 kỹ năng quay (`KY`), Dựng phim (10 thẻ) và Khả năng sử dụng AI (9 thẻ) ở `the.py`. Làm 1 lần là biết, 3 lần là quen, 6 lần là vững.
 - **5 mục tiêu theo cách chấm của HO** (`ho.py`): Nhịp đăng, Đúng chủ đề, Thu hút, Giữ chân, Đối thoại. Mỗi thẻ giúp đúng một mục tiêu. Game đếm số lần tập, không hiện cấp hay số liệu kênh của HO.
@@ -40,7 +40,7 @@ Mỗi ý có 1 đến 3 ảnh thật nên chụp, viết ở `anh.py`. Dấu `*`
 Thêm ý vào `trend_ngay.py` (có mẫu ở đầu file) rồi chạy `tao_du_lieu.py`. Ý mới lên đầu loại Trend vui, có nhãn "Mới" 3 ngày, tự ẩn sau 7 ngày. Ai đã quay từ 3 video thì trend mới nhất thành nhiệm vụ hôm đó.
 
 ## Các màn
-`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` nhiệm vụ hôm nay (mỗi ngày một video; 3 thể loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#tien-trinh` tiến trình tuần, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#muc-tieu`, `#chu-de`, `#ho/thu_hut|chu_de|giu_chan|doi_thoai|nhip`, `#the/mã-thẻ`.
+`#` nhân vật, `#nhan-vat` chỉnh nhân vật, `#chon` video hôm nay, một trang gồm 4 bước và từng cảnh kèm lời (mỗi ngày một video; 3 thể loại ở dưới nếu muốn kiểu khác), `#mã-ý`, `#mã-ý/canh` kịch bản, `#mã-ý/quay` làm từng bước, `#dong-may` nhận kỹ năng, `#tien-trinh` tiến trình tuần, `#xuong` hành trình 4 chặng, `#nhom/quay|dung|ai`, `#muc-tieu`, `#chu-de`, `#ho/thu_hut|chu_de|giu_chan|doi_thoai|nhip`, `#the/mã-thẻ`.
 
 ## Nhớ trên máy
 Lưu ở `localStorage.kyt_luu`: `phim` các ý đã đóng máy theo thứ tự, `the` số lần làm thẻ dựng và AI, `do` tối đa 5 ý đang dở (bước `b`, thẻ dựng `d`, thẻ AI `a`). Sổ bản cũ (`xong`, `do[].i`) tự chuyển sang. Khung nhúng không lưu được trên máy thì truyền `luu: {doc, ghi}` để lưu chỗ khác.
