@@ -1016,34 +1016,41 @@
   {
    "ma": "chup",
    "ten": "Chụp ảnh đẹp",
+   "ngan": "Chụp ảnh đẹp",
    "cho": "Người thích chụp mà ảnh chưa ưng",
    "bio": "Mình chỉ cách chụp đẹp bằng điện thoại, ai cũng làm được."
   },
   {
    "ma": "bo_me",
    "ten": "Máy cho bố mẹ, gia đình",
+   "ngan": "Máy cho bố mẹ",
    "cho": "Con cái đi xa, người lớn mới dùng điện thoại",
    "bio": "Mình giúp bố mẹ và cả nhà dùng điện thoại dễ hơn."
   },
   {
    "ma": "meo",
    "ten": "Mẹo dùng máy mỗi ngày",
+   "ngan": "Mẹo mỗi ngày",
    "cho": "Người dùng máy mà chưa biết hết tính năng",
    "bio": "Mỗi video một mẹo nhỏ, xem xong làm được ngay."
   },
   {
    "ma": "chon",
    "ten": "Chọn máy đúng nhu cầu",
+   "ngan": "Chọn đúng máy",
    "cho": "Người sắp mua, sắp đổi máy",
    "bio": "Mình giúp bạn chọn máy đúng việc cần, không mua thừa."
   },
   {
    "ma": "iot",
    "ten": "Đồng hồ, tai nghe, đồ IoT",
+   "ngan": "Đồ IoT",
    "cho": "Người thích đồ công nghệ nhỏ gọn",
    "bio": "Mình dùng thử đồng hồ, tai nghe rồi kể thật cho bạn."
   }
  ],
+ "anh_can": false,
+ "anh_quay": [],
  "y": [
   {
    "ma": "tim-anh",

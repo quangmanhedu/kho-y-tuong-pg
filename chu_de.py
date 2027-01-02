@@ -62,4 +62,6 @@ def gan(V):
     for v in V:
         v['chang']=RIENG.get(v['ma']) or THEO_LOAI[v['loai']]
         v['cd']=[m for m,*_ in CD if v['ma'] in Y[m] or m=='iot'==v['loai'] or m=='meo'==v['loai'] and v['ma'] not in Y['chup']]
-def du_lieu():return dict(chang=CHANG,chu_de=[dict(ma=a,ten=b,cho=c,bio=d) for a,b,c,d in CD])
+# tên ngắn cho màn chính, phải vừa nửa bề ngang điện thoại nhỏ
+NGAN=dict(chup='Chụp ảnh đẹp',bo_me='Máy cho bố mẹ',meo='Mẹo mỗi ngày',chon='Chọn đúng máy',iot='Đồ IoT')
+def du_lieu():return dict(chang=CHANG,chu_de=[dict(ma=a,ten=b,ngan=NGAN[a],cho=c,bio=d) for a,b,c,d in CD])
